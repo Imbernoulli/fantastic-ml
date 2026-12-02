@@ -1,0 +1,14 @@
+{
+  "ai4fin_lob": {
+    "DEBIAN_FRONTEND": "noninteractive",
+    "PIP_NO_CACHE_DIR": "1",
+    "PYTHONDONTWRITEBYTECODE": "1",
+    "OMP_NUM_THREADS": "8",
+    "LOB_UPSTREAM": "/opt/upstream",
+    "LOB_BENCH_DIR": "/opt/upstream/lob_bench",
+    "LOB_ROWS2BOOKS": "/usr/local/bin/rows2books",
+    "LOB_ROWS2L3": "/usr/local/bin/rows2l3",
+    "LOB_TRAIN_ROOT": "/data/train",
+    "PYTHONPATH": "/workspace/ai4fin_lob"
+  }
+}

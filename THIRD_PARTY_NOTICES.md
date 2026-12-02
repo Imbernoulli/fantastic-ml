@@ -132,6 +132,19 @@ their licences and sources.
 - TS50 / TS500 test sets — none stated for this release asset — https://github.com/A4Bio/ProteinInvBench/releases/download/dataset_release/TSDataset.zip
 - ESM-2 650M tokenizer and config files — MIT — https://huggingface.co/facebook/esm2_t33_650M_UR50D
 
+## ai4fin-lob-message-generation
+
+- ABIDES simulator — BSD-3-Clause — ABIDES
+- DeepMarket / TRADES code — MIT — https://github.com/LeonardoBerti00/DeepMarket @ 8f1f89b7285c79a73f528b88b60f74ce58faadc4
+- LOB-Bench — MIT — https://github.com/peernagy/lob_bench @ 276baf3039bf7630b555891b9d04ad49a92b3356
+- LOBS5 — MIT — https://github.com/peernagy/LOBS5 @ 40e45cff3e681062c43a6ee13ba2580087e6de7d
+- MarketGPT — MIT — https://github.com/aaron-wheeler/MarketGPT @ 070c3ad6d10877fcb9651ba9f7affefdbf68320c
+- MarS — MIT — https://github.com/microsoft/MarS @ f04dd87a4d56342a6a2fc271cdb158fbacd83674
+- Reference baseline code — MIT — https://github.com/SaadSouilmi/Queue-Reactive @ 3080096
+- Reference baseline code — MIT — https://github.com/konqr/lobSimulations @ f0d5b22
+- TRADES-LOB synthetic dataset inside DeepMarket — MIT — https://github.com/LeonardoBerti00/DeepMarket @ 8f1f89b7285c79a73f528b88b60f74ce58faadc4
+- CGAN checkpoints inside DeepMarket — MIT — https://github.com/LeonardoBerti00/DeepMarket @ 8f1f89b7285c79a73f528b88b60f74ce58faadc4
+
 ## ai4sci-climate-emulation
 
 - ClimSim code — Apache-2.0 — https://github.com/leap-stc/ClimSim @ 32ece32db0a85deeafdab188fb27297c819cd70c

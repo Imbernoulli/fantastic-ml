@@ -1,0 +1,85 @@
+{
+ "q": 5,
+ "features": {
+  "MO0": [
+   "dmid20",
+   "qev20",
+   "dmid100",
+   "first_sign",
+   "first_delay",
+   "imb_agree",
+   "strades20",
+   "svol100"
+  ],
+  "MO1": [
+   "dmid20",
+   "refill",
+   "dmid100",
+   "dspread20",
+   "depq20",
+   "first_sign",
+   "strades20",
+   "imb_agree"
+  ],
+  "LO0": [
+   "dmid20",
+   "ttfc",
+   "dmid100",
+   "first_sign",
+   "first_delay",
+   "imb_agree",
+   "strades20",
+   "svol100"
+  ],
+  "LO1": [
+   "dmid20",
+   "ttfc",
+   "dmid100",
+   "first_sign",
+   "first_delay",
+   "imb_agree",
+   "strades20",
+   "svol100"
+  ],
+  "CA0": [
+   "dmid20",
+   "qev20",
+   "dmid100",
+   "first_sign",
+   "first_delay",
+   "imb_agree",
+   "strades20",
+   "svol100"
+  ],
+  "CA1": [
+   "dmid20",
+   "refill",
+   "dmid100",
+   "dspread20",
+   "depq20",
+   "first_sign",
+   "strades20",
+   "imb_agree"
+  ],
+  "SW": [
+   "dmid20",
+   "refill",
+   "dmid100",
+   "dspread20",
+   "depq20",
+   "first_sign",
+   "strades20",
+   "imb_agree"
+  ],
+  "BIG": [
+   "dmid20",
+   "refill",
+   "dmid100",
+   "dspread20",
+   "depq20",
+   "first_sign",
+   "strades20",
+   "imb_agree"
+  ]
+ }
+}

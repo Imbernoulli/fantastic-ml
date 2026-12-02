@@ -1,0 +1,23 @@
+{
+  "ai4fin_lob/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "ai4fin_lob/baselines/cgan/generator.py": "d0d4bd86f827117a109ef058e8f48d1802da14acc42fe682e4e9d0223f92ac9b",
+  "ai4fin_lob/baselines/cst/generator.py": "74dbe596b0740bf7cfabf3353fae6aca349e5aa123f663829543b85617e3ccb8",
+  "ai4fin_lob/baselines/hawkes/generator.py": "ea558a3368abffd7b6b4cc9c455cd0eab53fe77dc2b196e6dadc4955e16ab9d9",
+  "ai4fin_lob/baselines/lobs5/generator.py": "6fbdc846320013b85e571c1521533b1cdeb13408bf4a571ff8838b1320d5dd15",
+  "ai4fin_lob/baselines/marketgpt/generator.py": "9050bc8a115143a9174c306a26efc2c8272baebff117550d691f40f012c73159",
+  "ai4fin_lob/baselines/mars/generator.py": "1f8cd76e4e05007fdbc2fbc24ef42c35e931526795f7269ba2ab767807b6f5e8",
+  "ai4fin_lob/baselines/qr/generator.py": "4581b6e7d1a41de1a8755d855a7131d216b31496eddd116fb90d28ea972563a1",
+  "ai4fin_lob/baselines/trades/generator.py": "ee501c959fd3cd08aa519f7106217bf1798d711ae9206a27cd0fa4c800874d22",
+  "ai4fin_lob/lobgen/generator.py": "74dbe596b0740bf7cfabf3353fae6aca349e5aa123f663829543b85617e3ccb8",
+  "ai4fin_lob/lobkit/api.py": "3f20b606fb1797e52d489fad8cd6c01b81ceddfbccc4d635bf92b69f86ddcfcc",
+  "ai4fin_lob/lobkit/cst.py": "50a58d69563233b110f8deaef88d320ceabec4808c272397ac8ff8d45fa4d66a",
+  "ai4fin_lob/lobkit/data.py": "1ff8288968b8306723f8186fb73131039336c40670f0d31511b5d7fad5f4f2f3",
+  "ai4fin_lob/lobkit/driver.py": "593b83a6105353e1877a0256a6e5f04e2efcdd321834eb4961f8ee73fea98f45",
+  "ai4fin_lob/lobkit/lint.py": "b43cbdbde2414d046383fa85ccb329edc06ad26ffbe0a2dc1074bfa5dbeb8be5",
+  "ai4fin_lob/lobkit/lobengine.py": "423073d54b83e6007cd597afcc023e331465a474a864cca33aa27e931659c972",
+  "ai4fin_lob/lobkit/replay.py": "33dd6abfceb28456e1cddd149746043beee91dd1fa9b633d7207991e2e0ef910",
+  "ai4fin_lob/lobkit/rows2books.cpp": "68efbbf24575c00207f29acc37e365276cab40b93524b927518b802d69ab8f9f",
+  "ai4fin_lob/lobkit/rows2l3.cpp": "35358f7ed25aff509b951d855a1b0b9faa7e412352a2559ce2d327637572affc",
+  "ai4fin_lob/lobkit/sandbox.py": "2402b967af56271a035c881c4b74bca431f44ad4f3a6e945980cb4c4f778d59a",
+  "ai4fin_lob/lobkit/seqchild.py": "4adcf55e0dd107fdf70d2b627e5b8d421d1dc996d15efbd70ac478376931bd0f"
+}

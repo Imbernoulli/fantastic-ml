@@ -1,0 +1,10 @@
+services:
+  main:
+    shm_size: 65536m
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 4
+              capabilities: [gpu]

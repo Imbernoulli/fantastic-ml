@@ -1,0 +1,10 @@
+{
+  "jepa-wms": {
+    "PYTHONPATH": "/workspace/jepa-wms:/opt/eb_jepa:${PYTHONPATH}",
+    "TORCH_HOME": "/opt/jepa_planning/torch_hub",
+    "EBJEPA_DSETS": "/tmp/eb_jepa_dsets",
+    "WANDB_MODE": "disabled",
+    "MPLBACKEND": "Agg",
+    "SDL_VIDEODRIVER": "dummy"
+  }
+}

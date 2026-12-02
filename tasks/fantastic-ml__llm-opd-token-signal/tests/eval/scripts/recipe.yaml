@@ -1,0 +1,58 @@
+# Training recipe for llm-opd-token-signal.
+#
+# The default per-arm recipe is upstream naver-ai/opd2 @2dac53fb
+# recipes/Qwen3-*/opd2/config_open_nvidia_100k.yaml: lr 5e-6,
+# cosine_with_min_lr(0.1), warmup 0.1, temperature 0.7, beta 0.0,
+# opd_gen_loss_weight 0.1, opd2_rewards_top_k 1024, loss_type grpo.  A method
+# whose published recipe differs sets it through RECIPE in the editable module
+# (validated by the fixed trainer).
+#
+# The BUDGET is the setting's and is passed by train.sh from settings.json:
+# the student / teacher / reference, the prompt set, num_generations,
+# max_prompt_length, max_completion_length, the 256-rollout effective batch,
+# the step count and the chat mode (opd_no_think_mode / opd_no_think_teacher are
+# derived from settings.json `mode` by scripts/setting_check.py).  No system
+# prompt: the setting's prompts carry their own instruction (Direct-OPD's DAPO
+# prompt), and the R1 chat template is used without one.
+model_name_or_path: /data/models/DeepSeek-R1-Distill-Qwen-7B
+model_revision: main
+torch_dtype: bfloat16
+attn_implementation: sdpa
+
+dataset_prompt_column: prompt
+dataset_solution_column: solution
+system_prompt: null
+
+bf16: true
+do_eval: false
+per_device_train_batch_size: 1
+gradient_accumulation_steps: 64
+gradient_checkpointing: true
+learning_rate: 5.0e-06
+loss_type: grpo
+lr_scheduler_type: cosine_with_min_lr
+lr_scheduler_kwargs:
+  min_lr_rate: 0.1
+warmup_ratio: 0.1
+max_steps: 100
+overwrite_output_dir: true
+logging_steps: 5
+logging_first_step: true
+save_strategy: "no"
+report_to: none
+
+opd_teacher: /data/models/JustRL-DeepSeek-1.5B
+opd2_teacher_base: /data/models/DeepSeek-R1-Distill-Qwen-1.5B
+opd2_rewards_top_k: 1024
+opd_teacher_zero3: false
+opd_no_think_mode: false
+opd_no_think_teacher: false
+num_generations: 1
+opd_gen_loss_weight: 0.1
+max_prompt_length: 1024
+max_completion_length: 2048
+temperature: 0.7
+beta: 0.0
+scale_rewards: true
+opd_debug: false
+use_vllm: false

@@ -1,0 +1,6 @@
+[
+ "data/aime24.jsonl.gz",
+ "data/aime25.jsonl.gz",
+ "data/hmmt25.jsonl.gz",
+ "dgp.py"
+]

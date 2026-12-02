@@ -1,0 +1,23 @@
+[
+  {
+    "op": "replace",
+    "file": "opd2/src/open_r1/trainers/custom_token_signal.py",
+    "start_line": 159,
+    "end_line": 163,
+    "content": "    # Direct-OPD (arXiv:2607.05394): the advantage lives on the student's top-16\n    # support and is formed in stage 2; here only the adaptive KL coefficient is\n    # updated from this batch's mean student-weighted teacher shift.\n    sup = support[\"student\"]\n    w = torch.softmax(sup[\"student_lp\"], dim=-1)\n    rm = w * (sup[\"teacher_lp\"] - sup[\"reference_lp\"])          # [B, T, 16]\n    m = completion_mask.unsqueeze(-1).expand_as(rm).float()\n    tot = torch.stack([(rm * m).sum(), m.sum()]).double()\n    if torch.distributed.is_available() and torch.distributed.is_initialized():\n        torch.distributed.all_reduce(tot)\n    mean = float(tot[0] / tot[1].clamp(min=1.0))\n    c = _KL[\"coef\"]\n    c = c * (1 + _KL[\"eps\"]) if mean > 0 else (c * (1 - _KL[\"eps\"]) if mean < 0 else c)\n    _KL[\"coef\"] = max(_KL[\"min\"], min(_KL[\"max\"], c))\n    coef = torch.full(completion_mask.shape + (1,), _KL[\"coef\"], device=student_lp.device)\n    return torch.zeros_like(student_lp), {\"kl_coef\": coef}\n"
+  },
+  {
+    "op": "replace",
+    "file": "opd2/src/open_r1/trainers/custom_token_signal.py",
+    "start_line": 111,
+    "end_line": 111,
+    "content": "    # Direct-OPD loss: dual-clip PPO on every student top-16 token, advantage\n    # p_hat(v) * (T(v) - R(v)) with p_hat the rollout-time student distribution\n    # renormalised over the support, summed over the support; plus the k3 KL to\n    # the student initialisation at the sampled token, adaptive coefficient.\n    sup = support[\"student\"]\n    w = torch.softmax(sup[\"student_lp\"], dim=-1)\n    adv = (w * (sup[\"teacher_lp\"] - sup[\"reference_lp\"])).detach()\n    ratio = torch.exp(torch.clamp(sup[\"student_logp\"] - sup[\"student_lp\"], -20.0, 20.0))\n    pg1 = -adv * ratio\n    pg2 = -adv * torch.clamp(ratio, 0.8, 1.2)\n    clip1 = torch.maximum(pg1, pg2)\n    clip2 = torch.minimum(-adv * 3.0, clip1)\n    pg = torch.where(adv < 0, clip2, clip1).sum(dim=-1)\n    kl = torch.clamp(rollout[\"anchor_lp\"] - student_logp, -20.0, 20.0)\n    kl = torch.clamp(torch.exp(kl) - kl - 1, -10.0, 10.0)\n    return pg + extras[\"kl_coef\"][..., 0] * kl\n"
+  },
+  {
+    "op": "replace",
+    "file": "opd2/src/open_r1/trainers/custom_token_signal.py",
+    "start_line": 66,
+    "end_line": 68,
+    "content": "SUPPORT_K = 16\n# The reference implementation's own options (see the file header): the RECIPE\n# entries below, the token-mean loss aggregation (\"bnpo\") and the frozen\n# initial student as the KL anchor.\nRECIPE = {\"learning_rate\": 1e-6, \"lr_scheduler_type\": \"constant\", \"warmup_ratio\": 0.0,\n          \"weight_decay\": 0.01, \"temperature\": 1.0, \"top_p\": 1.0, \"loss_type\": \"bnpo\"}\nANCHOR = True\n# adaptive KL controller state (kl_controller.py), updated once per batch\n_KL = {\"coef\": 2.5, \"eps\": 0.01, \"min\": 0.5, \"max\": 2.5}\n"
+  }
+]

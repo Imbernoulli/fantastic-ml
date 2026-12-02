@@ -480,6 +480,17 @@ their licences and sources.
 - Proof-Pile-2 sample, as Llama 3.1 token ids — none stated for the collection — https://huggingface.co/datasets/EleutherAI/proof-pile-2 @901a9273
 - StarCoder training data sample, as Llama 3.1 token ids — per-file original licences — https://huggingface.co/datasets/bigcode/starcoderdata @9fc30b57
 
+## llm-pretrain-reuse-compute-limited
+
+- base image pytorch/pytorch:2.8.0-cuda12.8-cudnn9-devel — BSD-3-Clause — docker.io/pytorch/pytorch:2.8.0-cuda12.8-cudnn9-devel
+- facebookresearch/optimizers — BSD-3-Clause — https://github.com/facebookresearch/optimizers @d24a1491797e
+- flash-attn 2.8.3 prebuilt wheel — BSD-3-Clause — https://github.com/Dao-AILab/flash-attention/releases/download/v2.8.3/
+- moe-lm — Apache-2.0 — https://github.com/marin-community/marin @52d8a9eb8d9434cf1dcaaee060edeadc60dfff9d
+- Nemotron-CC sample, seven quality buckets, as Llama 3.1 token ids — none stated on the dataset page — https://data.commoncrawl.org/contrib/Nemotron/Nemotron-CC/
+- Paloma validation windows, as Llama 3.1 token ids — AI2 ImpACT License - Low Risk Artifacts, with subsets under other terms — https://huggingface.co/datasets/allenai/paloma @65cd6fc5
+- Proof-Pile-2 sample, as Llama 3.1 token ids — none stated for the collection — https://huggingface.co/datasets/EleutherAI/proof-pile-2 @901a9273
+- StarCoder training data sample, as Llama 3.1 token ids — per-file original licences — https://huggingface.co/datasets/bigcode/starcoderdata @9fc30b57
+
 ## llm-prune-oneshot-criterion
 
 - base image pytorch/pytorch:2.5.1-cuda12.1-cudnn9-devel — BSD-3-Clause — docker.io/pytorch/pytorch:2.5.1-cuda12.1-cudnn9-devel

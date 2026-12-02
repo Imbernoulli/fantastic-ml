@@ -1,0 +1,22 @@
+{
+  "schema": "reuse-two-row-kv-policy-v1",
+  "context": 8192,
+  "selected_rows": [
+    {
+      "subset": "4chan",
+      "index": 0,
+      "sha256": "c7b0b93329de18efd3e85a27abafd21fbbc804ac7f29625752654c58d75034cf"
+    },
+    {
+      "subset": "4chan",
+      "index": 1,
+      "sha256": "ddee26f25e3add7d014c77a52ebed2e0680fcdc3e36d3211cd8068971891f5ab"
+    }
+  ],
+  "decode_flops_caps": {
+    "d512": 130296820.0
+  },
+  "memory_levels": [
+    "d512"
+  ]
+}

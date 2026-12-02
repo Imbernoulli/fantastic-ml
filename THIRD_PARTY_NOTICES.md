@@ -107,6 +107,26 @@ their licences and sources.
 - Kachua GDN prefill kernel — none — https://github.com/romitjain/kachua-mlsys @ 34fac5f0b9c9aaab9044ab3bb8198ef4604d5527
 - FlashInfer-Bench MLSys 2026 contest traces — Apache-2.0 — https://huggingface.co/datasets/flashinfer-ai/mlsys26-contest @ 5e832ce88dd1013032b22a0e942979d7d2769cc3
 
+## pde-design-solver
+
+- GeoPT NASA-CRM geometry transform — MIT — https://github.com/Physics-Scaling/GeoPT
+- Neural-Solver-Library code — MIT — https://github.com/thuml/Neural-Solver-Library @ a8ce62f
+- Reference baseline code — none — https://github.com/Adversarr/LRSA-Operator @ 47b03f8c8c8da30bbcc0737b008dc4548f9cb98e
+- Reference baseline code — Emmi AI Non-Production License — https://github.com/Emmi-AI/anchored-branched-universal-physics-transformers @ 2211068fd58600c52ed38de692f020e2d2b7c987
+- Reference baseline code — Emmi AI Non-Production License — https://github.com/Emmi-AI/noether @ 81efde0a61b0a64e2c7ca1e10342812fa52c3d36
+- Reference baseline code — none — https://github.com/HiPRL/LinearNO @ 3f2b80df13c17a09e250f2ebe4d4ecdfd4acf269
+- Reference baseline code — Apache-2.0 — https://github.com/NVIDIA/physicsnemo @ d6535a6dd02e6dda70e325a4739e0fc2a190f981
+- Reference baseline code — none — https://github.com/SolarisAdams/ML4CFD-Offset-based-Graph-Convolution @ 94aea9fed6600cfa5be00c1670a8b1ffcd9c6fe4
+- Reference baseline code — MIT — https://github.com/charlesq34/pointnet
+- Reference baseline code — GPL-3.0 — https://github.com/divelab/AIRS @ 594e8bad8cd0b24a207c818e09b39ccc0aebcd4d
+- Reference baseline code — Apache-2.0 — https://github.com/giovannicatalani/MARIO @ eec4cb1afa91a7ce6f3630deae93f841712edf4a
+- Reference baseline code — none — https://github.com/maxxxzdn/erwin @ cc2d206648387cd524e347ee94bfec92d43b3ca4
+- Reference baseline code — MIT — https://github.com/thuml/Transolver
+- Reference baseline code — MIT — https://github.com/thuml/Transolver_plus @ d5a23bc734a0ebac56384cf72049a26af9673452
+- Reference baseline code — MIT — https://github.com/thuml/Unisolver @ 60693ee8f41c5cd7965279ea1f924e3e7c7e7768
+- AirfRANS dataset — ODbL v1.0 — https://data.isir.upmc.fr/extrality/NeurIPS_2022/Dataset.zip
+- NASA-CRM surface solutions — none stated — Google Drive files 1pWaHFoGuLuxo1i3TFXX1Iz7OdpJhtQIY
+
 ## rl-gcrl-value-learning
 
 - Ant and Humanoid MJCF agent models inside OGBench — MIT — seohongpark/ogbench @ 1d4140997f60c52c6fb0702ec100dc988b18c548
@@ -495,6 +515,32 @@ SOFTWARE.
 MIT License
 
 Copyright (c) 2023-2026 Songlin Yang, Yu Zhang, Zhiyuan Li
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+```
+
+### Neural-Solver-Library
+
+```text
+MIT License
+
+Copyright (c) 2025 THUML @ Tsinghua University
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal

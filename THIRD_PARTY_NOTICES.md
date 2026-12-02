@@ -85,6 +85,28 @@ their licences and sources.
 - GPT-2 BPE encoder files — Modified MIT License — https://openaipublic.blob.core.windows.net/gpt-2/encodings/main/{vocab.bpe,encoder.json}
 - nvidia/Nemotron-ClimbMix — CC BY-NC 4.0 — https://huggingface.co/datasets/nvidia/Nemotron-ClimbMix
 
+## llm-hybrid-layer-composition
+
+- base image pytorch/pytorch:2.5.1-cuda12.1-cudnn9-devel — BSD-3-Clause — docker.io/pytorch/pytorch:2.5.1-cuda12.1-cudnn9-devel
+- flash-attn 2.7.4.post1 prebuilt wheel — BSD-3-Clause — https://github.com/Dao-AILab/flash-attention/releases/download/v2.7.4.post1/
+- flash-linear-attention — MIT — https://github.com/fla-org/flash-linear-attention @f7d95fa04fcb2df07390b1bf8b7d6b96ffb7a16a
+- nanoGPT — MIT — https://github.com/karpathy/nanoGPT @3adf61e154c3fe3fca428ad6bc3818b27a3b8291
+- AI2 ARC, ARC-Easy and ARC-Challenge — CC BY-SA 4.0 — https://huggingface.co/datasets/allenai/ai2_arc
+- FDA recall set — none stated — https://huggingface.co/datasets/hazyresearch/based-fda
+- FineWeb sample-10BT in GPT-2 tokens — MIT on the tokenised copy's card — https://huggingface.co/datasets/kjj0/fineweb10B-gpt2 @889765ea1f903759787add96995d81171b632d0c
+- GPT-2 BPE encoder files — Modified MIT License — https://openaipublic.blob.core.windows.net/gpt-2/encodings/main/{vocab.bpe,encoder.json}
+- GSM8K — MIT — https://huggingface.co/datasets/openai/gsm8k
+- HellaSwag — MIT — https://huggingface.co/datasets/Rowan/hellaswag
+- LAMBADA test set, OpenAI copy — Modified MIT License — https://openaipublic.blob.core.windows.net/gpt-2/data/lambada_test.jsonl
+- LAMBADA, EleutherAI/lambada_openai — MIT — https://huggingface.co/datasets/EleutherAI/lambada_openai
+- NLTK data packages — none stated for punkt / punkt_tab / stopwords — https://github.com/nltk/nltk_data
+- Paul Graham essays — none stated — https://huggingface.co/datasets/baber/paul_graham_essays
+- PIQA — none stated — https://huggingface.co/datasets/baber/piqa
+- SQuAD completion recall set — none stated — https://huggingface.co/datasets/hazyresearch/based-squad
+- SWDE recall set — none stated — https://huggingface.co/datasets/hazyresearch/based-swde-v2
+- WikiText-2 and WikiText-103 test in GPT-2 tokens — CC BY-SA 3.0 and GFDL — https://huggingface.co/datasets/Salesforce/wikitext @b08601e04326c79dfdd32d625aee71d232d685c3
+- WinoGrande — CC BY, version not stated — https://huggingface.co/datasets/allenai/winogrande
+
 ## llm-rl-mismatch-correction
 
 - score-centering — MIT — https://github.com/martin-marek/score-centering @7c56e9ee2972aa57f446cf564de1a1658d14b321

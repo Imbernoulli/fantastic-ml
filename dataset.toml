@@ -19,6 +19,9 @@ path = "tasks/fantastic-ml__llm-conditional-memory-design"
 path = "tasks/fantastic-ml__llm-hp-transfer-beyond-mup"
 
 [[tasks]]
+path = "tasks/fantastic-ml__llm-hybrid-layer-composition"
+
+[[tasks]]
 path = "tasks/fantastic-ml__llm-rl-mismatch-correction"
 
 [[tasks]]

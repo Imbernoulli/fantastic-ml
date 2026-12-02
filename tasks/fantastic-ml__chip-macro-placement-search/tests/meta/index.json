@@ -1,0 +1,58 @@
+{
+ "settings": {
+  "set_a": {
+   "chip": "adaptec1",
+   "budget": 2000,
+   "sha256": "e13223c490a98d63e678e497f8af04f45de9d8fb2499c026f7f4427046f38eb4",
+   "full_sha256": "56aeed808e46a14cde340c46bc272c51ef4eafcc222ff2fbf02df4cfcdd55822"
+  },
+  "set_b": {
+   "chip": "bigblue1",
+   "budget": 2000,
+   "sha256": "e498fdd4dedb02fffb3ae97dd82f0e6bc06537cbdbb5df407c84677ce3f80a36",
+   "full_sha256": "012400078b725bbeeec16c298d9c061ceeda714a101db230aecbcbd568bfa44e"
+  },
+  "set_c": {
+   "chip": "adaptec3",
+   "budget": 2000,
+   "sha256": "20a917dd1b18e9d488ed522bed5738646b1c9f57895379b209550fd898bef147",
+   "full_sha256": "979cf4241c8941cd3595cf0b4ae9789c8c7932fb1d7cbe2fef6990567a1dfe99"
+  },
+  "set_d": {
+   "chip": "adaptec2",
+   "budget": 2000,
+   "sha256": "8b4e52aa4644b1e963cfdedb4015e7102c89c9843aac15a8a7f4575ab2b61eed",
+   "full_sha256": "88e269b4431f547a35912f313a62319dd2632b199887ca8b21b33e15c15dc5e6"
+  },
+  "set_e": {
+   "chip": "adaptec4",
+   "budget": 2000,
+   "sha256": "109c4da50397e8526b6cf21b2ea77053ec666437b88789c2b6feb49b82e3fbbe",
+   "full_sha256": "7342bbf3634d91a87eba43ed13cde7ed530cb160d04ec29bfa6406c17d6a98b3"
+  },
+  "set_f": {
+   "chip": "bigblue3",
+   "budget": 2000,
+   "sha256": "efe0870c8fb368a595286a7f549b82ea418847d72bbcb9b6aede7e8d62bafa70",
+   "full_sha256": "42791f5f5a692443799474f0e31aad7c7225bd0882fdb1aa7b2377447e3dc8fb"
+  },
+  "set_g": {
+   "chip": "superblue18",
+   "budget": 2000,
+   "sha256": "d566990b33dcb43c703c5a17c5d0bfea57d0b41f6842d4bc6d13fcf867b44199",
+   "full_sha256": "b31b025d87df056931fe1c80347ca88cb4dc5b061c482fe55106ed35ca25ebf5"
+  },
+  "set_h": {
+   "chip": "superblue4",
+   "budget": 2000,
+   "sha256": "ea54db96cd1c47669d08006e34a1875bd663160812064af923c477453ac95079",
+   "full_sha256": "d2d2d52284593a7a743fb54a3dec8a198f9377ea60d3d674f1b90e76696c5a59"
+  },
+  "set_i": {
+   "chip": "superblue16",
+   "budget": 2000,
+   "sha256": "245822b84dc5278df3d0817321094faf10f32dd619c790b02cecac5c0ed98828",
+   "full_sha256": "22a4a808d354a61510efd981ce551ef773cb58ea46d63a1482075b101cf1e7a6"
+  }
+ }
+}

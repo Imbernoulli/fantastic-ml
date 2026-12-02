@@ -1,0 +1,10 @@
+{
+  "jacobian-lens": {
+    "PYTHONPATH": "/workspace/jacobian-lens:${PYTHONPATH}",
+    "HF_HUB_OFFLINE": "1",
+    "TRANSFORMERS_OFFLINE": "1",
+    "TOKENIZERS_PARALLELISM": "false",
+    "OMP_NUM_THREADS": "8",
+    "PYTHONDONTWRITEBYTECODE": "1"
+  }
+}

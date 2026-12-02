@@ -180,6 +180,17 @@ their licences and sources.
 - torch_grokking — MIT — https://github.com/atveit/torch_grokking @ aaeb52c
 - MNIST — none stated at the source — https://ossci-datasets.s3.amazonaws.com/mnist/{train-images-idx3-ubyte,train-labels-idx1-ubyte,t10k-images-idx3-ubyte,t10k-labels-idx1-ubyte}.gz
 
+## llm-activation-readout-lens
+
+- base image pytorch/pytorch:2.5.1-cuda12.1-cudnn9-devel — BSD-3-Clause — docker.io/pytorch/pytorch:2.5.1-cuda12.1-cudnn9-devel
+- jacobian-lens — Apache-2.0 — https://github.com/anthropics/jacobian-lens @581d398613e5602a5af361e1c34d3a92ea82ba8e
+- jlens lens-eval prompt sets — Apache-2.0 — https://github.com/anthropics/jacobian-lens @581d398613e5602a5af361e1c34d3a92ea82ba8e data/evaluations
+- WikiText-103 train paragraphs — CC BY-SA 3.0 and GFDL — https://huggingface.co/datasets/Salesforce/wikitext @b08601e04326c79dfdd32d625aee71d232d685c3
+- WikiText-103 validation and test paragraphs — CC BY-SA 3.0 and GFDL — https://huggingface.co/datasets/Salesforce/wikitext @b08601e04326c79dfdd32d625aee71d232d685c3
+- allenai/Olmo-3-1025-7B weights and tokenizer — Apache-2.0 — https://huggingface.co/allenai/Olmo-3-1025-7B @a81bae42db3975be1671e27b9c9a56da1a9f980f
+- Gemma 3 4B — Gemma Terms of Use — https://huggingface.co/unsloth/gemma-3-4b-pt @52aba93981c6ad7712b030eb6dd496ece1d279d6
+- Qwen/Qwen3.5-4B weights and tokenizer — Apache-2.0 — https://huggingface.co/Qwen/Qwen3.5-4B @851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a
+
 ## llm-conditional-memory-design
 
 - base image pytorch/pytorch:2.5.1-cuda12.1-cudnn9-devel — BSD-3-Clause — docker.io/pytorch/pytorch:2.5.1-cuda12.1-cudnn9-devel
@@ -1011,7 +1022,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-### causal-forcing, CORL, supermimic
+### causal-forcing, jacobian-lens, CORL, supermimic
 
 ```text
                                  Apache License

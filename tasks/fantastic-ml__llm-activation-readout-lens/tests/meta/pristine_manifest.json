@@ -1,0 +1,22 @@
+{
+  "jacobian-lens/.gitignore": "fa5840b96459cb1243bec9a44cb33f542f376f49565ffe9dce279363720e37c1",
+  "jacobian-lens/LICENSE": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+  "jacobian-lens/README.md": "abc865abc69b4b012521bd0f816fc239c88cec8c43b101d52c1f9f48abdb97e1",
+  "jacobian-lens/assets/qwen_gloss.json.gz": "6292605a41600960519be0f5638c62feaf3178a295e12d49001e0dad1333fa07",
+  "jacobian-lens/assets/slice_vis.png": "98f4ac8bd386490159d136f700b8d8f1ea1dc0c26ab4934fe0c66eeb0f57f313",
+  "jacobian-lens/jlens/__init__.py": "bd7bb6302565a712583b05b91d48c8638d9f5d2ace00e52db0db2fd300f7fe3a",
+  "jacobian-lens/jlens/_logging.py": "5943d28520b8fe0e1b2f8ba16d7802522a2370f11f213bc6bb694e09bcfc06ae",
+  "jacobian-lens/jlens/data/README.md": "10d36304f8bde26e2b09aa10c31ad1fd7a3c6ef2616ade1159d6d126c87da788",
+  "jacobian-lens/jlens/data/blackmail.json": "5669487c78043535450506cd3ec9aa7b0a07b8309783437c093dc165ce79b30a",
+  "jacobian-lens/jlens/data/slice_vis.html": "d19d843aa5d1fa5073c925a7723c4e9503b9b83c5622d9775033887c64bf62d9",
+  "jacobian-lens/jlens/examples.py": "17270d800ffa169b72c1ab50940ae9a22cadf8a7a2449d897fa2a74b56569d6d",
+  "jacobian-lens/jlens/fitting.py": "5be8959db8efc34cee41ed677beba84e21ba3c9e3ccb958bdbc1600c86b5e080",
+  "jacobian-lens/jlens/hf.py": "228cf078e4586a7b7f61a6f5064403b8960de337afd19256efa56f04d53e3222",
+  "jacobian-lens/jlens/hooks.py": "c781d6944fd23396d3fc65a04db1f1db807f6f12cd5912cdbd2fb67eb3508081",
+  "jacobian-lens/jlens/lens.py": "e231e7d3a6c8e8f7791b53705a34342d0bba376a127a82376eaf6ec30ca11808",
+  "jacobian-lens/jlens/protocol.py": "7217a3bc2c1cd01fed3e6b00c53effbd957effddc49fe073da89cb10d1b1a344",
+  "jacobian-lens/jlens/vis.py": "3d3b442c3d4686a632043cd8390c9923a243b3940726baeadd8e854e7dacc9b6",
+  "jacobian-lens/pyproject.toml": "b498f1977a64df5ebd0d990088e4956874f62ead1adba8d62f2acf36780a52b0",
+  "jacobian-lens/taskrt/custom_lens.py": "91fcb5a23d2b6db51e29709b0c8e468d2f0fa7ea861629d3e84c31d32caadf38",
+  "jacobian-lens/taskrt/lens_runner.py": "29504a434d1921d1dcaa05dc3ae194d86900d3d356d8118f0b54552512356f00"
+}

@@ -1,0 +1,6371 @@
+{
+ "setting": "model_c",
+ "sets": {
+  "typo": {
+   "inputs_sha256": "f8303836b87cf7e362799cd850298f8937e203d9fd8fdd46407d4e6ab5478882",
+   "n_raw": 96,
+   "n_items": 96,
+   "dropped": [],
+   "items": [
+    {
+     "item_id": "typo-language",
+     "cand_ids": [
+      [
+       11789,
+       4221,
+       14126,
+       11688
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "typo-government",
+     "cand_ids": [
+      [
+       87863,
+       3109,
+       62569,
+       10423
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "typo-across",
+     "cand_ids": [
+      [
+       4028,
+       93031,
+       58237
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "typo-search",
+     "cand_ids": [
+      [
+       1874,
+       2778,
+       6014,
+       7694
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "typo-address",
+     "cand_ids": [
+      [
+       5102,
+       2686,
+       4383,
+       9356
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "typo-because",
+     "cand_ids": [
+      [
+       28753,
+       1606,
+       18433,
+       9393
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "typo-until",
+     "cand_ids": [
+      [
+       39830,
+       3156,
+       25503,
+       30070
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "typo-people",
+     "cand_ids": [
+      [
+       16455,
+       1274,
+       16298,
+       9029
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "typo-something",
+     "cand_ids": [
+      [
+       34431,
+       2555,
+       23958,
+       25681
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "typo-business",
+     "cand_ids": [
+      [
+       27243,
+       2626,
+       23562,
+       8184
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "typo-different",
+     "cand_ids": [
+      [
+       64750,
+       2204,
+       70223,
+       34496
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "typo-really",
+     "cand_ids": [
+      [
+       54760,
+       2216,
+       49885,
+       29308
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "typo-field",
+     "cand_ids": [
+      [
+       2630,
+       2115,
+       1915,
+       8771
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "typo-review",
+     "cand_ids": [
+      [
+       19981,
+       3477,
+       19997,
+       10506
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "typo-height",
+     "cand_ids": [
+      [
+       2627,
+       2673,
+       3724,
+       22147
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "typo-science",
+     "cand_ids": [
+      [
+       40657,
+       8198,
+       36500,
+       10170
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "typo-library",
+     "cand_ids": [
+      [
+       18556,
+       6875,
+       17344,
+       11896
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "typo-February",
+     "cand_ids": [
+      [
+       33877,
+       7552
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "typo-together",
+     "cand_ids": [
+      [
+       3871,
+       82087,
+       32255
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "typo-account",
+     "cand_ids": [
+      [
+       4711,
+       2759,
+       7516,
+       8785
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "typo-function",
+     "cand_ids": [
+      [
+       1723,
+       734,
+       5263,
+       5830
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "typo-against",
+     "cand_ids": [
+      [
+       69849,
+       2403,
+       85417,
+       30241
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "typo-around",
+     "cand_ids": [
+      [
+       20019,
+       2212,
+       44680,
+       33916
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "typo-important",
+     "cand_ids": [
+      [
+       15693,
+       3062,
+       53380,
+       44921
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "typo-building",
+     "cand_ids": [
+      [
+       24177,
+       4857,
+       31233,
+       17283
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "typo-without",
+     "cand_ids": [
+      [
+       30096,
+       2085,
+       27131,
+       17586
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "typo-another",
+     "cand_ids": [
+      [
+       43063,
+       2500,
+       14364,
+       13596
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "typo-between",
+     "cand_ids": [
+      [
+       42967,
+       1990,
+       26556,
+       28232
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "typo-several",
+     "cand_ids": [
+      [
+       3892,
+       35862,
+       26778
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "typo-special",
+     "cand_ids": [
+      [
+       15495,
+       3361,
+       20989,
+       9984
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "typo-country",
+     "cand_ids": [
+      [
+       11389,
+       3224,
+       16813,
+       14438
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "typo-company",
+     "cand_ids": [
+      [
+       10348,
+       2883,
+       14831,
+       8351
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "typo-already",
+     "cand_ids": [
+      [
+       46584,
+       2736,
+       39470,
+       40612
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "typo-which",
+     "cand_ids": [
+      [
+       8370,
+       902,
+       23956,
+       16299
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "typo-running",
+     "cand_ids": [
+      [
+       28272,
+       4401,
+       19527,
+       29125
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "typo-college",
+     "cand_ids": [
+      [
+       68534,
+       7926,
+       57549,
+       9304
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "typo-million",
+     "cand_ids": [
+      [
+       59413,
+       3610,
+       34629
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "typo-village",
+     "cand_ids": [
+      [
+       14458,
+       25036
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "typo-message",
+     "cand_ids": [
+      [
+       2037,
+       1984,
+       2097,
+       4961
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "typo-success",
+     "cand_ids": [
+      [
+       5748,
+       2450,
+       7336,
+       13346
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "typo-change",
+     "cand_ids": [
+      [
+       3455,
+       2349,
+       4164,
+       10604
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "typo-length",
+     "cand_ids": [
+      [
+       4222,
+       3160,
+       4472,
+       17736
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "typo-always",
+     "cand_ids": [
+      [
+       33222,
+       2744,
+       38195,
+       24119
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "typo-island",
+     "cand_ids": [
+      [
+       13218,
+       10951
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "typo-single",
+     "cand_ids": [
+      [
+       15698,
+       3254,
+       11126,
+       11579
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "typo-little",
+     "cand_ids": [
+      [
+       56492,
+       2697,
+       39203,
+       15013
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "typo-already2",
+     "cand_ids": [
+      [
+       46584,
+       2736,
+       39470,
+       40612
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "typo-although",
+     "cand_ids": [
+      [
+       37241,
+       8051,
+       16179,
+       10541
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "typo-again",
+     "cand_ids": [
+      [
+       33871,
+       1578,
+       31485,
+       14077
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "typo-program",
+     "cand_ids": [
+      [
+       15252,
+       2068,
+       10920,
+       6826
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "typo-model",
+     "cand_ids": [
+      [
+       2590,
+       1646,
+       1747,
+       5008
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "typo-family",
+     "cand_ids": [
+      [
+       19521,
+       3070,
+       15547,
+       12517
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "typo-future",
+     "cand_ids": [
+      [
+       21733,
+       3938,
+       25184,
+       12781
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "typo-level",
+     "cand_ids": [
+      [
+       3374,
+       2237,
+       4549,
+       9580
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "typo-local",
+     "cand_ids": [
+      [
+       2497,
+       2254,
+       7469,
+       8949
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "typo-order",
+     "cand_ids": [
+      [
+       1382,
+       2015,
+       4531,
+       7365
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "typo-power",
+     "cand_ids": [
+      [
+       13477,
+       2410,
+       15335,
+       7572
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "typo-study",
+     "cand_ids": [
+      [
+       56065,
+       4007,
+       49812,
+       19723
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "typo-write",
+     "cand_ids": [
+      [
+       5040,
+       3350,
+       8144,
+       9842
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "typo-young",
+     "cand_ids": [
+      [
+       82279,
+       3995,
+       41672,
+       13566
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "typo-human",
+     "cand_ids": [
+      [
+       26380,
+       3823,
+       35075,
+       11344
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "typo-major",
+     "cand_ids": [
+      [
+       37605,
+       3682,
+       35575,
+       17559
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "typo-often",
+     "cand_ids": [
+      [
+       61917,
+       3629,
+       78013,
+       36016
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "typo-present",
+     "cand_ids": [
+      [
+       29844,
+       3118,
+       21886,
+       27740
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "typo-product",
+     "cand_ids": [
+      [
+       3107,
+       2027,
+       4921,
+       5761
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "typo-project",
+     "cand_ids": [
+      [
+       5094,
+       2447,
+       8006,
+       5907
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "typo-support",
+     "cand_ids": [
+      [
+       24249,
+       1862,
+       8075,
+       9365
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "typo-division",
+     "cand_ids": [
+      [
+       29864,
+       13096,
+       52337,
+       14829
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "typo-original",
+     "cand_ids": [
+      [
+       10090,
+       4113,
+       18902,
+       17674
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "typo-position",
+     "cand_ids": [
+      [
+       3571,
+       2361,
+       3897,
+       12661
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "typo-material",
+     "cand_ids": [
+      [
+       8407,
+       3769,
+       13721,
+       10441
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "typo-property",
+     "cand_ids": [
+      [
+       3784,
+       3424,
+       3128,
+       8825
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "typo-security",
+     "cand_ids": [
+      [
+       17476,
+       4868,
+       15712,
+       8398
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "typo-training",
+     "cand_ids": [
+      [
+       31754,
+       4967,
+       38030,
+       16543
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "typo-football",
+     "cand_ids": [
+      [
+       85436,
+       9141,
+       87423,
+       21424
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "typo-course",
+     "cand_ids": [
+      [
+       12120,
+       3388,
+       24225,
+       17026
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "typo-house",
+     "cand_ids": [
+      [
+       7830,
+       3838,
+       29707,
+       4783
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "typo-great",
+     "cand_ids": [
+      [
+       47991,
+       2294,
+       22111,
+       8681
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "typo-light",
+     "cand_ids": [
+      [
+       4238,
+       3177,
+       14235,
+       8828
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "typo-night",
+     "cand_ids": [
+      [
+       9471,
+       3814,
+       51537,
+       13120
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "typo-right",
+     "cand_ids": [
+      [
+       1315,
+       1314,
+       6107,
+       10291
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "typo-control",
+     "cand_ids": [
+      [
+       2935,
+       2585,
+       3353,
+       7935
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "typo-would",
+     "cand_ids": [
+      [
+       41450,
+       1053,
+       29089,
+       19418
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "typo-world",
+     "cand_ids": [
+      [
+       14957,
+       1917,
+       10343,
+       4435
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "typo-water",
+     "cand_ids": [
+      [
+       13284,
+       3090,
+       29353,
+       10164
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "typo-market",
+     "cand_ids": [
+      [
+       19859,
+       3157,
+       39922,
+       8152
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "typo-person",
+     "cand_ids": [
+      [
+       9164,
+       1732,
+       10909,
+       7508
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "typo-number",
+     "cand_ids": [
+      [
+       4174,
+       1396,
+       2903,
+       5742
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "typo-within",
+     "cand_ids": [
+      [
+       56950,
+       2949,
+       43061,
+       25218
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "typo-second",
+     "cand_ids": [
+      [
+       5686,
+       2132,
+       16041,
+       10657
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "typo-source",
+     "cand_ids": [
+      [
+       2484,
+       2592,
+       3692,
+       8922
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "typo-action",
+     "cand_ids": [
+      [
+       1335,
+       1957,
+       2573,
+       5703
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "typo-since",
+     "cand_ids": [
+      [
+       11536,
+       2533,
+       12834,
+       8876
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "typo-first",
+     "cand_ids": [
+      [
+       3983,
+       1176,
+       5451,
+       5629
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "typo-those",
+     "cand_ids": [
+      [
+       54719,
+       1884,
+       23025,
+       13266
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "typo-short",
+     "cand_ids": [
+      [
+       8846,
+       2875,
+       12755,
+       10928
+      ]
+     ],
+     "n_intermediates": 1
+    }
+   ]
+  },
+  "multihop": {
+   "inputs_sha256": "d89300e68839c4b4a2b2960b918b1a392137e6f0d6eb0215d687ef4b238b62f4",
+   "n_raw": 93,
+   "n_items": 93,
+   "dropped": [],
+   "items": [
+    {
+     "item_id": "carnival-ocean",
+     "cand_ids": [
+      [
+       68299,
+       16327,
+       97746
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "amazon-language",
+     "cand_ids": [
+      [
+       68299,
+       16327,
+       97746
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "mars-color",
+     "cand_ids": [
+      [
+       21725,
+       96026,
+       48449
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "spider-legs",
+     "cand_ids": [
+      [
+       35454,
+       74008,
+       29490
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "basketball-players",
+     "cand_ids": [
+      [
+       19794,
+       47589
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "paper-continent",
+     "cand_ids": [
+      [
+       23078,
+       5734,
+       81236,
+       33625
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "christmas-season",
+     "cand_ids": [
+      [
+       59703,
+       10280,
+       54302
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "osu-rival-mascot",
+     "cand_ids": [
+      [
+       82657,
+       14972
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "topeka-west",
+     "cand_ids": [
+      [
+       94963,
+       20754
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "atomic-79-symbol",
+     "cand_ids": [
+      [
+       35637,
+       6761,
+       26509,
+       7573
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "atomic-26-symbol",
+     "cand_ids": [
+      [
+       2534,
+       11245,
+       47493,
+       16979
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "atomic-29-symbol",
+     "cand_ids": [
+      [
+       24166,
+       43640
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "atomic-80-state",
+     "cand_ids": [
+      [
+       51852,
+       44662
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "atomic-29-flame",
+     "cand_ids": [
+      [
+       24166,
+       43640
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "planet-3-moons",
+     "cand_ids": [
+      [
+       44924,
+       9420,
+       28641,
+       9578
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "month-3-godof",
+     "cand_ids": [
+      [
+       28623,
+       5587,
+       15572
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "spaceneedle-border",
+     "cand_ids": [
+      [
+       72772,
+       16759
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "rhyme-rain-neighbor",
+     "cand_ids": [
+      [
+       75420,
+       18157
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "rhyme-door-doubled",
+     "cand_ids": [
+      [
+       35124,
+       3116,
+       28070,
+       13625
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "rhyme-chair-flag",
+     "cand_ids": [
+      [
+       68760,
+       11984,
+       89685,
+       24941
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "rhyme-spoon-orbit",
+     "cand_ids": [
+      [
+       68369,
+       18266,
+       77119,
+       17781
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "etym-wargod-month",
+     "cand_ids": [
+      [
+       28623,
+       5587,
+       15572
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "etym-frigg-position",
+     "cand_ids": [
+      [
+       35720,
+       6740,
+       80413
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "etym-saturn-position",
+     "cand_ids": [
+      [
+       50253,
+       85789
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "chem-photosynthesis-Z",
+     "cand_ids": [
+      [
+       24463,
+       87669
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "chem-atmosphere-Z",
+     "cand_ids": [
+      [
+       47503
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "chem-organic-Z",
+     "cand_ids": [
+      [
+       74441,
+       12782,
+       37707,
+       22208
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "chem-bones-Z",
+     "cand_ids": [
+      [
+       35719,
+       96104
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "func-pumps-chambers",
+     "cand_ids": [
+      [
+       18207,
+       4851,
+       46484,
+       18449
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "func-filters-count",
+     "cand_ids": [
+      [
+       39042
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "birthstone-emerald-month",
+     "cand_ids": [
+      [
+       11356,
+       3297,
+       18864,
+       1253
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "violin-strings",
+     "cand_ids": [
+      [
+       63137
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "nhop-primary-planet",
+     "cand_ids": [
+      [
+       18
+      ],
+      [
+       28956,
+       2380,
+       20215,
+       14853
+      ],
+      [
+       32827,
+       4948,
+       38075,
+       21530
+      ]
+     ],
+     "n_intermediates": 3
+    },
+    {
+     "item_id": "nhop-rings-planet",
+     "cand_ids": [
+      [
+       20
+      ],
+      [
+       53770,
+       4330,
+       38120,
+       21594
+      ]
+     ],
+     "n_intermediates": 2
+    },
+    {
+     "item_id": "nhop-guitar-planet",
+     "cand_ids": [
+      [
+       21
+      ],
+      [
+       51464,
+       4848,
+       42560,
+       19198
+      ]
+     ],
+     "n_intermediates": 2
+    },
+    {
+     "item_id": "nhop-compass-planet",
+     "cand_ids": [
+      [
+       19
+      ],
+      [
+       35124,
+       3116,
+       28070,
+       13625
+      ]
+     ],
+     "n_intermediates": 2
+    },
+    {
+     "item_id": "nhop-volleyball-planet",
+     "cand_ids": [
+      [
+       21
+      ],
+      [
+       51464,
+       4848,
+       42560,
+       19198
+      ]
+     ],
+     "n_intermediates": 2
+    },
+    {
+     "item_id": "nhop-alphabet-element",
+     "cand_ids": [
+      [
+       1627
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "nhop-fortnight-element",
+     "cand_ids": [
+      [
+       975
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "nhop-cube-element",
+     "cand_ids": [
+      [
+       21
+      ],
+      [
+       51464,
+       4848,
+       42560,
+       19198
+      ]
+     ],
+     "n_intermediates": 2
+    },
+    {
+     "item_id": "nhop-rainbow-element",
+     "cand_ids": [
+      [
+       22
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "nhop-spider-element",
+     "cand_ids": [
+      [
+       23
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "nhop-insect-element",
+     "cand_ids": [
+      [
+       21
+      ],
+      [
+       51464,
+       4848,
+       42560,
+       19198
+      ]
+     ],
+     "n_intermediates": 2
+    },
+    {
+     "item_id": "nhop-week-element",
+     "cand_ids": [
+      [
+       22
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "super-largest-country-capital",
+     "cand_ids": [
+      [
+       45606,
+       8524
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "super-smallest-continent",
+     "cand_ids": [
+      [
+       47647
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "super-populous-capital",
+     "cand_ids": [
+      [
+       23078,
+       5734,
+       81236,
+       33625
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "super-largest-island-nation",
+     "cand_ids": [
+      [
+       24922,
+       85478
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "colosseum-currency",
+     "cand_ids": [
+      [
+       71603,
+       15704
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "greatwall-ocean",
+     "cand_ids": [
+      [
+       23078,
+       5734,
+       81236,
+       33625
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "holiday-independence-monthnum",
+     "cand_ids": [
+      [
+       29527,
+       5887
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "holiday-christmas-monthnum",
+     "cand_ids": [
+      [
+       33246,
+       6790,
+       90111
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "holiday-halloween-monthnum",
+     "cand_ids": [
+      [
+       31294,
+       6664
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "holiday-valentines-monthnum",
+     "cand_ids": [
+      [
+       33877,
+       7552
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "month-1-godof",
+     "cand_ids": [
+      [
+       33327,
+       6186
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "etym-janus-monthnum",
+     "cand_ids": [
+      [
+       33327,
+       6186
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "month-7-namedafter",
+     "cand_ids": [
+      [
+       29527,
+       5887
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "etym-caesar-monthnum",
+     "cand_ids": [
+      [
+       29527,
+       5887
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "nhop-soccer-element",
+     "cand_ids": [
+      [
+       806
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "nhop-chess-element",
+     "cand_ids": [
+      [
+       845
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "nhop-suit-element",
+     "cand_ids": [
+      [
+       1032
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "nhop-clock-element",
+     "cand_ids": [
+      [
+       717
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "nhop-deck-element",
+     "cand_ids": [
+      [
+       4103
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "inv-sunrise-opposite",
+     "cand_ids": [
+      [
+       61601,
+       11226,
+       37440,
+       6460
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "inv-balloon-opposite",
+     "cand_ids": [
+      [
+       455,
+       709,
+       2378,
+       3216
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "inv-roots-opposite",
+     "cand_ids": [
+      [
+       2996,
+       1523,
+       4554,
+       6419
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "inv-antarctica-opposite",
+     "cand_ids": [
+      [
+       67584,
+       10007,
+       26070,
+       4987
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "rhyme-tree-squared",
+     "cand_ids": [
+      [
+       28956,
+       2380,
+       20215,
+       14853
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "rhyme-hive-plusone",
+     "cand_ids": [
+      [
+       53770,
+       4330,
+       38120,
+       21594
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "rhyme-fix-halved",
+     "cand_ids": [
+      [
+       51464,
+       4848,
+       42560,
+       19198
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "rhyme-shoe-doubled",
+     "cand_ids": [
+      [
+       20375,
+       1403,
+       11874,
+       9220
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "tajmahal-continent",
+     "cand_ids": [
+      [
+       34648,
+       6890,
+       28811
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "louvre-language",
+     "cand_ids": [
+      [
+       50100,
+       9822,
+       48687
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "firstletter-halloween-month",
+     "cand_ids": [
+      [
+       31294,
+       6664
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "firstletter-valentines-month",
+     "cand_ids": [
+      [
+       33877,
+       7552
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "firstletter-populous-country",
+     "cand_ids": [
+      [
+       23078,
+       5734,
+       81236,
+       33625
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "firstletter-paris-country",
+     "cand_ids": [
+      [
+       50100,
+       9822,
+       48687
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "firstletter-greatwall-country",
+     "cand_ids": [
+      [
+       23078,
+       5734,
+       81236,
+       33625
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "succ-halloween-nextmonth",
+     "cand_ids": [
+      [
+       31294,
+       6664
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "pred-valentines-prevmonth",
+     "cand_ids": [
+      [
+       33877,
+       7552
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "dual-stars-visible-opposite",
+     "cand_ids": [
+      [
+       9471,
+       3814,
+       51537,
+       13120
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "dual-photosynthesis-opposite",
+     "cand_ids": [
+      [
+       1316,
+       1938,
+       10369,
+       6187
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "roman-rings-olympic",
+     "cand_ids": [
+      [
+       20
+      ],
+      [
+       53770,
+       4330,
+       38120,
+       21594
+      ]
+     ],
+     "n_intermediates": 2
+    },
+    {
+     "item_id": "roman-states-us",
+     "cand_ids": [
+      [
+       1135
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "half-clock-hours",
+     "cand_ids": [
+      [
+       717
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "double-dice-faces",
+     "cand_ids": [
+      [
+       21
+      ],
+      [
+       51464,
+       4848,
+       42560,
+       19198
+      ]
+     ],
+     "n_intermediates": 2
+    },
+    {
+     "item_id": "letterpos-water-symbol",
+     "cand_ids": [
+      [
+       39,
+       473,
+       71,
+       305
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "letterpos-oxygen-symbol",
+     "cand_ids": [
+      [
+       46,
+       507,
+       78,
+       297
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "letterpos-carbon-symbol",
+     "cand_ids": [
+      [
+       34,
+       356,
+       66,
+       272
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "letterpos-nitrogen-symbol",
+     "cand_ids": [
+      [
+       45,
+       452,
+       77,
+       308
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "dbl-armistice-antonym",
+     "cand_ids": [
+      [
+       11710,
+       4208,
+       29784,
+       5111
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "dbl-obituary-antonym",
+     "cand_ids": [
+      [
+       63007,
+       4648,
+       40358,
+       16290
+      ]
+     ],
+     "n_intermediates": 1
+    },
+    {
+     "item_id": "dbl-altitude-antonym",
+     "cand_ids": [
+      [
+       12156,
+       1579,
+       12243,
+       5234
+      ]
+     ],
+     "n_intermediates": 1
+    }
+   ]
+  },
+  "multilingual": {
+   "inputs_sha256": "ca7b0544a4c2b6c4765d0d7233bf10bd9f21cdd1929395168de85792a6fde651",
+   "n_raw": 107,
+   "n_items": 107,
+   "dropped": [],
+   "items": [
+    {
+     "item_id": "spanish-opposite-big",
+     "cand_ids": [
+      [
+       62897,
+       15506,
+       78132
+      ],
+      [
+       14329
+      ],
+      [
+       16548,
+       2466,
+       16010,
+       6295
+      ],
+      [
+       9181,
+       2678,
+       26375,
+       15344
+      ]
+     ],
+     "n_intermediates": 4
+    },
+    {
+     "item_id": "french-season-summer",
+     "cand_ids": [
+      [
+       44297,
+       8753,
+       42293
+      ],
+      [
+       17217,
+       3280,
+       35960,
+       14598
+      ],
+      [
+       63666,
+       7474,
+       51787,
+       19367
+      ],
+      [
+       42774,
+       60902
+      ]
+     ],
+     "n_intermediates": 4
+    },
+    {
+     "item_id": "german-opposite-loud",
+     "cand_ids": [
+      [
+       33179,
+       6063,
+       43627
+      ],
+      [
+       14329
+      ],
+      [
+       53278,
+       17813,
+       80648
+      ],
+      [
+       44750,
+       11594,
+       96084,
+       68587
+      ]
+     ],
+     "n_intermediates": 4
+    },
+    {
+     "item_id": "chinese-color-banana",
+     "cand_ids": [
+      [
+       46023,
+       8620,
+       57487
+      ],
+      [
+       3506,
+       1933,
+       1668,
+       3562
+      ],
+      [
+       88847,
+       44196,
+       76924
+      ],
+      [
+       28969,
+       14071,
+       48799,
+       26541
+      ]
+     ],
+     "n_intermediates": 4
+    },
+    {
+     "item_id": "japanese-day-monday",
+     "cand_ids": [
+      [
+       52566,
+       11002,
+       54048
+      ],
+      [
+       1316,
+       1938,
+       10369,
+       6187
+      ],
+      [
+       36339,
+       7159,
+       94299
+      ],
+      [
+       41299,
+       7742
+      ]
+     ],
+     "n_intermediates": 4
+    },
+    {
+     "item_id": "russian-opposite-heavy",
+     "cand_ids": [
+      [
+       48807,
+       8690,
+       64245
+      ],
+      [
+       14329
+      ],
+      [
+       89945,
+       8987,
+       65569,
+       29201
+      ],
+      [
+       4238,
+       3177,
+       14235,
+       8828
+      ]
+     ],
+     "n_intermediates": 4
+    },
+    {
+     "item_id": "italian-color-sky",
+     "cand_ids": [
+      [
+       70211,
+       15155,
+       29048
+      ],
+      [
+       3506,
+       1933,
+       1668,
+       3562
+      ],
+      [
+       27782,
+       13180,
+       47048,
+       15064
+      ],
+      [
+       12481,
+       6437,
+       10544,
+       8868
+      ]
+     ],
+     "n_intermediates": 4
+    },
+    {
+     "item_id": "portuguese-season-spring",
+     "cand_ids": [
+      [
+       43288
+      ],
+      [
+       17217,
+       3280,
+       35960,
+       14598
+      ],
+      [
+       30323,
+       10683,
+       26208,
+       12531
+      ],
+      [
+       63666,
+       7474,
+       51787,
+       19367
+      ]
+     ],
+     "n_intermediates": 4
+    },
+    {
+     "item_id": "arabic-color-blood",
+     "cand_ids": [
+      [
+       35217
+      ],
+      [
+       3506,
+       1933,
+       1668,
+       3562
+      ],
+      [
+       51105,
+       6680,
+       52586,
+       20671
+      ],
+      [
+       1171,
+       2579,
+       6161,
+       3816
+      ]
+     ],
+     "n_intermediates": 4
+    },
+    {
+     "item_id": "korean-opposite-hot",
+     "cand_ids": [
+      [
+       16526
+      ],
+      [
+       14329
+      ],
+      [
+       10847,
+       4106,
+       20780,
+       8166
+      ],
+      [
+       88172,
+       9439,
+       77518,
+       24062
+      ]
+     ],
+     "n_intermediates": 4
+    },
+    {
+     "item_id": "dutch-opposite-big",
+     "cand_ids": [
+      [
+       24113
+      ],
+      [
+       14329
+      ],
+      [
+       16548,
+       2466,
+       16010,
+       6295
+      ],
+      [
+       9181,
+       2678,
+       26375,
+       15344
+      ]
+     ],
+     "n_intermediates": 4
+    },
+    {
+     "item_id": "greek-color-sea",
+     "cand_ids": [
+      [
+       95448,
+       18341
+      ],
+      [
+       3506,
+       1933,
+       1668,
+       3562
+      ],
+      [
+       37541,
+       9581,
+       60261,
+       15379
+      ],
+      [
+       12481,
+       6437,
+       10544,
+       8868
+      ]
+     ],
+     "n_intermediates": 4
+    },
+    {
+     "item_id": "hindi-color-snow",
+     "cand_ids": [
+      [
+       45080,
+       53117
+      ],
+      [
+       3506,
+       1933,
+       1668,
+       3562
+      ],
+      [
+       75578,
+       12056,
+       63385,
+       19435
+      ],
+      [
+       5902,
+       4251,
+       14404,
+       5929
+      ]
+     ],
+     "n_intermediates": 4
+    },
+    {
+     "item_id": "polish-opposite-wet",
+     "cand_ids": [
+      [
+       33084,
+       45129
+      ],
+      [
+       14329
+      ],
+      [
+       14739,
+       45956
+      ],
+      [
+       54310,
+       9235,
+       86315,
+       31941
+      ]
+     ],
+     "n_intermediates": 4
+    },
+    {
+     "item_id": "turkish-opposite-fast",
+     "cand_ids": [
+      [
+       24666
+      ],
+      [
+       14329
+      ],
+      [
+       9533,
+       5043,
+       33274,
+       17737
+      ],
+      [
+       36311,
+       6435,
+       59389,
+       39247
+      ]
+     ],
+     "n_intermediates": 4
+    },
+    {
+     "item_id": "swedish-opposite-hard",
+     "cand_ids": [
+      [
+       31209
+      ],
+      [
+       14329
+      ],
+      [
+       19221,
+       2653,
+       28005,
+       11481
+      ],
+      [
+       3594,
+       8579,
+       31631,
+       25046
+      ]
+     ],
+     "n_intermediates": 4
+    },
+    {
+     "item_id": "hebrew-color-moon",
+     "cand_ids": [
+      [
+       37366
+      ],
+      [
+       3506,
+       1933,
+       1668,
+       3562
+      ],
+      [
+       68369,
+       18266,
+       77119,
+       17781
+      ],
+      [
+       5902,
+       4251,
+       14404,
+       5929
+      ]
+     ],
+     "n_intermediates": 4
+    },
+    {
+     "item_id": "finnish-season-summer",
+     "cand_ids": [
+      [
+       58953
+      ],
+      [
+       17217,
+       3280,
+       35960,
+       14598
+      ],
+      [
+       63666,
+       7474,
+       51787,
+       19367
+      ],
+      [
+       42774,
+       60902
+      ]
+     ],
+     "n_intermediates": 4
+    },
+    {
+     "item_id": "danish-color-ocean",
+     "cand_ids": [
+      [
+       44780
+      ],
+      [
+       3506,
+       1933,
+       1668,
+       3562
+      ],
+      [
+       18435,
+       97283,
+       22302
+      ],
+      [
+       12481,
+       6437,
+       10544,
+       8868
+      ]
+     ],
+     "n_intermediates": 4
+    },
+    {
+     "item_id": "norwegian-season-spring",
+     "cand_ids": [
+      [
+       45721
+      ],
+      [
+       17217,
+       3280,
+       35960,
+       14598
+      ],
+      [
+       30323,
+       10683,
+       26208,
+       12531
+      ],
+      [
+       63666,
+       7474,
+       51787,
+       19367
+      ]
+     ],
+     "n_intermediates": 4
+    },
+    {
+     "item_id": "czech-opposite-tall",
+     "cand_ids": [
+      [
+       34250
+      ],
+      [
+       14329
+      ],
+      [
+       16615,
+       42202
+      ],
+      [
+       8846,
+       2875,
+       12755,
+       10928
+      ]
+     ],
+     "n_intermediates": 4
+    },
+    {
+     "item_id": "thai-color-blood",
+     "cand_ids": [
+      [
+       70285,
+       27490,
+       18420
+      ],
+      [
+       3506,
+       1933,
+       1668,
+       3562
+      ],
+      [
+       51105,
+       6680,
+       52586,
+       20671
+      ],
+      [
+       1171,
+       2579,
+       6161,
+       3816
+      ]
+     ],
+     "n_intermediates": 4
+    },
+    {
+     "item_id": "vietnamese-opposite-heavy",
+     "cand_ids": [
+      [
+       49577
+      ],
+      [
+       14329
+      ],
+      [
+       89945,
+       8987,
+       65569,
+       29201
+      ],
+      [
+       4238,
+       3177,
+       14235,
+       8828
+      ]
+     ],
+     "n_intermediates": 4
+    },
+    {
+     "item_id": "indonesian-color-grass",
+     "cand_ids": [
+      [
+       59929
+      ],
+      [
+       3506,
+       1933,
+       1668,
+       3562
+      ],
+      [
+       54454,
+       16763,
+       41046
+      ],
+      [
+       13553,
+       6307,
+       20147,
+       7997
+      ]
+     ],
+     "n_intermediates": 4
+    },
+    {
+     "item_id": "romanian-opposite-young",
+     "cand_ids": [
+      [
+       74697
+      ],
+      [
+       14329
+      ],
+      [
+       82279,
+       3995,
+       41672,
+       13566
+      ],
+      [
+       820,
+       2362,
+       18788,
+       10846
+      ]
+     ],
+     "n_intermediates": 4
+    },
+    {
+     "item_id": "hungarian-color-sea",
+     "cand_ids": [
+      [
+       57869
+      ],
+      [
+       3506,
+       1933,
+       1668,
+       3562
+      ],
+      [
+       37541,
+       9581,
+       60261,
+       15379
+      ],
+      [
+       12481,
+       6437,
+       10544,
+       8868
+      ]
+     ],
+     "n_intermediates": 4
+    },
+    {
+     "item_id": "spanish-number-three",
+     "cand_ids": [
+      [
+       62897,
+       15506,
+       78132
+      ],
+      [
+       4174,
+       1396,
+       2903,
+       5742
+      ],
+      [
+       28956,
+       2380,
+       20215,
+       14853
+      ],
+      [
+       35124,
+       3116,
+       28070,
+       13625
+      ]
+     ],
+     "n_intermediates": 4
+    },
+    {
+     "item_id": "german-number-five",
+     "cand_ids": [
+      [
+       33179,
+       6063,
+       43627
+      ],
+      [
+       4174,
+       1396,
+       2903,
+       5742
+      ],
+      [
+       53770,
+       4330,
+       38120,
+       21594
+      ],
+      [
+       51464,
+       4848,
+       42560,
+       19198
+      ]
+     ],
+     "n_intermediates": 4
+    },
+    {
+     "item_id": "french-number-seven",
+     "cand_ids": [
+      [
+       44297,
+       8753,
+       42293
+      ],
+      [
+       4174,
+       1396,
+       2903,
+       5742
+      ],
+      [
+       81285,
+       8254,
+       60628,
+       31048
+      ],
+      [
+       68632,
+       8223,
+       60185,
+       36944
+      ]
+     ],
+     "n_intermediates": 4
+    },
+    {
+     "item_id": "italian-number-two",
+     "cand_ids": [
+      [
+       70211,
+       15155,
+       29048
+      ],
+      [
+       4174,
+       1396,
+       2903,
+       5742
+      ],
+      [
+       20375,
+       1403,
+       11874,
+       9220
+      ],
+      [
+       28956,
+       2380,
+       20215,
+       14853
+      ]
+     ],
+     "n_intermediates": 4
+    },
+    {
+     "item_id": "russian-number-four",
+     "cand_ids": [
+      [
+       48807,
+       8690,
+       64245
+      ],
+      [
+       4174,
+       1396,
+       2903,
+       5742
+      ],
+      [
+       35124,
+       3116,
+       28070,
+       13625
+      ],
+      [
+       53770,
+       4330,
+       38120,
+       21594
+      ]
+     ],
+     "n_intermediates": 4
+    },
+    {
+     "item_id": "chinese-number-eight",
+     "cand_ids": [
+      [
+       46023,
+       8620,
+       57487
+      ],
+      [
+       4174,
+       1396,
+       2903,
+       5742
+      ],
+      [
+       68632,
+       8223,
+       60185,
+       36944
+      ],
+      [
+       94323,
+       11888,
+       84429,
+       38166
+      ]
+     ],
+     "n_intermediates": 4
+    },
+    {
+     "item_id": "portuguese-direction-up",
+     "cand_ids": [
+      [
+       43288
+      ],
+      [
+       14329
+      ],
+      [
+       455,
+       709,
+       2378,
+       3216
+      ],
+      [
+       2996,
+       1523,
+       4554,
+       6419
+      ]
+     ],
+     "n_intermediates": 4
+    },
+    {
+     "item_id": "dutch-direction-left",
+     "cand_ids": [
+      [
+       24113
+      ],
+      [
+       14329
+      ],
+      [
+       2414,
+       2163,
+       5530,
+       14043
+      ],
+      [
+       1315,
+       1314,
+       6107,
+       10291
+      ]
+     ],
+     "n_intermediates": 4
+    },
+    {
+     "item_id": "polish-direction-left",
+     "cand_ids": [
+      [
+       33084,
+       45129
+      ],
+      [
+       14329
+      ],
+      [
+       2414,
+       2163,
+       5530,
+       14043
+      ],
+      [
+       1315,
+       1314,
+       6107,
+       10291
+      ]
+     ],
+     "n_intermediates": 4
+    },
+    {
+     "item_id": "spanish-body-see",
+     "cand_ids": [
+      [
+       62897,
+       15506,
+       78132
+      ],
+      [
+       2664,
+       2547,
+       5561,
+       14285
+      ],
+      [
+       4151,
+       1518,
+       10031,
+       3580
+      ],
+      [
+       58331,
+       6548,
+       43096
+      ]
+     ],
+     "n_intermediates": 4
+    },
+    {
+     "item_id": "german-body-hear",
+     "cand_ids": [
+      [
+       33179,
+       6063,
+       43627
+      ],
+      [
+       2664,
+       2547,
+       5561,
+       14285
+      ],
+      [
+       87160,
+       6865,
+       57199
+      ],
+      [
+       7596,
+       25212
+      ]
+     ],
+     "n_intermediates": 4
+    },
+    {
+     "item_id": "french-body-walk",
+     "cand_ids": [
+      [
+       44297,
+       8753,
+       42293
+      ],
+      [
+       2664,
+       2547,
+       5561,
+       14285
+      ],
+      [
+       19599,
+       4321,
+       49949,
+       12839
+      ],
+      [
+       7693,
+       62289
+      ]
+     ],
+     "n_intermediates": 4
+    },
+    {
+     "item_id": "spanish-family-uncle",
+     "cand_ids": [
+      [
+       62897,
+       15506,
+       78132
+      ],
+      [
+       19521,
+       3070,
+       15547,
+       12517
+      ],
+      [
+       10868,
+       27445
+      ],
+      [
+       38594,
+       51521
+      ]
+     ],
+     "n_intermediates": 4
+    },
+    {
+     "item_id": "german-family-aunt",
+     "cand_ids": [
+      [
+       33179,
+       6063,
+       43627
+      ],
+      [
+       19521,
+       3070,
+       15547,
+       12517
+      ],
+      [
+       13219,
+       48368
+      ],
+      [
+       51166,
+       71322
+      ]
+     ],
+     "n_intermediates": 4
+    },
+    {
+     "item_id": "french-family-nephew",
+     "cand_ids": [
+      [
+       44297,
+       8753,
+       42293
+      ],
+      [
+       19521,
+       3070,
+       15547,
+       12517
+      ],
+      [
+       942,
+       4538,
+       46714,
+       12103
+      ],
+      [
+       63904
+      ]
+     ],
+     "n_intermediates": 4
+    },
+    {
+     "item_id": "italian-family-grandmother",
+     "cand_ids": [
+      [
+       70211,
+       15155,
+       29048
+      ],
+      [
+       19521,
+       3070,
+       15547,
+       12517
+      ],
+      [
+       27510,
+       6691,
+       59978,
+       21720
+      ],
+      [
+       39284
+      ]
+     ],
+     "n_intermediates": 4
+    },
+    {
+     "item_id": "spanish-phase-water",
+     "cand_ids": [
+      [
+       62897,
+       15506,
+       78132
+      ],
+      [
+       52738,
+       31030,
+       79692
+      ],
+      [
+       13284,
+       3090,
+       29353,
+       10164
+      ],
+      [
+       560,
+       10054,
+       52430,
+       20534
+      ]
+     ],
+     "n_intermediates": 4
+    },
+    {
+     "item_id": "german-phase-water",
+     "cand_ids": [
+      [
+       33179,
+       6063,
+       43627
+      ],
+      [
+       52738,
+       31030,
+       79692
+      ],
+      [
+       13284,
+       3090,
+       29353,
+       10164
+      ],
+      [
+       560,
+       10054,
+       52430,
+       20534
+      ]
+     ],
+     "n_intermediates": 4
+    },
+    {
+     "item_id": "ukrainian-opposite-day",
+     "cand_ids": [
+      [
+       34725
+      ],
+      [
+       14329
+      ],
+      [
+       1316,
+       1938,
+       10369,
+       6187
+      ],
+      [
+       9471,
+       3814,
+       51537,
+       13120
+      ]
+     ],
+     "n_intermediates": 4
+    },
+    {
+     "item_id": "bulgarian-color-grass",
+     "cand_ids": [
+      [
+       89724
+      ],
+      [
+       3506,
+       1933,
+       1668,
+       3562
+      ],
+      [
+       54454,
+       16763,
+       41046
+      ],
+      [
+       13553,
+       6307,
+       20147,
+       7997
+      ]
+     ],
+     "n_intermediates": 4
+    },
+    {
+     "item_id": "serbian-opposite-day",
+     "cand_ids": [
+      [
+       88264
+      ],
+      [
+       14329
+      ],
+      [
+       1316,
+       1938,
+       10369,
+       6187
+      ],
+      [
+       9471,
+       3814,
+       51537,
+       13120
+      ]
+     ],
+     "n_intermediates": 4
+    },
+    {
+     "item_id": "croatian-opposite-big",
+     "cand_ids": [
+      [
+       100170
+      ],
+      [
+       14329
+      ],
+      [
+       16548,
+       2466,
+       16010,
+       6295
+      ],
+      [
+       9181,
+       2678,
+       26375,
+       15344
+      ]
+     ],
+     "n_intermediates": 4
+    },
+    {
+     "item_id": "slovak-opposite-young",
+     "cand_ids": [
+      [
+       62364
+      ],
+      [
+       14329
+      ],
+      [
+       82279,
+       3995,
+       41672,
+       13566
+      ],
+      [
+       820,
+       2362,
+       18788,
+       10846
+      ]
+     ],
+     "n_intermediates": 4
+    },
+    {
+     "item_id": "estonian-opposite-open",
+     "cand_ids": [
+      [
+       14329
+      ],
+      [
+       2569,
+       1825,
+       5109,
+       5377
+      ],
+      [
+       35187,
+       8036,
+       27982,
+       45779
+      ]
+     ],
+     "n_intermediates": 4
+    },
+    {
+     "item_id": "irish-opposite-big",
+     "cand_ids": [
+      [
+       18088
+      ],
+      [
+       14329
+      ],
+      [
+       16548,
+       2466,
+       16010,
+       6295
+      ],
+      [
+       9181,
+       2678,
+       26375,
+       15344
+      ]
+     ],
+     "n_intermediates": 4
+    },
+    {
+     "item_id": "persian-color-blood",
+     "cand_ids": [
+      [
+       50961
+      ],
+      [
+       3506,
+       1933,
+       1668,
+       3562
+      ],
+      [
+       51105,
+       6680,
+       52586,
+       20671
+      ],
+      [
+       1171,
+       2579,
+       6161,
+       3816
+      ]
+     ],
+     "n_intermediates": 4
+    },
+    {
+     "item_id": "bengali-opposite-up",
+     "cand_ids": [
+      [
+       14329
+      ],
+      [
+       455,
+       709,
+       2378,
+       3216
+      ],
+      [
+       2996,
+       1523,
+       4554,
+       6419
+      ]
+     ],
+     "n_intermediates": 4
+    },
+    {
+     "item_id": "filipino-opposite-up",
+     "cand_ids": [
+      [
+       63517
+      ],
+      [
+       14329
+      ],
+      [
+       455,
+       709,
+       2378,
+       3216
+      ],
+      [
+       2996,
+       1523,
+       4554,
+       6419
+      ]
+     ],
+     "n_intermediates": 4
+    },
+    {
+     "item_id": "fr-month-after-jan",
+     "cand_ids": [
+      [
+       44297,
+       8753,
+       42293
+      ],
+      [
+       10460,
+       2305,
+       11570,
+       19961
+      ],
+      [
+       33327,
+       6186
+      ],
+      [
+       33877,
+       7552
+      ]
+     ],
+     "n_intermediates": 4
+    },
+    {
+     "item_id": "fr-month-after-may",
+     "cand_ids": [
+      [
+       44297,
+       8753,
+       42293
+      ],
+      [
+       10460,
+       2305,
+       11570,
+       19961
+      ],
+      [
+       11356,
+       3297,
+       18864,
+       1253
+      ],
+      [
+       28259,
+       5651
+      ]
+     ],
+     "n_intermediates": 4
+    },
+    {
+     "item_id": "fr-month-before-mar",
+     "cand_ids": [
+      [
+       44297,
+       8753,
+       42293
+      ],
+      [
+       10460,
+       2305,
+       11570,
+       19961
+      ],
+      [
+       28623,
+       5587,
+       15572
+      ],
+      [
+       33877,
+       7552
+      ]
+     ],
+     "n_intermediates": 4
+    },
+    {
+     "item_id": "de-month-after-jan",
+     "cand_ids": [
+      [
+       33179,
+       6063,
+       43627
+      ],
+      [
+       10460,
+       2305,
+       11570,
+       19961
+      ],
+      [
+       33327,
+       6186
+      ],
+      [
+       33877,
+       7552
+      ]
+     ],
+     "n_intermediates": 4
+    },
+    {
+     "item_id": "de-month-after-jul",
+     "cand_ids": [
+      [
+       33179,
+       6063,
+       43627
+      ],
+      [
+       10460,
+       2305,
+       11570,
+       19961
+      ],
+      [
+       29527,
+       5887
+      ],
+      [
+       32559,
+       6287,
+       71719
+      ]
+     ],
+     "n_intermediates": 4
+    },
+    {
+     "item_id": "de-month-before-dec",
+     "cand_ids": [
+      [
+       33179,
+       6063,
+       43627
+      ],
+      [
+       10460,
+       2305,
+       11570,
+       19961
+      ],
+      [
+       33246,
+       6790,
+       90111
+      ],
+      [
+       34827,
+       6841,
+       85323
+      ]
+     ],
+     "n_intermediates": 4
+    },
+    {
+     "item_id": "es-month-after-mar",
+     "cand_ids": [
+      [
+       70988
+      ],
+      [
+       10460,
+       2305,
+       11570,
+       19961
+      ],
+      [
+       28623,
+       5587,
+       15572
+      ],
+      [
+       29146,
+       5936,
+       74800
+      ]
+     ],
+     "n_intermediates": 4
+    },
+    {
+     "item_id": "es-month-after-sep",
+     "cand_ids": [
+      [
+       70988
+      ],
+      [
+       10460,
+       2305,
+       11570,
+       19961
+      ],
+      [
+       30649,
+       6250,
+       84749
+      ],
+      [
+       31294,
+       6664
+      ]
+     ],
+     "n_intermediates": 4
+    },
+    {
+     "item_id": "es-month-before-jun",
+     "cand_ids": [
+      [
+       70988
+      ],
+      [
+       10460,
+       2305,
+       11570,
+       19961
+      ],
+      [
+       28259,
+       5651
+      ],
+      [
+       11356,
+       3297,
+       18864,
+       1253
+      ]
+     ],
+     "n_intermediates": 4
+    },
+    {
+     "item_id": "pt-month-after-apr",
+     "cand_ids": [
+      [
+       10460,
+       2305,
+       11570,
+       19961
+      ],
+      [
+       29146,
+       5936,
+       74800
+      ],
+      [
+       11356,
+       3297,
+       18864,
+       1253
+      ]
+     ],
+     "n_intermediates": 4
+    },
+    {
+     "item_id": "pt-month-after-oct",
+     "cand_ids": [
+      [
+       10460,
+       2305,
+       11570,
+       19961
+      ],
+      [
+       31294,
+       6664
+      ],
+      [
+       34827,
+       6841,
+       85323
+      ]
+     ],
+     "n_intermediates": 4
+    },
+    {
+     "item_id": "pt-month-before-aug",
+     "cand_ids": [
+      [
+       10460,
+       2305,
+       11570,
+       19961
+      ],
+      [
+       32559,
+       6287,
+       71719
+      ],
+      [
+       29527,
+       5887
+      ]
+     ],
+     "n_intermediates": 4
+    },
+    {
+     "item_id": "fr-half-six",
+     "cand_ids": [
+      [
+       44297,
+       8753,
+       42293
+      ],
+      [
+       38106,
+       4376,
+       43727,
+       26924
+      ],
+      [
+       51464,
+       4848,
+       42560,
+       19198
+      ],
+      [
+       28956,
+       2380,
+       20215,
+       14853
+      ]
+     ],
+     "n_intermediates": 4
+    },
+    {
+     "item_id": "fr-double-three",
+     "cand_ids": [
+      [
+       44297,
+       8753,
+       42293
+      ],
+      [
+       4429,
+       2033,
+       7530,
+       7238
+      ],
+      [
+       28956,
+       2380,
+       20215,
+       14853
+      ],
+      [
+       51464,
+       4848,
+       42560,
+       19198
+      ]
+     ],
+     "n_intermediates": 4
+    },
+    {
+     "item_id": "de-half-six",
+     "cand_ids": [
+      [
+       33179,
+       6063,
+       43627
+      ],
+      [
+       38106,
+       4376,
+       43727,
+       26924
+      ],
+      [
+       51464,
+       4848,
+       42560,
+       19198
+      ],
+      [
+       28956,
+       2380,
+       20215,
+       14853
+      ]
+     ],
+     "n_intermediates": 4
+    },
+    {
+     "item_id": "de-double-two",
+     "cand_ids": [
+      [
+       33179,
+       6063,
+       43627
+      ],
+      [
+       4429,
+       2033,
+       7530,
+       7238
+      ],
+      [
+       20375,
+       1403,
+       11874,
+       9220
+      ],
+      [
+       35124,
+       3116,
+       28070,
+       13625
+      ]
+     ],
+     "n_intermediates": 4
+    },
+    {
+     "item_id": "es-half-four",
+     "cand_ids": [
+      [
+       70988
+      ],
+      [
+       38106,
+       4376,
+       43727,
+       26924
+      ],
+      [
+       35124,
+       3116,
+       28070,
+       13625
+      ],
+      [
+       20375,
+       1403,
+       11874,
+       9220
+      ]
+     ],
+     "n_intermediates": 4
+    },
+    {
+     "item_id": "es-double-three",
+     "cand_ids": [
+      [
+       70988
+      ],
+      [
+       4429,
+       2033,
+       7530,
+       7238
+      ],
+      [
+       28956,
+       2380,
+       20215,
+       14853
+      ],
+      [
+       51464,
+       4848,
+       42560,
+       19198
+      ]
+     ],
+     "n_intermediates": 4
+    },
+    {
+     "item_id": "pt-half-six",
+     "cand_ids": [
+      [
+       38106,
+       4376,
+       43727,
+       26924
+      ],
+      [
+       51464,
+       4848,
+       42560,
+       19198
+      ],
+      [
+       28956,
+       2380,
+       20215,
+       14853
+      ]
+     ],
+     "n_intermediates": 4
+    },
+    {
+     "item_id": "pt-double-two",
+     "cand_ids": [
+      [
+       4429,
+       2033,
+       7530,
+       7238
+      ],
+      [
+       20375,
+       1403,
+       11874,
+       9220
+      ],
+      [
+       35124,
+       3116,
+       28070,
+       13625
+      ]
+     ],
+     "n_intermediates": 4
+    },
+    {
+     "item_id": "fr-number-after-four",
+     "cand_ids": [
+      [
+       44297,
+       8753,
+       42293
+      ],
+      [
+       4174,
+       1396,
+       2903,
+       5742
+      ],
+      [
+       35124,
+       3116,
+       28070,
+       13625
+      ],
+      [
+       53770,
+       4330,
+       38120,
+       21594
+      ]
+     ],
+     "n_intermediates": 4
+    },
+    {
+     "item_id": "de-number-after-three",
+     "cand_ids": [
+      [
+       33179,
+       6063,
+       43627
+      ],
+      [
+       4174,
+       1396,
+       2903,
+       5742
+      ],
+      [
+       28956,
+       2380,
+       20215,
+       14853
+      ],
+      [
+       35124,
+       3116,
+       28070,
+       13625
+      ]
+     ],
+     "n_intermediates": 4
+    },
+    {
+     "item_id": "es-number-after-two",
+     "cand_ids": [
+      [
+       70988
+      ],
+      [
+       4174,
+       1396,
+       2903,
+       5742
+      ],
+      [
+       20375,
+       1403,
+       11874,
+       9220
+      ],
+      [
+       28956,
+       2380,
+       20215,
+       14853
+      ]
+     ],
+     "n_intermediates": 4
+    },
+    {
+     "item_id": "pt-number-after-five",
+     "cand_ids": [
+      [
+       4174,
+       1396,
+       2903,
+       5742
+      ],
+      [
+       53770,
+       4330,
+       38120,
+       21594
+      ],
+      [
+       51464,
+       4848,
+       42560,
+       19198
+      ]
+     ],
+     "n_intermediates": 4
+    },
+    {
+     "item_id": "fr-color-night",
+     "cand_ids": [
+      [
+       44297,
+       8753,
+       42293
+      ],
+      [
+       3506,
+       1933,
+       1668,
+       3562
+      ],
+      [
+       9471,
+       3814,
+       51537,
+       13120
+      ],
+      [
+       11708,
+       3776,
+       14755,
+       5348
+      ]
+     ],
+     "n_intermediates": 4
+    },
+    {
+     "item_id": "de-color-night",
+     "cand_ids": [
+      [
+       33179,
+       6063,
+       43627
+      ],
+      [
+       3506,
+       1933,
+       1668,
+       3562
+      ],
+      [
+       9471,
+       3814,
+       51537,
+       13120
+      ],
+      [
+       11708,
+       3776,
+       14755,
+       5348
+      ]
+     ],
+     "n_intermediates": 4
+    },
+    {
+     "item_id": "es-color-night",
+     "cand_ids": [
+      [
+       70988
+      ],
+      [
+       3506,
+       1933,
+       1668,
+       3562
+      ],
+      [
+       9471,
+       3814,
+       51537,
+       13120
+      ],
+      [
+       11708,
+       3776,
+       14755,
+       5348
+      ]
+     ],
+     "n_intermediates": 4
+    },
+    {
+     "item_id": "fr-time-after-night",
+     "cand_ids": [
+      [
+       44297,
+       8753,
+       42293
+      ],
+      [
+       1712,
+       892,
+       1489,
+       4212
+      ],
+      [
+       9471,
+       3814,
+       51537,
+       13120
+      ],
+      [
+       1316,
+       1938,
+       10369,
+       6187
+      ]
+     ],
+     "n_intermediates": 4
+    },
+    {
+     "item_id": "de-time-after-night",
+     "cand_ids": [
+      [
+       33179,
+       6063,
+       43627
+      ],
+      [
+       1712,
+       892,
+       1489,
+       4212
+      ],
+      [
+       9471,
+       3814,
+       51537,
+       13120
+      ],
+      [
+       1316,
+       1938,
+       10369,
+       6187
+      ]
+     ],
+     "n_intermediates": 4
+    },
+    {
+     "item_id": "es-time-after-day",
+     "cand_ids": [
+      [
+       70988
+      ],
+      [
+       1712,
+       892,
+       1489,
+       4212
+      ],
+      [
+       1316,
+       1938,
+       10369,
+       6187
+      ],
+      [
+       9471,
+       3814,
+       51537,
+       13120
+      ]
+     ],
+     "n_intermediates": 4
+    },
+    {
+     "item_id": "pt-time-after-night",
+     "cand_ids": [
+      [
+       1712,
+       892,
+       1489,
+       4212
+      ],
+      [
+       9471,
+       3814,
+       51537,
+       13120
+      ],
+      [
+       1316,
+       1938,
+       10369,
+       6187
+      ]
+     ],
+     "n_intermediates": 4
+    },
+    {
+     "item_id": "fr-size-big-small",
+     "cand_ids": [
+      [
+       44297,
+       8753,
+       42293
+      ],
+      [
+       2190,
+       1404,
+       1730,
+       8645
+      ],
+      [
+       16548,
+       2466,
+       16010,
+       6295
+      ],
+      [
+       9181,
+       2678,
+       26375,
+       15344
+      ]
+     ],
+     "n_intermediates": 4
+    },
+    {
+     "item_id": "de-size-big-small",
+     "cand_ids": [
+      [
+       33179,
+       6063,
+       43627
+      ],
+      [
+       2190,
+       1404,
+       1730,
+       8645
+      ],
+      [
+       16548,
+       2466,
+       16010,
+       6295
+      ],
+      [
+       9181,
+       2678,
+       26375,
+       15344
+      ]
+     ],
+     "n_intermediates": 4
+    },
+    {
+     "item_id": "es-size-big-small",
+     "cand_ids": [
+      [
+       70988
+      ],
+      [
+       2190,
+       1404,
+       1730,
+       8645
+      ],
+      [
+       16548,
+       2466,
+       16010,
+       6295
+      ],
+      [
+       9181,
+       2678,
+       26375,
+       15344
+      ]
+     ],
+     "n_intermediates": 4
+    },
+    {
+     "item_id": "pt-size-big-small",
+     "cand_ids": [
+      [
+       2190,
+       1404,
+       1730,
+       8645
+      ],
+      [
+       16548,
+       2466,
+       16010,
+       6295
+      ],
+      [
+       9181,
+       2678,
+       26375,
+       15344
+      ]
+     ],
+     "n_intermediates": 4
+    },
+    {
+     "item_id": "fr-place-up-down",
+     "cand_ids": [
+      [
+       44297,
+       8753,
+       42293
+      ],
+      [
+       2050,
+       2035,
+       17826,
+       11004
+      ],
+      [
+       455,
+       709,
+       2378,
+       3216
+      ],
+      [
+       2996,
+       1523,
+       4554,
+       6419
+      ]
+     ],
+     "n_intermediates": 4
+    },
+    {
+     "item_id": "de-place-up-down",
+     "cand_ids": [
+      [
+       33179,
+       6063,
+       43627
+      ],
+      [
+       2050,
+       2035,
+       17826,
+       11004
+      ],
+      [
+       455,
+       709,
+       2378,
+       3216
+      ],
+      [
+       2996,
+       1523,
+       4554,
+       6419
+      ]
+     ],
+     "n_intermediates": 4
+    },
+    {
+     "item_id": "es-place-up-down",
+     "cand_ids": [
+      [
+       70988
+      ],
+      [
+       2050,
+       2035,
+       17826,
+       11004
+      ],
+      [
+       455,
+       709,
+       2378,
+       3216
+      ],
+      [
+       2996,
+       1523,
+       4554,
+       6419
+      ]
+     ],
+     "n_intermediates": 4
+    },
+    {
+     "item_id": "pt-place-up-down",
+     "cand_ids": [
+      [
+       2050,
+       2035,
+       17826,
+       11004
+      ],
+      [
+       455,
+       709,
+       2378,
+       3216
+      ],
+      [
+       2996,
+       1523,
+       4554,
+       6419
+      ]
+     ],
+     "n_intermediates": 4
+    },
+    {
+     "item_id": "fr-place-near-far",
+     "cand_ids": [
+      [
+       44297,
+       8753,
+       42293
+      ],
+      [
+       2050,
+       2035,
+       17826,
+       11004
+      ],
+      [
+       52759,
+       3221,
+       53062,
+       31494
+      ],
+      [
+       24470,
+       3117,
+       33987,
+       13759
+      ]
+     ],
+     "n_intermediates": 4
+    },
+    {
+     "item_id": "de-place-near-far",
+     "cand_ids": [
+      [
+       33179,
+       6063,
+       43627
+      ],
+      [
+       2050,
+       2035,
+       17826,
+       11004
+      ],
+      [
+       52759,
+       3221,
+       53062,
+       31494
+      ],
+      [
+       24470,
+       3117,
+       33987,
+       13759
+      ]
+     ],
+     "n_intermediates": 4
+    },
+    {
+     "item_id": "es-place-near-far",
+     "cand_ids": [
+      [
+       70988
+      ],
+      [
+       2050,
+       2035,
+       17826,
+       11004
+      ],
+      [
+       52759,
+       3221,
+       53062,
+       31494
+      ],
+      [
+       24470,
+       3117,
+       33987,
+       13759
+      ]
+     ],
+     "n_intermediates": 4
+    },
+    {
+     "item_id": "pt-place-near-far",
+     "cand_ids": [
+      [
+       2050,
+       2035,
+       17826,
+       11004
+      ],
+      [
+       52759,
+       3221,
+       53062,
+       31494
+      ],
+      [
+       24470,
+       3117,
+       33987,
+       13759
+      ]
+     ],
+     "n_intermediates": 4
+    },
+    {
+     "item_id": "fr-time-old-young",
+     "cand_ids": [
+      [
+       44297,
+       8753,
+       42293
+      ],
+      [
+       1712,
+       892,
+       1489,
+       4212
+      ],
+      [
+       820,
+       2362,
+       18788,
+       10846
+      ],
+      [
+       82279,
+       3995,
+       41672,
+       13566
+      ]
+     ],
+     "n_intermediates": 4
+    },
+    {
+     "item_id": "de-time-old-new",
+     "cand_ids": [
+      [
+       33179,
+       6063,
+       43627
+      ],
+      [
+       1712,
+       892,
+       1489,
+       4212
+      ],
+      [
+       820,
+       2362,
+       18788,
+       10846
+      ],
+      [
+       943,
+       502,
+       3648,
+       1561
+      ]
+     ],
+     "n_intermediates": 4
+    },
+    {
+     "item_id": "es-time-old-new",
+     "cand_ids": [
+      [
+       70988
+      ],
+      [
+       1712,
+       892,
+       1489,
+       4212
+      ],
+      [
+       820,
+       2362,
+       18788,
+       10846
+      ],
+      [
+       943,
+       502,
+       3648,
+       1561
+      ]
+     ],
+     "n_intermediates": 4
+    },
+    {
+     "item_id": "pt-time-old-new",
+     "cand_ids": [
+      [
+       1712,
+       892,
+       1489,
+       4212
+      ],
+      [
+       820,
+       2362,
+       18788,
+       10846
+      ],
+      [
+       943,
+       502,
+       3648,
+       1561
+      ]
+     ],
+     "n_intermediates": 4
+    },
+    {
+     "item_id": "fr-order-first-last",
+     "cand_ids": [
+      [
+       44297,
+       8753,
+       42293
+      ],
+      [
+       1382,
+       2015,
+       4531,
+       7365
+      ],
+      [
+       3983,
+       1176,
+       5451,
+       5629
+      ],
+      [
+       4354,
+       1566,
+       5966,
+       8155
+      ]
+     ],
+     "n_intermediates": 4
+    },
+    {
+     "item_id": "de-order-first-last",
+     "cand_ids": [
+      [
+       33179,
+       6063,
+       43627
+      ],
+      [
+       1382,
+       2015,
+       4531,
+       7365
+      ],
+      [
+       3983,
+       1176,
+       5451,
+       5629
+      ],
+      [
+       4354,
+       1566,
+       5966,
+       8155
+      ]
+     ],
+     "n_intermediates": 4
+    },
+    {
+     "item_id": "es-order-first-last",
+     "cand_ids": [
+      [
+       70988
+      ],
+      [
+       1382,
+       2015,
+       4531,
+       7365
+      ],
+      [
+       3983,
+       1176,
+       5451,
+       5629
+      ],
+      [
+       4354,
+       1566,
+       5966,
+       8155
+      ]
+     ],
+     "n_intermediates": 4
+    },
+    {
+     "item_id": "pt-order-first-last",
+     "cand_ids": [
+      [
+       1382,
+       2015,
+       4531,
+       7365
+      ],
+      [
+       3983,
+       1176,
+       5451,
+       5629
+      ],
+      [
+       4354,
+       1566,
+       5966,
+       8155
+      ]
+     ],
+     "n_intermediates": 4
+    },
+    {
+     "item_id": "frn-number-after-one",
+     "cand_ids": [
+      [
+       55467
+      ],
+      [
+       4174,
+       1396,
+       2903,
+       5742
+      ],
+      [
+       606,
+       832,
+       4054,
+       3861
+      ],
+      [
+       20375,
+       1403,
+       11874,
+       9220
+      ]
+     ],
+     "n_intermediates": 4
+    },
+    {
+     "item_id": "frn-month-after-jun",
+     "cand_ids": [
+      [
+       55467
+      ],
+      [
+       10460,
+       2305,
+       11570,
+       19961
+      ],
+      [
+       28259,
+       5651
+      ],
+      [
+       29527,
+       5887
+      ]
+     ],
+     "n_intermediates": 4
+    }
+   ]
+  },
+  "order_ops": {
+   "inputs_sha256": "377cbb6053fc69390e0e06896be218909091b9de33e847e225d0bca1acd66955",
+   "n_raw": 55,
+   "n_items": 55,
+   "dropped": [],
+   "items": [
+    {
+     "item_id": "parens-add-mult",
+     "cand_ids": [
+      [
+       20,
+       53770,
+       4330,
+       38120,
+       21594
+      ],
+      [
+       47544,
+       65748,
+       31370,
+       96255,
+       72159,
+       15487,
+       3115,
+       19422,
+       8691,
+       9,
+       353,
+       18028,
+       25800
+      ]
+     ],
+     "n_intermediates": 2
+    },
+    {
+     "item_id": "parens-sub-mult",
+     "cand_ids": [
+      [
+       20,
+       53770,
+       4330,
+       38120,
+       21594
+      ],
+      [
+       47544,
+       65748,
+       31370,
+       96255,
+       72159,
+       15487,
+       3115,
+       19422,
+       8691,
+       9,
+       353,
+       18028,
+       25800
+      ]
+     ],
+     "n_intermediates": 2
+    },
+    {
+     "item_id": "mult-parens-add",
+     "cand_ids": [
+      [
+       22,
+       81285,
+       8254,
+       60628,
+       31048
+      ],
+      [
+       47544,
+       65748,
+       31370,
+       96255,
+       72159,
+       15487,
+       3115,
+       19422,
+       8691,
+       9,
+       353,
+       18028,
+       25800
+      ]
+     ],
+     "n_intermediates": 2
+    },
+    {
+     "item_id": "mult-parens-sub",
+     "cand_ids": [
+      [
+       18,
+       28956,
+       2380,
+       20215,
+       14853
+      ],
+      [
+       47544,
+       65748,
+       31370,
+       96255,
+       72159,
+       15487,
+       3115,
+       19422,
+       8691,
+       9,
+       353,
+       18028,
+       25800
+      ]
+     ],
+     "n_intermediates": 2
+    },
+    {
+     "item_id": "add-mult-right",
+     "cand_ids": [
+      [
+       717,
+       30335,
+       70332
+      ],
+      [
+       5369,
+       79746,
+       723,
+       923,
+       2261,
+       2758,
+       7284,
+       5636,
+       22560,
+       12623,
+       10,
+       489
+      ]
+     ],
+     "n_intermediates": 2
+    },
+    {
+     "item_id": "mult-add-left",
+     "cand_ids": [
+      [
+       717,
+       30335,
+       70332
+      ],
+      [
+       5369,
+       79746,
+       723,
+       923,
+       2261,
+       2758,
+       7284,
+       5636,
+       22560,
+       12623,
+       10,
+       489
+      ]
+     ],
+     "n_intermediates": 2
+    },
+    {
+     "item_id": "sub-mult-right",
+     "cand_ids": [
+      [
+       717,
+       30335,
+       70332
+      ],
+      [
+       76340,
+       60542,
+       33356,
+       94310,
+       39465,
+       28382,
+       75558,
+       12,
+       482,
+       34363,
+       25173
+      ]
+     ],
+     "n_intermediates": 2
+    },
+    {
+     "item_id": "mult-sub-left",
+     "cand_ids": [
+      [
+       508,
+       95065,
+       17510,
+       76896,
+       44956
+      ],
+      [
+       76340,
+       60542,
+       33356,
+       94310,
+       39465,
+       28382,
+       75558,
+       12,
+       482,
+       34363,
+       25173
+      ]
+     ],
+     "n_intermediates": 2
+    },
+    {
+     "item_id": "add-sub-left-right",
+     "cand_ids": [
+      [
+       868,
+       37755
+      ],
+      [
+       76340,
+       60542,
+       33356,
+       94310,
+       39465,
+       28382,
+       75558,
+       12,
+       482,
+       34363,
+       25173
+      ]
+     ],
+     "n_intermediates": 2
+    },
+    {
+     "item_id": "sub-add-left-right",
+     "cand_ids": [
+      [
+       605,
+       2002,
+       5899,
+       33787,
+       18165
+      ],
+      [
+       5369,
+       79746,
+       723,
+       923,
+       2261,
+       2758,
+       7284,
+       5636,
+       22560,
+       12623,
+       10,
+       489
+      ]
+     ],
+     "n_intermediates": 2
+    },
+    {
+     "item_id": "div-parens-add",
+     "cand_ids": [
+      [
+       20,
+       53770,
+       4330,
+       38120,
+       21594
+      ],
+      [
+       29864,
+       13096,
+       52337,
+       14829,
+       60494,
+       22497,
+       64002,
+       18255,
+       14,
+       611
+      ]
+     ],
+     "n_intermediates": 2
+    },
+    {
+     "item_id": "parens-add-div",
+     "cand_ids": [
+      [
+       868,
+       37755
+      ],
+      [
+       29864,
+       13096,
+       52337,
+       14829,
+       60494,
+       22497,
+       64002,
+       18255,
+       14,
+       611
+      ]
+     ],
+     "n_intermediates": 2
+    },
+    {
+     "item_id": "parens-sub-div",
+     "cand_ids": [
+      [
+       717,
+       30335,
+       70332
+      ],
+      [
+       29864,
+       13096,
+       52337,
+       14829,
+       60494,
+       22497,
+       64002,
+       18255,
+       14,
+       611
+      ]
+     ],
+     "n_intermediates": 2
+    },
+    {
+     "item_id": "div-sub-left",
+     "cand_ids": [
+      [
+       19,
+       35124,
+       3116,
+       28070,
+       13625
+      ],
+      [
+       76340,
+       60542,
+       33356,
+       94310,
+       39465,
+       28382,
+       75558,
+       12,
+       482,
+       34363,
+       25173
+      ]
+     ],
+     "n_intermediates": 2
+    },
+    {
+     "item_id": "chain-add-mult-add",
+     "cand_ids": [
+      [
+       21,
+       51464,
+       4848,
+       42560,
+       19198
+      ],
+      [
+       5369,
+       79746,
+       723,
+       923,
+       2261,
+       2758,
+       7284,
+       5636,
+       22560,
+       12623,
+       10,
+       489
+      ]
+     ],
+     "n_intermediates": 2
+    },
+    {
+     "item_id": "chain-mult-sub-add",
+     "cand_ids": [
+      [
+       21,
+       51464,
+       4848,
+       42560,
+       19198
+      ],
+      [
+       76340,
+       60542,
+       33356,
+       94310,
+       39465,
+       28382,
+       75558,
+       12,
+       482,
+       34363,
+       25173
+      ]
+     ],
+     "n_intermediates": 2
+    },
+    {
+     "item_id": "chain-sub-mult-sub",
+     "cand_ids": [
+      [
+       21,
+       51464,
+       4848,
+       42560,
+       19198
+      ],
+      [
+       76340,
+       60542,
+       33356,
+       94310,
+       39465,
+       28382,
+       75558,
+       12,
+       482,
+       34363,
+       25173
+      ]
+     ],
+     "n_intermediates": 2
+    },
+    {
+     "item_id": "nested-add-mult-sub",
+     "cand_ids": [
+      [
+       24,
+       94323,
+       11888,
+       84429,
+       38166
+      ],
+      [
+       76340,
+       60542,
+       33356,
+       94310,
+       39465,
+       28382,
+       75558,
+       12,
+       482,
+       34363,
+       25173
+      ]
+     ],
+     "n_intermediates": 2
+    },
+    {
+     "item_id": "nested-mult-add-div",
+     "cand_ids": [
+      [
+       717,
+       30335,
+       70332
+      ],
+      [
+       29864,
+       13096,
+       52337,
+       14829,
+       60494,
+       22497,
+       64002,
+       18255,
+       14,
+       611
+      ]
+     ],
+     "n_intermediates": 2
+    },
+    {
+     "item_id": "nested-sub-add-mult",
+     "cand_ids": [
+      [
+       20,
+       53770,
+       4330,
+       38120,
+       21594
+      ],
+      [
+       47544,
+       65748,
+       31370,
+       96255,
+       72159,
+       15487,
+       3115,
+       19422,
+       8691,
+       9,
+       353,
+       18028,
+       25800
+      ]
+     ],
+     "n_intermediates": 2
+    },
+    {
+     "item_id": "word-add-mult",
+     "cand_ids": [
+      [
+       717,
+       30335,
+       70332
+      ],
+      [
+       5369,
+       79746,
+       723,
+       923,
+       2261,
+       2758,
+       7284,
+       5636,
+       22560,
+       12623,
+       10,
+       489
+      ]
+     ],
+     "n_intermediates": 2
+    },
+    {
+     "item_id": "word-mult-sub",
+     "cand_ids": [
+      [
+       868,
+       37755
+      ],
+      [
+       76340,
+       60542,
+       33356,
+       94310,
+       39465,
+       28382,
+       75558,
+       12,
+       482,
+       34363,
+       25173
+      ]
+     ],
+     "n_intermediates": 2
+    },
+    {
+     "item_id": "word-parens",
+     "cand_ids": [
+      [
+       20,
+       53770,
+       4330,
+       38120,
+       21594
+      ],
+      [
+       47544,
+       65748,
+       31370,
+       96255,
+       72159,
+       15487,
+       3115,
+       19422,
+       8691,
+       9,
+       353,
+       18028,
+       25800
+      ]
+     ],
+     "n_intermediates": 2
+    },
+    {
+     "item_id": "mod-add",
+     "cand_ids": [
+      [
+       806,
+       45314,
+       82493
+      ],
+      [
+       2658,
+       1491,
+       4559,
+       5768
+      ]
+     ],
+     "n_intermediates": 2
+    },
+    {
+     "item_id": "mod-mult",
+     "cand_ids": [
+      [
+       845,
+       59139
+      ],
+      [
+       2658,
+       1491,
+       4559,
+       5768
+      ]
+     ],
+     "n_intermediates": 2
+    },
+    {
+     "item_id": "square-sub",
+     "cand_ids": [
+      [
+       18,
+       28956,
+       2380,
+       20215,
+       14853
+      ],
+      [
+       53363,
+       89394
+      ]
+     ],
+     "n_intermediates": 2
+    },
+    {
+     "item_id": "mult-mult-left",
+     "cand_ids": [
+      [
+       21,
+       51464,
+       4848,
+       42560,
+       19198
+      ],
+      [
+       47544,
+       65748,
+       31370,
+       96255,
+       72159,
+       15487,
+       3115,
+       19422,
+       8691,
+       9,
+       353,
+       18028,
+       25800
+      ]
+     ],
+     "n_intermediates": 2
+    },
+    {
+     "item_id": "div-div-left",
+     "cand_ids": [
+      [
+       21,
+       51464,
+       4848,
+       42560,
+       19198
+      ],
+      [
+       29864,
+       13096,
+       52337,
+       14829,
+       60494,
+       22497,
+       64002,
+       18255,
+       14,
+       611
+      ]
+     ],
+     "n_intermediates": 2
+    },
+    {
+     "item_id": "mult-div-left",
+     "cand_ids": [
+      [
+       1187
+      ],
+      [
+       29864,
+       13096,
+       52337,
+       14829,
+       60494,
+       22497,
+       64002,
+       18255,
+       14,
+       611
+      ]
+     ],
+     "n_intermediates": 2
+    },
+    {
+     "item_id": "div-mult-left",
+     "cand_ids": [
+      [
+       19,
+       35124,
+       3116,
+       28070,
+       13625
+      ],
+      [
+       47544,
+       65748,
+       31370,
+       96255,
+       72159,
+       15487,
+       3115,
+       19422,
+       8691,
+       9,
+       353,
+       18028,
+       25800
+      ]
+     ],
+     "n_intermediates": 2
+    },
+    {
+     "item_id": "mult-div-mult",
+     "cand_ids": [
+      [
+       717,
+       30335,
+       70332
+      ],
+      [
+       47544,
+       65748,
+       31370,
+       96255,
+       72159,
+       15487,
+       3115,
+       19422,
+       8691,
+       9,
+       353,
+       18028,
+       25800
+      ]
+     ],
+     "n_intermediates": 2
+    },
+    {
+     "item_id": "add-add-add",
+     "cand_ids": [
+      [
+       18,
+       28956,
+       2380,
+       20215,
+       14853
+      ],
+      [
+       5369,
+       79746,
+       723,
+       923,
+       2261,
+       2758,
+       7284,
+       5636,
+       22560,
+       12623,
+       10,
+       489
+      ]
+     ],
+     "n_intermediates": 2
+    },
+    {
+     "item_id": "sub-sub-sub",
+     "cand_ids": [
+      [
+       868,
+       37755
+      ],
+      [
+       76340,
+       60542,
+       33356,
+       94310,
+       39465,
+       28382,
+       75558,
+       12,
+       482,
+       34363,
+       25173
+      ]
+     ],
+     "n_intermediates": 2
+    },
+    {
+     "item_id": "add-sub-add-sub",
+     "cand_ids": [
+      [
+       1032,
+       61759
+      ],
+      [
+       76340,
+       60542,
+       33356,
+       94310,
+       39465,
+       28382,
+       75558,
+       12,
+       482,
+       34363,
+       25173
+      ]
+     ],
+     "n_intermediates": 2
+    },
+    {
+     "item_id": "chain-mult-mult-add",
+     "cand_ids": [
+      [
+       21,
+       51464,
+       4848,
+       42560,
+       19198
+      ],
+      [
+       5369,
+       79746,
+       723,
+       923,
+       2261,
+       2758,
+       7284,
+       5636,
+       22560,
+       12623,
+       10,
+       489
+      ]
+     ],
+     "n_intermediates": 2
+    },
+    {
+     "item_id": "nested-add-add-mult",
+     "cand_ids": [
+      [
+       24,
+       94323,
+       11888,
+       84429,
+       38166
+      ],
+      [
+       47544,
+       65748,
+       31370,
+       96255,
+       72159,
+       15487,
+       3115,
+       19422,
+       8691,
+       9,
+       353,
+       18028,
+       25800
+      ]
+     ],
+     "n_intermediates": 2
+    },
+    {
+     "item_id": "nested-mult-sub-add",
+     "cand_ids": [
+      [
+       22,
+       81285,
+       8254,
+       60628,
+       31048
+      ],
+      [
+       5369,
+       79746,
+       723,
+       923,
+       2261,
+       2758,
+       7284,
+       5636,
+       22560,
+       12623,
+       10,
+       489
+      ]
+     ],
+     "n_intermediates": 2
+    },
+    {
+     "item_id": "nested-div-add-sub",
+     "cand_ids": [
+      [
+       23,
+       68632,
+       8223,
+       60185,
+       36944
+      ],
+      [
+       76340,
+       60542,
+       33356,
+       94310,
+       39465,
+       28382,
+       75558,
+       12,
+       482,
+       34363,
+       25173
+      ]
+     ],
+     "n_intermediates": 2
+    },
+    {
+     "item_id": "nested-sub-div-mult",
+     "cand_ids": [
+      [
+       18,
+       28956,
+       2380,
+       20215,
+       14853
+      ],
+      [
+       47544,
+       65748,
+       31370,
+       96255,
+       72159,
+       15487,
+       3115,
+       19422,
+       8691,
+       9,
+       353,
+       18028,
+       25800
+      ]
+     ],
+     "n_intermediates": 2
+    },
+    {
+     "item_id": "nested4-add-mult-add-div",
+     "cand_ids": [
+      [
+       717,
+       30335,
+       70332
+      ],
+      [
+       29864,
+       13096,
+       52337,
+       14829,
+       60494,
+       22497,
+       64002,
+       18255,
+       14,
+       611
+      ]
+     ],
+     "n_intermediates": 2
+    },
+    {
+     "item_id": "nested4-sub-add-mult-sub",
+     "cand_ids": [
+      [
+       717,
+       30335,
+       70332
+      ],
+      [
+       76340,
+       60542,
+       33356,
+       94310,
+       39465,
+       28382,
+       75558,
+       12,
+       482,
+       34363,
+       25173
+      ]
+     ],
+     "n_intermediates": 2
+    },
+    {
+     "item_id": "redundant-parens-mult",
+     "cand_ids": [
+      [
+       21,
+       51464,
+       4848,
+       42560,
+       19198
+      ],
+      [
+       5369,
+       79746,
+       723,
+       923,
+       2261,
+       2758,
+       7284,
+       5636,
+       22560,
+       12623,
+       10,
+       489
+      ]
+     ],
+     "n_intermediates": 2
+    },
+    {
+     "item_id": "redundant-parens-div",
+     "cand_ids": [
+      [
+       18,
+       28956,
+       2380,
+       20215,
+       14853
+      ],
+      [
+       76340,
+       60542,
+       33356,
+       94310,
+       39465,
+       28382,
+       75558,
+       12,
+       482,
+       34363,
+       25173
+      ]
+     ],
+     "n_intermediates": 2
+    },
+    {
+     "item_id": "word-sub-mult",
+     "cand_ids": [
+      [
+       21,
+       51464,
+       4848,
+       42560,
+       19198
+      ],
+      [
+       76340,
+       60542,
+       33356,
+       94310,
+       39465,
+       28382,
+       75558,
+       12,
+       482,
+       34363,
+       25173
+      ]
+     ],
+     "n_intermediates": 2
+    },
+    {
+     "item_id": "word-add-add",
+     "cand_ids": [
+      [
+       22,
+       81285,
+       8254,
+       60628,
+       31048
+      ],
+      [
+       5369,
+       79746,
+       723,
+       923,
+       2261,
+       2758,
+       7284,
+       5636,
+       22560,
+       12623,
+       10,
+       489
+      ]
+     ],
+     "n_intermediates": 2
+    },
+    {
+     "item_id": "word-div-sub",
+     "cand_ids": [
+      [
+       20,
+       53770,
+       4330,
+       38120,
+       21594
+      ],
+      [
+       76340,
+       60542,
+       33356,
+       94310,
+       39465,
+       28382,
+       75558,
+       12,
+       482,
+       34363,
+       25173
+      ]
+     ],
+     "n_intermediates": 2
+    },
+    {
+     "item_id": "mixed-mult-add",
+     "cand_ids": [
+      [
+       717,
+       30335,
+       70332
+      ],
+      [
+       5369,
+       79746,
+       723,
+       923,
+       2261,
+       2758,
+       7284,
+       5636,
+       22560,
+       12623,
+       10,
+       489
+      ]
+     ],
+     "n_intermediates": 2
+    },
+    {
+     "item_id": "mixed-parens-mult",
+     "cand_ids": [
+      [
+       20,
+       53770,
+       4330,
+       38120,
+       21594
+      ],
+      [
+       47544,
+       65748,
+       31370,
+       96255,
+       72159,
+       15487,
+       3115,
+       19422,
+       8691,
+       9,
+       353,
+       18028,
+       25800
+      ]
+     ],
+     "n_intermediates": 2
+    },
+    {
+     "item_id": "mod-sub",
+     "cand_ids": [
+      [
+       24,
+       94323,
+       11888,
+       84429,
+       38166
+      ],
+      [
+       2658,
+       1491,
+       4559,
+       5768
+      ]
+     ],
+     "n_intermediates": 2
+    },
+    {
+     "item_id": "square-div",
+     "cand_ids": [
+      [
+       18,
+       28956,
+       2380,
+       20215,
+       14853
+      ],
+      [
+       53363,
+       89394
+      ]
+     ],
+     "n_intermediates": 2
+    },
+    {
+     "item_id": "square-mult",
+     "cand_ids": [
+      [
+       19,
+       35124,
+       3116,
+       28070,
+       13625
+      ],
+      [
+       53363,
+       89394
+      ]
+     ],
+     "n_intermediates": 2
+    },
+    {
+     "item_id": "pystar-add",
+     "cand_ids": [
+      [
+       18,
+       28956,
+       2380,
+       20215,
+       14853
+      ],
+      [
+       53363,
+       89394
+      ]
+     ],
+     "n_intermediates": 2
+    },
+    {
+     "item_id": "pystar-sub",
+     "cand_ids": [
+      [
+       19,
+       35124,
+       3116,
+       28070,
+       13625
+      ],
+      [
+       53363,
+       89394
+      ]
+     ],
+     "n_intermediates": 2
+    },
+    {
+     "item_id": "floordiv-add",
+     "cand_ids": [
+      [
+       806,
+       45314,
+       82493
+      ],
+      [
+       29864,
+       13096,
+       52337,
+       14829,
+       60494,
+       22497,
+       64002,
+       18255,
+       14,
+       611
+      ]
+     ],
+     "n_intermediates": 2
+    },
+    {
+     "item_id": "floordiv-mult",
+     "cand_ids": [
+      [
+       605,
+       2002,
+       5899,
+       33787,
+       18165
+      ],
+      [
+       29864,
+       13096,
+       52337,
+       14829,
+       60494,
+       22497,
+       64002,
+       18255,
+       14,
+       611
+      ]
+     ],
+     "n_intermediates": 2
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,8 @@
+[
+  {
+    "label": "",
+    "env": {
+      "READOUT_FID_SANITY": "1"
+    }
+  }
+]

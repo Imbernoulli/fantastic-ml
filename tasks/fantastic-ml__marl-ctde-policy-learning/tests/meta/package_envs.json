@@ -1,0 +1,7 @@
+{
+  "Mava": {
+    "PYTHONPATH": "/workspace/Mava:${PYTHONPATH}",
+    "TF_CPP_MIN_LOG_LEVEL": "3",
+    "HYDRA_FULL_ERROR": "1"
+  }
+}

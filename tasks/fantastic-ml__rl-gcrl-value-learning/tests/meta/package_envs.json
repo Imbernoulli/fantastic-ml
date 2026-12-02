@@ -1,0 +1,8 @@
+{
+  "ogbench": {
+    "MUJOCO_GL": "osmesa",
+    "HOME": "/root",
+    "WANDB_MODE": "disabled",
+    "XLA_PYTHON_CLIENT_PREALLOCATE": "false"
+  }
+}

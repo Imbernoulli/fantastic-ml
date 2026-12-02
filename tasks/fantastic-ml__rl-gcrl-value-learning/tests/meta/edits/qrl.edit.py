@@ -1,0 +1,24 @@
+"""Baseline qrl (replaces the editable region of ogbench/impls/value_rule.py).
+
+QRL: quasimetric RL (Wang et al., 2023).
+
+Port of OGBench impls/agents/qrl.py (seohongpark/ogbench@1d41409): an IQE quasimetric
+d(s, g) on 512-d latents, trained to push d(s, g_random) up (softplus shaping, as the original)
+under the local constraint d(s, s') <= 1 enforced by a dual variable (LogParam, eps 0.05); a latent
+dynamics model gives the actor its Q: q(s, a, g) = -d(phi(s) + f(phi(s), a), phi(g)).  Value goals
+are random dataset states.  Per-setting alpha from OGBench hyperparameters.sh (the discount is
+unused by QRL).
+"""
+_FILE = 'ogbench/impls/value_rule.py'
+
+_CONTENT = '"""QRL: quasimetric RL (Wang et al., 2023).\n\nPort of OGBench impls/agents/qrl.py (seohongpark/ogbench@1d41409): an IQE quasimetric\nd(s, g) on 512-d latents, trained to push d(s, g_random) up (softplus shaping, as the original)\nunder the local constraint d(s, s\') <= 1 enforced by a dual variable (LogParam, eps 0.05); a latent\ndynamics model gives the actor its Q: q(s, a, g) = -d(phi(s) + f(phi(s), a), phi(g)).  Value goals\nare random dataset states.  Per-setting alpha from OGBench hyperparameters.sh (the discount is\nunused by QRL).\n"""\nimport jax\nimport jax.numpy as jnp\nimport numpy as np\n\nfrom gcrl_harness import MLP, GCIQEValue, LogParam\n\nSETTINGS = {\'humanoidmaze-giant-navigate-v0\': 0.001, \'antmaze-large-navigate-v0\': 0.001, \'humanoidmaze-medium-navigate-v0\': 0.001, \'antmaze-giant-navigate-v0\': 0.001, \'antmaze-large-stitch-v0\': 0.003, \'antmaze-medium-stitch-v0\': 0.003, \'humanoidmaze-large-stitch-v0\': 0.003, \'scene-play-v0\': 0.3, \'cube-double-play-v0\': 0.3, \'puzzle-3x3-play-v0\': 0.3}\n\n\nclass ValueRule:\n    def __init__(self, setting, obs_dim, action_dim):\n        self.alpha = SETTINGS[setting]\n        self.batch_size = 1024\n        self.goal_encoder = None\n        self.hidden = (512, 512, 512)\n        self.latent_dim = 512\n        self.eps = 0.05\n\n    def networks(self, ex_observations, ex_actions, ex_goals):\n        value_def = GCIQEValue(hidden_dims=self.hidden, latent_dim=self.latent_dim, dim_per_component=8,\n                               layer_norm=True)\n        dynamics_def = MLP(hidden_dims=(*self.hidden, self.latent_dim), layer_norm=True)\n        ex_latents = np.zeros((ex_observations.shape[0], self.latent_dim), dtype=np.float32)\n        return dict(\n            value=(value_def, (ex_observations, ex_goals)),\n            lam=(LogParam(), ()),\n            dynamics=(dynamics_def, np.concatenate([ex_latents, ex_actions], axis=-1)),\n        )\n\n    def init_params(self, params):\n        return params\n\n    def make_batch(self, data, idxs):\n        goal_idxs = data.sample_goals(idxs, 0.0, 0.0, 1.0, True)\n        return dict(value_goals=data.obs(goal_idxs))\n\n    def critic_loss(self, network, batch, grad_params, rng):\n        d_neg = network.select(\'value\')(batch[\'observations\'], batch[\'value_goals\'], params=grad_params)\n        d_pos = network.select(\'value\')(batch[\'observations\'], batch[\'next_observations\'], params=grad_params)\n        lam = network.select(\'lam\')(params=grad_params)\n        d_neg_loss = (100 * jax.nn.softplus(5 - d_neg / 100)).mean()\n        d_pos_loss = (jax.nn.relu(d_pos - 1) ** 2).mean()\n        value_loss = d_neg_loss + d_pos_loss * jax.lax.stop_gradient(lam)\n        lam_loss = lam * (self.eps - jax.lax.stop_gradient(d_pos_loss))\n        # latent dynamics model\n        _, ob_reps, next_ob_reps = network.select(\'value\')(\n            batch[\'observations\'], batch[\'next_observations\'], info=True, params=grad_params)\n        pred_next_ob_reps = ob_reps + network.select(\'dynamics\')(\n            jnp.concatenate([ob_reps, batch[\'actions\']], axis=-1), params=grad_params)\n        dist1 = network.select(\'value\')(next_ob_reps, pred_next_ob_reps, is_phi=True, params=grad_params)\n        dist2 = network.select(\'value\')(pred_next_ob_reps, next_ob_reps, is_phi=True, params=grad_params)\n        dynamics_loss = (dist1 + dist2).mean() / 2\n        total = value_loss + lam_loss + dynamics_loss\n        return total, {\'value_loss\': value_loss, \'lam\': lam, \'d_neg_mean\': d_neg.mean(),\n                       \'d_pos_mean\': d_pos.mean(), \'dynamics_loss\': dynamics_loss}\n\n    def actor_q(self, network, observations, actions, goals):\n        _, ob_reps, goal_reps = network.select(\'value\')(observations, goals, info=True)\n        pred_next_ob_reps = ob_reps + network.select(\'dynamics\')(jnp.concatenate([ob_reps, actions], axis=-1))\n        return -network.select(\'value\')(pred_next_ob_reps, goal_reps, is_phi=True)\n\n    def after_update(self, old_params, new_params):\n        return new_params\n'
+
+OPS = [
+    {
+        "op": "replace",
+        "file": _FILE,
+        "start_line": 38,
+        "end_line": 124,
+        "content": _CONTENT,
+    },
+]

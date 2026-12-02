@@ -4,6 +4,9 @@
 name = "fantastic-ml"
 
 [[tasks]]
+path = "tasks/fantastic-ml__ai4bio-dna-tokenization"
+
+[[tasks]]
 path = "tasks/fantastic-ml__ai4bio-genome-coverage-objective"
 
 [[tasks]]

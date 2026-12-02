@@ -1,0 +1,12 @@
+{
+  "dnatok-lab": {
+    "PYTHONPATH": "/workspace/dnatok-lab:${PYTHONPATH}",
+    "DNATOK_DATA": "/data/dnatok",
+    "TRITON_CACHE_DIR": "/tmp/triton_cache",
+    "HF_HOME": "/tmp/hf_home",
+    "HF_HUB_OFFLINE": "1",
+    "TOKENIZERS_PARALLELISM": "false",
+    "OMP_NUM_THREADS": "4",
+    "MKL_NUM_THREADS": "4"
+  }
+}

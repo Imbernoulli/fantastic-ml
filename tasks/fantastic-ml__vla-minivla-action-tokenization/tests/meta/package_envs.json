@@ -1,0 +1,16 @@
+{
+  "minivla": {
+    "HF_HOME": "/opt/taskrt/hf",
+    "HF_HUB_OFFLINE": "1",
+    "TRANSFORMERS_OFFLINE": "1",
+    "LIBERO_CONFIG_PATH": "/opt/taskrt/LIBERO/libero_config",
+    "MUJOCO_GL": "osmesa",
+    "PYOPENGL_PLATFORM": "osmesa",
+    "MINIVLA_VQ_ROOT": "/data/minivla/vq",
+    "MINIVLA_CHECKPOINT_ROOT": "/data/minivla/checkpoints",
+    "PYTHONPATH": "/opt/taskrt/LIBERO:/workspace/minivla:${PYTHONPATH}",
+    "TOKENIZERS_PARALLELISM": "false",
+    "WANDB_MODE": "disabled",
+    "PRISMATIC_DATA_ROOT": "/data/minivla"
+  }
+}

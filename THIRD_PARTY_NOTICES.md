@@ -315,6 +315,30 @@ their licences and sources.
 - MNIST, train and test — none stated at either source — torchvision 0.20.1 MNIST download: http://yann.lecun.com/exdb/mnist/
 - Purchase-100 — none — https://raw.githubusercontent.com/privacytrustlab/datasets/master/dataset_purchase.tgz
 
+## vla-minivla-action-tokenization
+
+- base image pytorch/pytorch:2.2.0-cuda12.1-cudnn8-devel — PyTorch: BSD-3-Clause — docker.io/pytorch/pytorch:2.2.0-cuda12.1-cudnn8-devel
+- dlimp_openvla — none stated at the fork — github.com/moojink/dlimp_openvla @ 040105d256bd28866cc6620621a3d5f7b6b91b46
+- LIBERO source tree with its simulation assets — MIT — github.com/Lifelong-Robot-Learning/LIBERO @ 8f1084e3132a39270c3a13ebe37270a43ece2a01
+- LIBERO-plus source tree — none stated — github.com/sylvestf/LIBERO-plus @ 4976dc30028e805ff8094b55501d532c48fec182
+- minivla — MIT — github.com/Stanford-ILIAD/openvla-mini @ 0822b36227b5a771be4eb2680e34c559734c8fdc
+- vq-bet-official source tree — MIT — github.com/jayLEE0301/vq_bet_official @ 09d4851288ca5deaaa1ab367a208e520f8ee9a84
+- LIBERO-90 demonstrations in RLDS — Apache-2.0 — huggingface.co/datasets/jesbu1/libero_90_rlds @ 93169e35e1e6ddf6c43171bf038cb4971b60e72a
+- LIBERO-plus simulation assets assets.zip — MIT — huggingface.co/datasets/Sylvest/LIBERO-plus @ dd2bd61b7d9a6fef1abc52d606e983b41886a149
+- openvla/modified_libero_rlds — MIT — huggingface.co/datasets/openvla/modified_libero_rlds
+- pre-training corpus — Apache-2.0 — huggingface.co/datasets/IPEC-COMMUNITY/<name>_lerobot
+- pre-training corpus — none on these four cards — huggingface.co/datasets/IPEC-COMMUNITY/libero_{goal,object,spatial,10}_no_noops_1.0.0_lerobot at the
+- pre-training corpus — Apache-2.0 — huggingface.co/datasets/lerobot/droid_1.0.1 @ 0eabc778f959c54b8c5aa3626cc1128d2d2e54d4
+- pre-training corpus — none on the HF repo — huggingface.co/datasets/lerobot-raw/maniskill_dataset_raw @ 0770eb50b9d41ae9ca9277185ede70733b51d28e
+- pre-training corpus — RH20T-C — huggingface.co/datasets/tonyfanggalaxies/RH20T @ ae13524566502155941720083c9d5921e4100966
+- pre-training corpus — Apache-2.0 — huggingface.co/datasets/hqfang/rlbench-18-tasks @ ddb141a10147929b3353881f73057b11931d3466
+- FAST+ universal action tokenizer tokenizer.json — Apache-2.0 — huggingface.co/physical-intelligence/fast @ ec4d7aa71691cac0b8bed6942be45684db2110f4
+- Prismatic base VLM prism-qwen25-extra-dinosiglip-224px+0_5b — MIT — huggingface.co/Stanford-ILIAD/prism-qwen25-extra-dinosiglip-224px-0_5b @ 5cfd2cc6da00c06e0be7abf35d43ec792d8e9498
+- Qwen2.5-0.5B — Apache-2.0 — huggingface.co/Qwen/Qwen2.5-0.5B @ 060db6499f32faf8b98477b0a26969ef7d8b9987
+- timm weights vit_large_patch14_reg4_dinov2.lvd142m — Apache-2.0 — huggingface.co/timm/vit_large_patch14_reg4_dinov2.lvd142m
+- timm weights vit_so400m_patch14_siglip_224 — Apache-2.0 — huggingface.co/timm/ViT-SO400M-14-SigLIP
+- VLA-Adapter/LIBERO-Spatial-Pro checkpoint — MIT — huggingface.co/VLA-Adapter/LIBERO-Spatial-Pro @ cb023c6771fc62ea729d218f09ac0583c14f59d4
+
 ## Licence texts of code in the task directories
 
 ### bpnet-lite
@@ -1123,6 +1147,32 @@ THE SOFTWARE.
 MIT License
 
 Copyright (c) 2024 Max Wilcoxson and Qiyang Li
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+```
+
+### minivla
+
+```text
+MIT License
+
+Copyright (c) 2024 Moo Jin Kim, Karl Pertsch, Siddharth Karamcheti.
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal

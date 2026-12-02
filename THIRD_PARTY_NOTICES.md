@@ -158,6 +158,41 @@ their licences and sources.
 - Proof-Pile-2 sample, as Llama 3.1 token ids — none stated for the collection — https://huggingface.co/datasets/EleutherAI/proof-pile-2 @901a9273
 - StarCoder training data sample, as Llama 3.1 token ids — per-file original licences — https://huggingface.co/datasets/bigcode/starcoderdata @9fc30b57
 
+## llm-mopd-teacher-routing
+
+- base image nvidia/cuda:12.8.1-cudnn-devel-ubuntu24.04 — NVIDIA Deep Learning Container License — docker.io/nvidia/cuda:12.8.1-cudnn-devel-ubuntu24.04
+- EvalPlus — Apache-2.0 — https://github.com/TURLEing/MOPD-Router @a630dc3891c5b1c92cdc2815193fdcbd8fa4291b benchmarks/code_eval/coding/evalplus
+- IFBench evaluation code — Apache-2.0 — https://github.com/TURLEing/MOPD-Router @a630dc3891c5b1c92cdc2815193fdcbd8fa4291b benchmarks/IFBench
+- IFEval evaluation code — Apache-2.0 — https://github.com/TURLEing/MOPD-Router @a630dc3891c5b1c92cdc2815193fdcbd8fa4291b benchmarks/instruction_following_eval
+- LiveCodeBench runner — MIT — https://github.com/TURLEing/MOPD-Router @a630dc3891c5b1c92cdc2815193fdcbd8fa4291b benchmarks/code_eval/coding/LiveCodeBench
+- MOPD-Router — MIT — https://github.com/TURLEing/MOPD-Router @a630dc3891c5b1c92cdc2815193fdcbd8fa4291b
+- uv installer binary — Apache-2.0 OR MIT — https://astral.sh/uv/install.sh
+- verl — Apache-2.0 — https://github.com/TURLEing/MOPD-Router @a630dc3891c5b1c92cdc2815193fdcbd8fa4291b verl/
+- AMC 2023 — none stated — https://huggingface.co/datasets/math-ai/amc23 @80815d37005feb82cd7f8fbc6901d5d3eff43057
+- BeyondAIME — CC0 1.0 — https://huggingface.co/datasets/ByteDance-Seed/BeyondAIME @c705198ae1043810b1e1693bd879250b51a7a523
+- G-OPD training data — Apache-2.0 — https://huggingface.co/datasets/Keven16/G-OPD-Training-Data @c9bc6783733858dd4892f26f95e4aea0942e91f1
+- HiR-16K instruction-following prompts — Apache-2.0 — https://huggingface.co/datasets/sastpg/HIR-16K @2a95f69eb56cc47edc16a45f939cde479673a4cb
+- HumanEval+ and MBPP+ — Apache-2.0 — https://github.com/TURLEing/MOPD-Router @a630dc3891c5b1c92cdc2815193fdcbd8fa4291b benchmarks/code_eval/data/{HumanEvalPlus,MbppPlus}.jsonl
+- IFBench multi-turn — ODC-By 1.0 — https://huggingface.co/datasets/allenai/IFBench_multi-turn @e1ea65c5178fbeac522a26d12b8c71a298e9846d
+- IFBench test prompts — ODC-By 1.0 — https://github.com/TURLEing/MOPD-Router @a630dc3891c5b1c92cdc2815193fdcbd8fa4291b benchmarks/IFBench/data/IFBench_test.jsonl
+- IFEval prompts — Apache-2.0 — https://github.com/TURLEing/MOPD-Router @a630dc3891c5b1c92cdc2815193fdcbd8fa4291b benchmarks/instruction_following_eval/data/input_data.jsonl
+- LiveCodeBench code_generation_lite test4, test5, test6 — 'cc' with no variant or version stated — https://huggingface.co/datasets/livecodebench/code_generation_lite @0fe84c3912ea0c4d4a78037083943e8f0c4dd505
+- MATH-500 level 5 — none stated on the card — https://huggingface.co/datasets/HuggingFaceH4/MATH-500 @6e4ed1a2a79af7d8630a6b768ec859cb5af4d3be
+- MathArena AIME 2026 — CC BY-NC-SA 4.0 — https://huggingface.co/datasets/MathArena/aime_2026 @d61f486805306e6e6b5913504c07763a99e1b112
+- MathArena BRUMO 2025 — CC BY-NC-SA 4.0 — https://huggingface.co/datasets/MathArena/brumo_2025 @6de9bc0987f5710c6376ee980e1483dbeb55cfda
+- MathArena CMIMC 2025 — CC BY-NC-SA 4.0 — https://huggingface.co/datasets/MathArena/cmimc_2025 @7b3ca7c4b417d31b1f97f781f39fc4f97f1b9185
+- MathArena HMMT February 2026 — CC BY-NC-SA 4.0 — https://huggingface.co/datasets/MathArena/hmmt_feb_2026 @589a53fe152febc0f4f99f3e561007bf8da8e664
+- MOPD-Router math sets aime24, aime25, hmmt25_feb, hmmt25_nov — MIT for the repository, which states no separate data licence — https://github.com/TURLEing/MOPD-Router @a630dc3891c5b1c92cdc2815193fdcbd8fa4291b benchmarks/math_eval/data/*/test.jsonl
+- Multi-IF, English conversations — CC BY-NC 2.0 — https://huggingface.co/datasets/facebook/Multi-IF @0ab97ce0b45c7f57772e8ba2ac1616f4b00bd3aa
+- NLTK data packages — none stated for punkt / punkt_tab / stopwords — https://github.com/nltk/nltk_data
+- OlympiadBench OE_TO_maths_en_COMP — Apache-2.0 — https://huggingface.co/datasets/Hothan/OlympiadBench @91184b52131e7fc9455fef848035173aea8cc01a
+- Keven16/Qwen3-4B-Non-Thinking-RL-Code-Step300 weights and tokenizer — Apache-2.0 — https://huggingface.co/Keven16/Qwen3-4B-Non-Thinking-RL-Code-Step300 @a3735900473592c2d33fc27706ff6fda30abda67
+- Keven16/Qwen3-4B-Non-Thinking-RL-Math-Step500 weights and tokenizer — Apache-2.0 — https://huggingface.co/Keven16/Qwen3-4B-Non-Thinking-RL-Math-Step500 @05d82d02780d4a6f8295b2909dbbd89e8a8b5aaa
+- Qwen/Qwen3-1.7B weights and tokenizer — Apache-2.0 — https://huggingface.co/Qwen/Qwen3-1.7B @70d244cc86ccca08cf5af4e1e306ecf908b1ad5e
+- Qwen/Qwen3-4B weights and tokenizer — Apache-2.0 — https://huggingface.co/Qwen/Qwen3-4B @1cfa9a7208912126459214e8b04321603b3df60c
+- spaCy model en_core_web_sm 3.8.0 — MIT — https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.8.0/en_core_web_sm-3.8.0-py3-none-any.whl
+- TianzeTurle/Qwen3-4B-RL-IF-Step500 weights and tokenizer — Apache-2.0 — https://huggingface.co/TianzeTurle/Qwen3-4B-RL-IF-Step500 @5062ded63102b4892bb01407a81c29a6e7b457d9
+
 ## llm-opd-token-signal
 
 - base image nvidia/cuda:12.8.1-cudnn-devel-ubuntu24.04 — NVIDIA Deep Learning Container License — docker.io/nvidia/cuda:12.8.1-cudnn-devel-ubuntu24.04
@@ -605,6 +640,32 @@ SOFTWARE.
 MIT License
 
 Copyright (c) 2022 Andrej Karpathy
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+```
+
+### mopd-router
+
+```text
+MIT License
+
+Copyright (c) 2026 RUCBM
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal

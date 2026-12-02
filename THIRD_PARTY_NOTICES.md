@@ -480,6 +480,26 @@ their licences and sources.
 - Proof-Pile-2 sample, as Llama 3.1 token ids — none stated for the collection — https://huggingface.co/datasets/EleutherAI/proof-pile-2 @901a9273
 - StarCoder training data sample, as Llama 3.1 token ids — per-file original licences — https://huggingface.co/datasets/bigcode/starcoderdata @9fc30b57
 
+## llm-prune-oneshot-criterion
+
+- base image pytorch/pytorch:2.5.1-cuda12.1-cudnn9-devel — BSD-3-Clause — docker.io/pytorch/pytorch:2.5.1-cuda12.1-cudnn9-devel
+- SparseGPT data pipeline — Apache-2.0 — https://github.com/IST-DASLab/sparsegpt
+- wanda — MIT — https://github.com/locuslab/wanda @8e8fc87b4a2f9955baa7e76e64d5fce7fa8724a6
+- AI2 ARC, ARC-Easy and ARC-Challenge — CC BY-SA 4.0 — https://huggingface.co/datasets/allenai/ai2_arc
+- BoolQ — CC BY-SA 3.0 — https://huggingface.co/datasets/aps/super_glue boolq
+- C4 English — ODC-By 1.0, plus Common Crawl's Terms of Use — https://huggingface.co/datasets/allenai/c4 en/c4-train.00000-of-01024.json.gz and the en validation split
+- GSM8K — MIT — https://huggingface.co/datasets/openai/gsm8k
+- HellaSwag — MIT — https://huggingface.co/datasets/Rowan/hellaswag
+- MMLU — MIT — https://huggingface.co/datasets/cais/mmlu
+- OpenBookQA — none stated for the data — https://huggingface.co/datasets/allenai/openbookqa
+- RTE — none stated — https://huggingface.co/datasets/nyu-mll/glue rte
+- WikiText-2 raw test — CC BY-SA 3.0 and GFDL — https://huggingface.co/datasets/Salesforce/wikitext
+- WinoGrande — CC BY, version not stated — https://huggingface.co/datasets/allenai/winogrande
+- facebook/opt-1.3b weights and tokenizer — OPT-175B License Agreement — https://huggingface.co/facebook/opt-1.3b @3f5c25d0bc631cb57ac65913f76e22c2dfb61d62
+- facebook/opt-125m weights and tokenizer — OPT-175B License Agreement — https://huggingface.co/facebook/opt-125m @27dcfa74d334bc871f3234de431e71c6eeba5dd6
+- meta-llama/Llama-3.1-8B weights and tokenizer — Llama 3.1 Community License Agreement — https://huggingface.co/unsloth/Meta-Llama-3.1-8B @e9a141a2091ea561b96483212645a2a05e6f99fc
+- Qwen/Qwen3-8B-Base weights and tokenizer — Apache-2.0 — https://huggingface.co/Qwen/Qwen3-8B-Base @49e3418fbbbca6ecbdf9608b4d22e5a407081db4
+
 ## llm-ptq-reasoning
 
 - base image nvidia/cuda:12.9.1-cudnn-devel-ubuntu24.04 — NVIDIA Deep Learning Container License — docker.io/nvidia/cuda:12.9.1-cudnn-devel-ubuntu24.04
@@ -2912,6 +2932,32 @@ SOFTWARE.
    WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
    See the License for the specific language governing permissions and
    limitations under the License.
+```
+
+### wanda
+
+```text
+MIT License
+
+Copyright (c) 2023 CMU Locus Lab
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
 ```
 
 ### score-centering

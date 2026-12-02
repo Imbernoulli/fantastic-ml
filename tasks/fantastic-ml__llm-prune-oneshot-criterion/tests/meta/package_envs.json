@@ -1,0 +1,11 @@
+{
+  "wanda": {
+    "PYTHONPATH": "/workspace/wanda:${PYTHONPATH}",
+    "WANDA_DATA_ROOT": "/data/wanda",
+    "HF_HUB_OFFLINE": "1",
+    "TRANSFORMERS_OFFLINE": "1",
+    "HF_DATASETS_OFFLINE": "1",
+    "TOKENIZERS_PARALLELISM": "false",
+    "OMP_NUM_THREADS": "8"
+  }
+}

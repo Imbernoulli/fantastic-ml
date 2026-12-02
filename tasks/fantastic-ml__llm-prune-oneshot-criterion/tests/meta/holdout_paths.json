@@ -1,0 +1,8 @@
+[
+ "data/c4_validation_1100.txt.gz",
+ "data/lm_eval_kr.tar.xz",
+ "data/lm_eval_scored.tar.xz",
+ "data/wikitext2_test.txt.gz",
+ "dgp.py",
+ "make_lm_eval_holdout.py"
+]

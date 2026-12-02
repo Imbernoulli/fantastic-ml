@@ -1,0 +1,18 @@
+{
+  "Geneformer": {
+    "PYTHONPATH": "/workspace/Geneformer:${PYTHONPATH}",
+    "CELLREPR_DATA": "/data/cellrepr",
+    "OUTPUT_DIR": "/tmp/output",
+    "OMP_NUM_THREADS": "8",
+    "MKL_NUM_THREADS": "8",
+    "OPENBLAS_NUM_THREADS": "8",
+    "NUMEXPR_NUM_THREADS": "8",
+    "NUMBA_NUM_THREADS": "8",
+    "JAX_PLATFORMS": "cpu",
+    "PYTHONDONTWRITEBYTECODE": "1",
+    "HF_HUB_OFFLINE": "1",
+    "TRANSFORMERS_OFFLINE": "1",
+    "TOKENIZERS_PARALLELISM": "false",
+    "PYTORCH_CUDA_ALLOC_CONF": "expandable_segments:True"
+  }
+}

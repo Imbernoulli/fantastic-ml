@@ -3,6 +3,45 @@
 Third-party code, model weights and data in the task directories and in the tasks' images, with
 their licences and sources.
 
+## ai4bio-cell-representation-objective
+
+- CLEAR augmentations — none — github.com/ml4bio/CLEAR @ ceda5fa8
+- CONCORD — MIT — github.com/Gartner-Lab/Concord @ 7c4f3c75383824b85d5cb1989c8cbd3558fa8f02
+- DSBN domain-specific batch-norm code, inside the vendored scGPT file — none — github.com/wgchang/DSBN
+- Geneformer source tree. No licence file in the tree — Apache-2.0 — huggingface.co/ctheodoris/Geneformer @ 1f7fbae4e469a5f4f1af8c111a529cfe1b3829f5
+- kBET 0.99.6 — Apache-2.0 — github.com/theislab/kBET @ afc5f431bcbefd73267acc066a0f2e4eaa10a355
+- lightly 1.5.10 VICRegLoss and VICRegProjectionHead — MIT — github.com/lightly-ai/lightly @ v1.5.10
+- OpenProblems batch-integration component scripts ported into baseline files — MIT — github.com/openproblems-bio/task_batch_integration @ b3da9d64e97045127b1abcc4e9b319af71da9069
+- scCobra — none at the pinned commit — github.com/mcgilldinglab/scCobra @ 6c8ce8e3f294d9b081e5f229c1082b78960bc31c
+- scCRAFT — MIT — github.com/ch2343/scCRAFT @ 02ed693b173b3ef1375c6c024ae125585d677744
+- scGPT model code vendored in the workspace file taskrt_scgpt.py — MIT — github.com/bowang-lab/scGPT @ cebd6fae655b9c585a4807daa3ac31bb764f06b4
+- scIB preprocessing code ported into baseline files — MIT — github.com/theislab/scib @ cd679133
+- scSSL-Bench protocol re-implemented in the vicreg baseline file — none — github.com/BoevaLab/scSSL-Bench @ 0694c705aaa26c8c6c5278f0aa1c7406e2f24f1d
+- STACAS 2.4.1 — GPL-3.0 — github.com/carmonalab/STACAS @ ea34e824e17df6316823db0a9b6322af0833e501
+- The Station's density-adaptive batch-integration method — Apache-2.0 — github.com/dualverse-ai/station @ cdbb4511239a33585e173715eec86def26688538
+- UCE code — MIT — github.com/snap-stanford/UCE @ 9c416007be15ad6753dc84af4468c1dc10421ab9
+- Cell Ontology — CC BY 4.0 — bionty 1.0.0 public source
+- Ensembl species and gene tables — no restrictions — bionty 1.0.0 public source
+- Experimental Factor Ontology — Apache-2.0 — bionty 1.0.0 public source
+- Human Ancestry Ontology — CC BY 4.0 — bionty 1.0.0 public source
+- Human and Mouse Developmental Stages ontologies — CC BY 3.0 — bionty 1.0.0 public source
+- Mondo Disease Ontology table in the lamin/bionty database of the scPRINT environment — CC BY 4.0 — bionty 1.0.0 public source
+- OpenProblems batch-integration dataset cellxgene_census/dkd — CC BY 4.0 — OpenProblems solution.h5ad, openproblems-data S3 resources/task_batch_integration/datasets/cellxgene_census/dkd/log_cp10k/, copy at huggingface.co/datasets/Bohan22/bio-data-mirror @ b480e2da9d8f944c51f4d5093a8e67bdb82f9613
+- OpenProblems batch-integration dataset cellxgene_census/gtex_v9 — CC BY 4.0 — OpenProblems solution.h5ad, openproblems-data S3 resources/task_batch_integration/datasets/cellxgene_census/gtex_v9/log_cp10k/, copy at huggingface.co/datasets/Bohan22/bio-data-mirror @ b480e2da9d8f944c51f4d5093a8e67bdb82f9613
+- OpenProblems batch-integration dataset cellxgene_census/immune_cell_atlas — CC BY 4.0 — OpenProblems solution.h5ad, openproblems-data S3 resources/task_batch_integration/datasets/cellxgene_census/immune_cell_atlas/log_cp10k/, copy at huggingface.co/datasets/Bohan22/bio-data-mirror @ b480e2da9d8f944c51f4d5093a8e67bdb82f9613
+- OpenProblems batch-integration dataset cellxgene_census/tabula_sapiens — CC BY 4.0 — OpenProblems solution.h5ad, openproblems-data S3 resources/task_batch_integration/datasets/cellxgene_census/tabula_sapiens/log_cp10k/, copy at huggingface.co/datasets/Bohan22/bio-data-mirror @ b480e2da9d8f944c51f4d5093a8e67bdb82f9613
+- Phenotype And Trait Ontology — CC BY 3.0 — bionty 1.0.0 public source
+- scIB human immune-cell integration task — CC BY 4.0 — figshare article 12420968 v8
+- scIB human pancreas integration task — CC BY 4.0 — figshare article 12420968 v8
+- scIB lung atlas integration task — CC BY 4.0 — figshare article 12420968 v8
+- Uberon anatomy ontology table in the lamin/bionty database of the scPRINT environment — CC BY 3.0 — bionty 1.0.0 public source
+- CellPLM checkpoint 20231027_85M — none stated for the checkpoint — openproblems-work.s3.amazonaws.com/cache/cellplm-ckpt.zip
+- Geneformer-V1-10M weights — Apache-2.0 — huggingface.co/ctheodoris/Geneformer @ 1f7fbae4e469a5f4f1af8c111a529cfe1b3829f5
+- scGPT whole-human checkpoint — none stated for the checkpoint — huggingface.co/wanglab/scGPT-human @ a24c237737a40f3720f75abb555489e9fe753be6
+- SCimilarity encoder — CC BY-NC-SA 4.0 — zenodo.org/records/15729925
+- scPRINT checkpoint medium-v1.5.ckpt under — Apache-2.0 — huggingface.co/jkobject/scPRINT @ 8e1ad1a1bc40c1fc2f4f1700fe27923eea9a2bed
+- UCE 33-layer model files — CC BY 4.0 — openproblems-work.s3.amazonaws.com/cache/uce-model-v5.zip = figshare article 24320806 v5
+
 ## ai4bio-conformational-ensemble-train
 
 - AF-Cluster reference method — MIT — github.com/HWaymentSteele/AF_Cluster @ 6b22451

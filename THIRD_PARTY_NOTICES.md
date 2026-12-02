@@ -50,6 +50,11 @@ their licences and sources.
 - LAMBADA test set, OpenAI copy — Modified MIT License — https://openaipublic.blob.core.windows.net/gpt-2/data/lambada_test.jsonl
 - WikiText-2 test in GPT-2 tokens — CC BY-SA 3.0 and GFDL — https://huggingface.co/datasets/Salesforce/wikitext @b08601e04326c79dfdd32d625aee71d232d685c3
 
+## llm-rl-mismatch-correction
+
+- score-centering — MIT — https://github.com/martin-marek/score-centering @7c56e9ee2972aa57f446cf564de1a1658d14b321
+- Qwen/Qwen3-0.6B weights and tokenizer — Apache-2.0 — https://huggingface.co/Qwen/Qwen3-0.6B @main
+
 ## marl-ctde-policy-learning
 
 - gigastep — MIT — https://github.com/mlech26l/gigastep @ 6288d650b1697ae6b201dcc7db9cbe0e07de37a2
@@ -155,6 +160,32 @@ SOFTWARE.
 MIT License
 
 Copyright (c) 2022 Andrej Karpathy
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+```
+
+### score-centering
+
+```text
+MIT License
+
+Copyright (c) 2026 Martin Marek
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal

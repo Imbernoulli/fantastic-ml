@@ -1,0 +1,11 @@
+{
+  "score-centering": {
+    "HF_HOME": "/tmp/cache/hf",
+    "XDG_CACHE_HOME": "/tmp/cache",
+    "XDG_CONFIG_HOME": "/tmp/config",
+    "JAX_COMPILATION_CACHE_DIR": "/tmp/cache/jax",
+    "WANDB_MODE": "disabled",
+    "PYTHONUNBUFFERED": "1",
+    "TOKENIZERS_PARALLELISM": "false"
+  }
+}

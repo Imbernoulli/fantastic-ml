@@ -1,0 +1,20 @@
+{
+  "supermimic/.gitignore": "01144b629ec9fd415d6ddc5ca011f0f2120f4a72c2c973a5103b4a09b2412958",
+  "supermimic/LICENSE": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+  "supermimic/README.md": "e45c3248373f727de6e938f9bc4d07b2c42af0824ae2664524a05dcbda9b3aec",
+  "supermimic/algo/__init__.py": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+  "supermimic/algo/features.py": "8907724bf81eaef83445c68e0abefbe87d2157b52541bcc0e8dfb3deedaf5f70",
+  "supermimic/algo/ppo.py": "71bcb30960099ae842f265e0a27ff53d7a70abcd9a696a0689ebd22bc48e518d",
+  "supermimic/algo/train.py": "477fd8ef8ff08a3450ff716a4d3a698a4d78dcdbe6f8d283061df3a79285cd19",
+  "supermimic/pyproject.toml": "131d8a66581d89be27d31175c57f7e3438145934995cbea6a024f1e8e0413a5d",
+  "supermimic/tracklab/__init__.py": "7701b6a518844f35c2fe54987a1f6bdd989db27cc1795202991047a87494c47a",
+  "supermimic/tracklab/diffsim.py": "6280df68344bfe918f45385f5deba9184e5371bd8728b54cef36d5491b67befe",
+  "supermimic/tracklab/engine.py": "9aef33978652b9f1fd8e8244f51a18086f422ce2073b6c12654dab6aa5d39498",
+  "supermimic/tracklab/engines.py": "c0ef2a6eca36e00c4f744b4e30058997412ec9e3b6775c6924937aaf1a989501",
+  "supermimic/tracklab/keeper.py": "98adcf93566baab32eb932acc9ea27d87ed656eaa4b827a2853faaed1bb51c22",
+  "supermimic/tracklab/measure.py": "b6c96768551793e5e8dca9c84c5016658df17093396b02ebdfbbe74ad3f60ff8",
+  "supermimic/tracklab/run.py": "c95c61c754aee46bf51aafa017528a5a26b2e71233ea89c8770839a2defbecc1",
+  "supermimic/tracklab/submission.py": "5acbc184ca26dfb8cf63ed6279dddcc0093e06df1da2aaac8d65dfab7555e015",
+  "supermimic/tracklab/task.py": "de389afea52dd97cebde8ce0b0a527ef6cf64aaf7f005ec8fa26945c24b98de1",
+  "supermimic/uv.lock": "3621f95eedb4328adbe1a2481e0cd5ef2e744bca61d31f6d285aa5e0e28de2f2"
+}

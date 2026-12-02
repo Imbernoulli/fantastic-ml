@@ -415,6 +415,17 @@ their licences and sources.
 - uv 0.8.12 binary — MIT OR Apache-2.0 — https://astral.sh/uv/0.8.12/install.sh -> https://github.com/astral-sh/uv/releases/download/0.8.12/
 - OGBench datasets humanoidmaze-medium-navigate-v0, antsoccer-arena-navigate-v0, scene-play-v0, reduced to observations, actions and terminals — MIT — https://rail.eecs.berkeley.edu/datasets/ogbench/{humanoidmaze-medium-navigate-v0,antsoccer-arena-navigate-v0,scene-play-v0}.npz
 
+## robo-humanoid-motion-tracking
+
+- base image ubuntu:24.04 — licences of the Ubuntu packages — docker.io/library/ubuntu:24.04
+- mjlab_research source tree — Apache-2.0 — github.com/HybridRobotics/mjlab_research @ 6ea3e574b08605b79a290a6d464a812a26acd6fd
+- MuJoCo Warp fork with analytic adjoint — Apache-2.0 — github.com/etaoxing/mujoco_warp @ 4af093f02a3f48f0009ca7c916674b928136f310
+- NablaEngine — Apache-2.0 — github.com/OamIcs/NablaEngine @ c61a6fe7f5ec47c7f4f9b0a4c055d60cbe40807c
+- NablaMimic patches for mujoco_warp — Apache-2.0 — github.com/OamIcs/NablaMimic @ bfbb2a6
+- supermimic — Apache-2.0 — github.com/HybridRobotics/supermimic @ 7e94b073940b7a19b9a82ff01e191cfb35c4ba91
+- BONES-SEED G1 retargets — BONES-SEED Dataset License Agreement — huggingface.co/datasets/bones-studio/seed @ 2f59b2077b9da34dd4e43618e705c7cb962c9a66
+- Unitree LAFAN1 Retargeting Dataset — no licence field on the card — huggingface.co/datasets/lvhaidong/LAFAN1_Retargeting_Dataset @ ce1572906efe6157840e8474d5a0d7aa87481e74
+
 ## security-availability-poisoning
 
 - Autoregressive-poisoning code — MIT — https://github.com/psandovalsegura/autoregressive-poisoning @ bf350b0
@@ -770,7 +781,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-### causal-forcing, CORL
+### causal-forcing, CORL, supermimic
 
 ```text
                                  Apache License

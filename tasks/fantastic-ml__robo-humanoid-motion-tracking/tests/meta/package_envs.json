@@ -1,0 +1,9 @@
+{
+  "supermimic": {
+    "PATH": "/opt/venv/bin:${PATH}",
+    "PYTHONPATH": "/workspace/supermimic",
+    "MUJOCO_GL": "egl",
+    "WANDB_MODE": "disabled",
+    "TRACK_MOTION_DIR": "/data/motions/library"
+  }
+}

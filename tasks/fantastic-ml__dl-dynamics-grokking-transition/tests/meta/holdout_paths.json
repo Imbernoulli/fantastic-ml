@@ -1,0 +1,6 @@
+[
+ "data/withheld/test_x.npy.gz",
+ "data/withheld/test_y.npy.gz",
+ "data/withheld/withheld_sha256.txt",
+ "dgp.py"
+]

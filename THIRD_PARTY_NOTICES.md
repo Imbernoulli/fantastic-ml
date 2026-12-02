@@ -158,6 +158,17 @@ their licences and sources.
 - ViCLIP weights ViClip-InternVid-10M-FLT.pth — Apache-2.0 — huggingface.co/OpenGVLab/VBench_Used_Models
 - Wan2.1-T2V-1.3B weights — Apache-2.0 — huggingface.co/Wan-AI/Wan2.1-T2V-1.3B @ 37ec512624d61f7aa208f7ea8140a131f93afc9a
 
+## dl-dynamics-grokking-transition
+
+- Egalitarian Gradient Descent code — none — https://github.com/asahebpa/Egalitarian-Gradient-Descent @ 046e066
+- Grokfast code — MIT — https://github.com/ironjr/grokfast @ 93b2248
+- Grokking-at-the-edge-of-numerical-stability code — MIT — https://github.com/LucasPrietoAl/grokking-at-the-edge-of-numerical-stability @ 720d244
+- Muon optimizer reference implementation — MIT — https://github.com/KellerJordan/Muon @ f98f1ca
+- NeuralOptGrok code — none — https://github.com/Blackzxy/NeuralOptGrok @ a7490be
+- PhysicsLM4 synthetic-task generators and Llama(RoPE) model, ported into the workspace harness — Apache-2.0 — https://github.com/zhuzeyuan/PhysicsLM4 @ 211b28f
+- torch_grokking — MIT — https://github.com/atveit/torch_grokking @ aaeb52c
+- MNIST — none stated at the source — https://ossci-datasets.s3.amazonaws.com/mnist/{train-images-idx3-ubyte,train-labels-idx1-ubyte,t10k-images-idx3-ubyte,t10k-labels-idx1-ubyte}.gz
+
 ## llm-conditional-memory-design
 
 - base image pytorch/pytorch:2.5.1-cuda12.1-cudnn9-devel — BSD-3-Clause — docker.io/pytorch/pytorch:2.5.1-cuda12.1-cudnn9-devel

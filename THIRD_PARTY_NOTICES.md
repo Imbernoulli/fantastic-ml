@@ -495,6 +495,22 @@ their licences and sources.
 - BONES-SEED G1 retargets — BONES-SEED Dataset License Agreement — huggingface.co/datasets/bones-studio/seed @ 2f59b2077b9da34dd4e43618e705c7cb962c9a66
 - Unitree LAFAN1 Retargeting Dataset — no licence field on the card — huggingface.co/datasets/lvhaidong/LAFAN1_Retargeting_Dataset @ ce1572906efe6157840e8474d5a0d7aa87481e74
 
+## robot-codegen-replan-policy
+
+- base image vllm/vllm-openai:v0.14.0 and the vLLM 0.32.0 wheel — vLLM: Apache-2.0 — docker.io/vllm/vllm-openai:v0.14.0
+- cap-x — MIT — github.com/capgym/cap-x @ 53e9966d7a8e2fa7494676772bccc35280f5c0ed
+- jaxls — MIT — github.com/brentyi/jaxls @ 50a58be88c5ef74532f09e3f55268b4f02c490e3
+- pyroki — MIT — github.com/chungmin99/pyroki @ 388e43e1fc0d0ee382968d3dd72970fd62a0450c
+- robosuite fork — MIT — github.com/uynitsuj/robosuite @ 97292732ed909ac3ae116579fb768607034a4dbd
+- SAM 3 code — SAM License — github.com/Max-Fu/sam3 @ 6fe87d64a5beb9084923d7a9e002741178635b09
+- Franka Panda URDF — Apache-2.0 for panda_description — github.com/Gepetto/example-robot-data
+- Contact-GraspNet PyTorch port — NVIDIA Source Code License for Contact-GraspNet — github.com/uynitsuj/contact_graspnet_pytorch @ da3dcfb2f53e43b186083ee4a9d1e232f73efc98
+- Molmo2-8B — Apache-2.0 — huggingface.co/allenai/Molmo2-8B @ e28fa28597e5ec5e0cca2201dd8ab33d48bc4a1b
+- OWLv2 large patch14 ensemble — Apache-2.0 — huggingface.co/google/owlv2-large-patch14-ensemble @ 95e26936e865f87db1742128404b3c035d47d89d
+- Qwen3.8-27B — Apache-2.0 — huggingface.co/Qwen/Qwen3.8-27B @ 37561816e66b5b9153b1b64c10968c18c1e6f4a0
+- SAM 2.1 hiera-large — Apache-2.0 — huggingface.co/facebook/sam2.1-hiera-large @ 665f8e2ad61cf5f53d65644ff27c8ee525124610
+- SAM 3 weights sam3.pt + config.json, downloaded from an ungated mirror and stored in the cache as facebook/sam3 — SAM License — huggingface.co/jetjodh/sam3 @ 1aa50ce07302cb375f85d8084b68a0fb378b8d85, a copy of the gated huggingface.co/facebook/sam3 @ 3c879f39826c281e95690f02c7821c4de09afae7
+
 ## security-availability-poisoning
 
 - Autoregressive-poisoning code — MIT — https://github.com/psandovalsegura/autoregressive-poisoning @ bf350b0
@@ -2056,6 +2072,32 @@ THE SOFTWARE.
 MIT License
 
 Copyright (c) 2024 Max Wilcoxson and Qiyang Li
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+```
+
+### cap-x
+
+```text
+MIT License
+
+Copyright (c) 2026 Max Fu
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal

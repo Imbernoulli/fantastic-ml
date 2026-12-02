@@ -1,0 +1,18 @@
+{
+  "cap-x": {
+    "PATH": "/opt/simenv/bin:${PATH}",
+    "MUJOCO_GL": "osmesa",
+    "PYOPENGL_PLATFORM": "osmesa",
+    "HF_HOME": "/root/hf",
+    "HF_HUB_OFFLINE": "1",
+    "TRANSFORMERS_OFFLINE": "1",
+    "VLLM_NO_USAGE_STATS": "1",
+    "ROBOT_DESCRIPTIONS_CACHE": "/root/.cache/robot_descriptions",
+    "PYTHONPATH": "/workspace/cap-x:${PYTHONPATH}",
+    "TOKENIZERS_PARALLELISM": "false",
+    "OMP_NUM_THREADS": "2",
+    "MKL_NUM_THREADS": "2",
+    "OPENBLAS_NUM_THREADS": "2",
+    "WANDB_MODE": "disabled"
+  }
+}

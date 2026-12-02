@@ -1,0 +1,12 @@
+{
+  "flow-matching-gen100": {
+    "GEN100_FM_CIFAR_ROOT": "/data/cv100_common",
+    "GEN100_FM_EDM_ROOT": "/data/gen100_edm",
+    "HF_HUB_OFFLINE": "1",
+    "MKL_NUM_THREADS": "4",
+    "OMP_NUM_THREADS": "4",
+    "PYTHONHASHSEED": "0",
+    "PYTHONNOUSERSITE": "1",
+    "PYTHON_BIN": "/opt/conda/bin/python"
+  }
+}

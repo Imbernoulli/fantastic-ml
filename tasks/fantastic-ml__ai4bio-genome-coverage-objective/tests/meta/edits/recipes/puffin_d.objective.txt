@@ -1,0 +1,48 @@
+def make_objective(data, kit):
+    """Puffin-D pseudo-Poisson magnitude objective (see the provenance block below)."""
+    import math
+
+    import torch
+
+    # ------------------------------------------------------------------------
+    # Objective: Puffin-D (Dudnyk, Cai, Shi, Xu & Zhou, Science 384:eadj0116, 2024;
+    # training code jzhoulab/puffin_manuscript@5a638526 train/train_puffin_D.py
+    # lines 464-480): the pseudo-Poisson loss on the log-scale signal,
+    #   PseudoPoissonKL(pred, target) = target * log((target + 1e-10) / (pred + 1e-10))
+    #                                   + pred - target,
+    # averaged over batch x channels x positions with uniform channel weights
+    # ("weights = torch.ones(10)"). Puffin-D predicts each strand's signal value at
+    # every base directly; its target is the log-scale signal log10(x + 1) of the
+    # read count x (paper Methods: "averaged after applying log10(x+1)
+    # transformation"). Here the predicted log-scale signal is log10(1 + rate), with
+    # rate = the fixed model's per-base predicted count (profile x total), and the
+    # target is log10(1 + y). Puffin-D trains on random 100 kb windows of the
+    # training chromosomes, i.e. background as well as initiation sites, so every
+    # example (peak and nonpeak) carries the loss.
+    # Model selection as Puffin-D (train_puffin_D.py lines 496-562): the checkpoint
+    # with the best validation correlation between predicted and observed per-base
+    # log-scale signal (Pearson over the whole held-out chromosome, mean of the two
+    # strands, summed over assays) is kept; here Pearson per channel over all
+    # validation regions concatenated, averaged over channels (`select`). Puffin-D
+    # trains without early stopping; here the fixed patience applies to that value.
+    # Not ported: Puffin-D's U-Net architecture and its Adam lr 0.005 schedule (the
+    # architecture and trainer are fixed here).
+    # ------------------------------------------------------------------------
+    ln10 = math.log(10.0)
+
+    def loss(logits, logcounts, y, labels, progress):
+        pred = torch.log1p(kit.rates(logits, logcounts)) / ln10
+        tgt = torch.log1p(y) / ln10
+        return (tgt * torch.log((tgt + 1e-10) / (pred + 1e-10)) + pred - tgt).mean()
+
+    def select(logits, logcounts, y, labels):
+        pred = torch.log1p(kit.rates(logits, logcounts)) / ln10       # (N, C, OUT)
+        tgt = torch.log1p(y) / ln10
+        a = pred.transpose(0, 1).reshape(pred.shape[1], -1).double()
+        b = tgt.transpose(0, 1).reshape(tgt.shape[1], -1).double()
+        a = a - a.mean(1, keepdim=True)
+        b = b - b.mean(1, keepdim=True)
+        r = (a * b).sum(1) / torch.sqrt((a * a).sum(1) * (b * b).sum(1)).clamp_min(1e-12)
+        return -r.mean()
+
+    return {"loss": loss, "select": select}

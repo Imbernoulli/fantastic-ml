@@ -1,0 +1,7 @@
+{
+  "bpnet-lite": {
+    "BPCOV_INPUTS": "/data/bpcov_inputs",
+    "OMP_NUM_THREADS": "4",
+    "MKL_NUM_THREADS": "4"
+  }
+}

@@ -1,0 +1,28 @@
+def make_objective(data, kit):
+    """AlphaGenome multinomial + Poisson total-count loss (see the provenance block below)."""
+    import torch
+
+    # ------------------------------------------------------------------------
+    # Objective: AlphaGenome multinomial + Poisson total-count loss (Avsec et al.,
+    # Nature 2026; google-deepmind/alphagenome_research@0db53bd4
+    # model/losses.py multinomial_loss, used by heads.py GenomeTracksHead with
+    # positional_weight = 5.0). Per channel and segment, on every example:
+    #   loss_total = mean_{b,c}[ (s_pred - s_true log(s_pred + 1e-7))
+    #                - (s_true - s_true log(s_true + 1e-7)) ] / segment_len
+    #   loss_positional = mean_{b,l,c}[ -y log(y_pred / (s_pred + 1e-7) + 1e-7) ]
+    #   loss = loss_total + 5 * loss_positional.
+    # The multinomial segment is AlphaGenome's 2**17 bp; the 1 kb output window
+    # here is a single segment. Deviation: AlphaGenome's target scaling
+    # (non-zero-mean normalisation + soft clipping) is not applied, since the
+    # outputs here are raw counts.
+    # ------------------------------------------------------------------------
+    def loss(logits, logcounts, y, labels, progress):
+        yp = kit.rates(logits, logcounts)
+        L = y.shape[-1]
+        s_true, s_pred = y.sum(-1), yp.sum(-1)
+        total = ((s_pred - s_true * torch.log(s_pred + 1e-7))
+                 - (s_true - s_true * torch.log(s_true + 1e-7))).mean() / L
+        positional = (-y * torch.log(yp / (s_pred.unsqueeze(-1) + 1e-7) + 1e-7)).mean()
+        return total + 5.0 * positional
+
+    return {"loss": loss}

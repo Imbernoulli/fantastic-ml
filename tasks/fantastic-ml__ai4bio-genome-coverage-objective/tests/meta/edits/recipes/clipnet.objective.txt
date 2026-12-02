@@ -1,0 +1,38 @@
+def make_objective(data, kit):
+    """CLIPNET negative cosine profile loss + log-scale quantity loss (see the provenance block below)."""
+    import torch
+
+    # ------------------------------------------------------------------------
+    # Objective: CLIPNET (He & Danko, "Dissection of core promoter syntax through
+    # single nucleotide resolution modeling of transcription initiation", bioRxiv
+    # 2024.03.13.583868 / Nature Genetics; Danko-Lab/clipnet@1d4e84f3
+    # clipnet/rnn_v10.py: loss = {"shape": "CosineSimilarity", "sum": "msle"};
+    # clipnet/clipnet.py: loss_weights = {"shape": 1, "sum": dataset_params["weight"]};
+    # weight = 1/500 in clipnet/_calculate_dataset_params.py line 70 and in the
+    # cell-line fine-tuning code, Danko-Lab/clipnet_finetuning@dfe19210 clipnet_ft/):
+    #   loss = -cos(observed profile, predicted profile)
+    #          + (1/500) * (log(1 + predicted total) - log(1 + observed total))^2.
+    # Keras CosineSimilarity L2-normalises both vectors (epsilon 1e-12) and returns
+    # the negative cosine; the profile is both strands concatenated (CLIPNET's
+    # 2 x 500 output) and the quantity target is the sum over both strands, so here
+    # each track's S x OUT counts form one profile and its total the quantity
+    # (averaged over tracks for multi-track settings). CLIPNET trains on windows
+    # centred on PRO-cap peaks ("1kb ... around the center of each PINTS call"), so
+    # only peak examples carry the loss.
+    # Not ported: CLIPNET's architecture, its personal-genome training data and its
+    # Adam/batch-256/patience-10 trainer (the architecture and trainer are fixed).
+    # ------------------------------------------------------------------------
+    def l2n(v):
+        return v / torch.sqrt(torch.clamp((v * v).sum(-1, keepdim=True), min=1e-12))
+
+    def loss(logits, logcounts, y, labels, progress):
+        pk = labels == 1
+        if not bool(pk.any()):
+            return logits.sum() * 0.0
+        prof = torch.softmax(kit.track_view(logits[pk]), dim=-1)      # (B, T, S*OUT)
+        yt = kit.track_view(y[pk])
+        cos = (l2n(prof) * l2n(yt)).sum(-1)
+        msle = (torch.log1p(torch.exp(logcounts[pk])) - torch.log1p(yt.sum(-1))) ** 2
+        return -cos.mean() + msle.mean() / 500.0
+
+    return {"loss": loss}

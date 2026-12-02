@@ -1,0 +1,27 @@
+def make_objective(data, kit):
+    """Borzoi Poisson-multinomial loss (see the provenance block below)."""
+    import torch
+
+    # ------------------------------------------------------------------------
+    # Objective: Borzoi Poisson-multinomial (Linder et al., Nat Genet 2025;
+    # calico/baskerville@3cc6dceb src/baskerville/metrics.py PoissonMultinomialLoss,
+    # Borzoi's "loss": "poisson_mn", "total_weight": 0.2 in calico/borzoi@f10f8c79
+    # examples/params_pred.json; weight_range 1 -> uniform position weights,
+    # epsilon 1e-9, rescale False, mean over batch x tracks). Applied per output
+    # channel (each strand is its own Borzoi track) to the predicted per-base counts,
+    # on every example:
+    #   0.2 * (s_pred - s_true log(s_pred + eps)) / L - sum_l y_l log(p_l) / L.
+    # ------------------------------------------------------------------------
+    total_weight, eps = 0.2, 1e-9
+
+    def loss(logits, logcounts, y, labels, progress):
+        yp = kit.rates(logits, logcounts)
+        L = y.shape[-1]
+        s_true, s_pred = y.sum(-1), yp.sum(-1)
+        poisson = (s_pred - s_true * torch.log(s_pred + eps)) / L
+        p = yp + eps
+        p = p / p.sum(-1, keepdim=True)
+        multinomial = -(y * torch.log(p)).sum(-1) / L
+        return (total_weight * poisson + multinomial).mean()
+
+    return {"loss": loss}

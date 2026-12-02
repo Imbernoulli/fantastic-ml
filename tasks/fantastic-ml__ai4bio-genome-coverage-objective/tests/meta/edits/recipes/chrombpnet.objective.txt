@@ -1,0 +1,52 @@
+def make_objective(data, kit):
+    """ChromBPNet bias-factorised objective (see the provenance block below)."""
+    import numpy as np
+    import torch
+
+    # ------------------------------------------------------------------------
+    # Objective: ChromBPNet (Pampari et al., bioRxiv 2024.12.25.630221;
+    # kundajelab/chrombpnet@09938fdb): bias-factorised training.
+    # Stage 1 (helpers/hyperparameters/find_bias_hyperparams.py + train.py):
+    #   bias model = BPNet 128 filters x 4 layers fit to nonpeaks whose total
+    #   counts are below 0.5 x the 1st percentile of peak totals (outliers beyond
+    #   the 0.9999 quantiles removed), loss multinomial NLL + w_bias x MSE of
+    #   log(1 + total), w_bias = max(1, median/10).
+    # Stage 2 (find_chrombpnet_hyperparams.py, chrombpnet_with_bias_model.py):
+    #   bias log counts shifted by mean(log(1+cts) - pred) on the nonpeaks
+    #   ("bias_model_scaled"), frozen and added to the model (profile logits
+    #   summed, log counts by logsumexp -- the harness composition); loss on
+    #   peaks AND nonpeaks: multinomial NLL + w_acc x MSE of log(1 + total),
+    #   w_acc = max(1, median/10) over peaks + 0.1 x nonpeaks totals.
+    # Deviations forced by the fixed recipe: the bias model and the main model are
+    # trained by the bpnet-lite reference trainer (ChromBPNet: early stopping 5,
+    # bias jitter 50, main jitter 500, nonpeaks at 0.1 per peak, 0.9999-quantile
+    # region filter), and the main model is the fixed BPNet 64 x 8 (ChromBPNet's
+    # accessibility model is 512 x 8).
+    # ------------------------------------------------------------------------
+    def mnll_mse(w):
+        def loss(logits, logcounts, y, labels, progress):
+            tgt = torch.log1p(kit.track_view(y).sum(-1))
+            return kit.mnll(logits, y).sum(-1).mean() + w * ((logcounts - tgt) ** 2).mean()
+        return loss
+
+    p_tot = np.r_[kit.peak_totals(data.train_peaks_cnt), kit.peak_totals(data.valid_peaks_cnt)]
+    n_tot_tr, n_tot_va = kit.peak_totals(data.train_nonpeaks_cnt), kit.peak_totals(data.valid_nonpeaks_cnt)
+    n_tot = np.r_[n_tot_tr, n_tot_va]
+    # ---- stage 1: bias model on low-count nonpeaks ----
+    thr = np.quantile(p_tot, 0.01) * 0.5
+    final = n_tot[n_tot < thr]
+    up, lo = np.quantile(final, 0.9999), np.quantile(final, 1 - 0.9999)
+    w_bias = max(1.0, float(np.median(final[(final < up) & (final > lo)])) / 10.0)
+    sel_tr = np.where((n_tot_tr < up) & (n_tot_tr > lo) & (n_tot_tr < thr))[0]
+    sel_va = np.where((n_tot_va < up) & (n_tot_va > lo) & (n_tot_va < thr))[0]
+    bias = kit.fit_bias(kit.Net(128, 4), mnll_mse(w_bias),
+                        data.train_nonpeaks_seq[sel_tr], data.train_nonpeaks_cnt[sel_tr],
+                        data.valid_nonpeaks_seq[sel_va], data.valid_nonpeaks_cnt[sel_va])
+    # ---- stage 2 weight and bias_model_scaled ----
+    k = kit.rng.choice(len(n_tot), size=min(len(n_tot), int(0.1 * len(p_tot))), replace=False)
+    final = np.r_[p_tot, n_tot[k]]
+    up, lo = np.quantile(final, 0.9999), np.quantile(final, 1 - 0.9999)
+    w_acc = max(1.0, float(np.median(final[(final <= up) & (final >= lo)])) / 10.0)
+    sc = np.where((n_tot_tr < up) & (n_tot_tr > lo))[0]
+    kit.calibrate_counts(bias, data.train_nonpeaks_seq[sc], data.train_nonpeaks_cnt[sc])
+    return {"loss": mnll_mse(w_acc), "bias": bias}

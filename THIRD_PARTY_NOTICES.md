@@ -189,6 +189,24 @@ their licences and sources.
 - Tanks and Temples scenes — Tanks and Temples 'License Terms and Conditions' — https://repo-sam.inria.fr/fungraph/3d-gaussian-splatting/datasets/input/tandt_db.zip
 - torchvision AlexNet weights alexnet-owt-7be5be79.pth — BSD-3-Clause — https://download.pytorch.org/models/alexnet-owt-7be5be79.pth
 
+## cv-diffsolver-multistep-update
+
+- base image pytorch/pytorch:2.6.0-cuda12.4-cudnn9-devel — PyTorch: BSD-3-Clause — docker.io/pytorch/pytorch:2.6.0-cuda12.4-cudnn9-devel
+- diff-sampler — Apache-2.0 — github.com/zju-pi/diff-sampler @ 68d5ce427f261962b89ce3b0ee8f6b29f0577328
+- NVIDIA EDM code embedded in diff-sampler — CC BY-NC-SA 4.0 — github.com/NVlabs/edm
+- EDM FID reference statistics cifar10-32x32.npz, ffhq-64x64.npz, imagenet-64x64.npz — CC BY-NC-SA 4.0 — https://nvlabs-fi-cdn.nvidia.com/edm/fid-refs/
+- Google Drive file 12_wWwcwsLkLbppflQzLlbjUUF4p90u_Y — none stated for the statistics files — https://drive.usercontent.google.com/download?id=12_wWwcwsLkLbppflQzLlbjUUF4p90u_Y
+- Google Drive file 1sFeXOJh9YHM9vvk5_-PYe2BoxP1VEEah — none stated for the statistics files — https://drive.usercontent.google.com/download?id=1sFeXOJh9YHM9vvk5_-PYe2BoxP1VEEah
+- MS-COCO val2014 30k captions — CC BY 4.0 — https://github.com/boomb0om/text2image-benchmark/releases/download/v0.0.1/MS-COCO_val2014_30k_captions.csv
+- baseline-cifar10-32x32-uncond-vp.pkl — CC BY-NC-SA 4.0 — https://nvlabs-fi-cdn.nvidia.com/edm/pretrained/baseline/baseline-cifar10-32x32-uncond-vp.pkl
+- CLIP ViT-L/14 text encoder + tokenizer — none on the Hugging Face card — huggingface.co/openai/clip-vit-large-patch14 @ 32bd64288804d66eefd0ccbe215aa642df71cc41
+- DINOv2-base — Apache-2.0 — huggingface.co/facebook/dinov2-base @ f9e44c814b77203eaa57a6bdbbd535f21ede1415
+- EDM checkpoints edm-cifar10-32x32-uncond-vp.pkl, edm-ffhq-64x64-uncond-vp.pkl, edm-imagenet-64x64-cond-adm.pkl — CC BY-NC-SA 4.0 — https://nvlabs-fi-cdn.nvidia.com/edm/pretrained/
+- Inception network inception-2015-12-05.pkl — NVIDIA Source Code License for StyleGAN3 — https://api.ngc.nvidia.com/v2/models/nvidia/research/stylegan3/versions/1/files/metrics/inception-2015-12-05.pkl
+- Latent Diffusion LSUN-Bedrooms model — MIT — https://ommer-lab.com/files/latent-diffusion/lsun_bedrooms.zip
+- Stable Diffusion v1.5 checkpoint v1-5-pruned-emaonly.ckpt — CreativeML OpenRAIL-M — huggingface.co/stable-diffusion-v1-5/stable-diffusion-v1-5 @ 451f4fe16113bff5a5d2269ed5ad43b0592e9a14
+- torchvision VGG16 weights vgg16-397923af.pth — BSD-3-Clause — https://download.pytorch.org/models/vgg16-397923af.pth
+
 ## cv-flowmaps-training
 
 - base image pytorch/pytorch:2.5.1-cuda12.1-cudnn9-devel — PyTorch: BSD-3-Clause — docker.io/pytorch/pytorch:2.5.1-cuda12.1-cudnn9-devel
@@ -1213,33 +1231,7 @@ SOFTWARE.
    limitations under the License.
 ```
 
-### flow-maps
-
-```text
-MIT License
-
-Copyright (c) 2024 Nicholas Boffi
-
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
-
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
-```
-
-### causal-forcing, jacobian-lens, llm-compressor, CORL, supermimic
+### diff-sampler, causal-forcing, jacobian-lens, llm-compressor, CORL, supermimic
 
 ```text
                                  Apache License
@@ -1443,6 +1435,32 @@ SOFTWARE.
    WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
    See the License for the specific language governing permissions and
    limitations under the License.
+```
+
+### flow-maps
+
+```text
+MIT License
+
+Copyright (c) 2024 Nicholas Boffi
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
 ```
 
 ### flow-matching-gen100

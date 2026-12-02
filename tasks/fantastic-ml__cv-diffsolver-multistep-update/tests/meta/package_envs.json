@@ -1,0 +1,12 @@
+{
+  "diff-sampler": {
+    "PYTHONPATH": "/workspace/diff-sampler/diff-solvers-main:${PYTHONPATH}",
+    "DATA_ROOT": "/data/diff_sampler",
+    "OUTPUT_DIR": "/tmp/taskrt_output",
+    "PYTHONUNBUFFERED": "1",
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "NUMEXPR_NUM_THREADS": "1"
+  }
+}

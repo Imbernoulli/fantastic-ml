@@ -1,0 +1,10 @@
+{
+  "speculative-sampling/.gitignore": "e34666f843b0497589189f0f00a93345ce02746b1c1694b4f591d8006aabe0f9",
+  "speculative-sampling/.gitmodules": "d7f9467ad8f9ec33987f136e38ef4dc34e42a5dbb4597622a37b6ca6994a12d0",
+  "speculative-sampling/README.md": "02f8ecdc02f36f577a94350b23ada35e3ae06f2a8d7543fbb27e7bde88cafa81",
+  "speculative-sampling/main.py": "d68b190d1586bccc2de4ca92124d854d6d6a4cb6ff0d9abd947b66c30be192d8",
+  "speculative-sampling/taskrt_block_fit_child.py": "8397fc47a9c1cca400b946e4fd09a8e17baa797db020f139716593cf82f24f6a",
+  "speculative-sampling/taskrt_block_propose_child.py": "0877c235df5006e12dda59edd07c0d52ecd481584b1ac55ab44714570eed3851",
+  "speculative-sampling/taskrt_block_target.py": "694d38fb1de7a5a5816a43c96a6f8cf2411b6543f8c1e9d4cbacebce3a91e5a1",
+  "speculative-sampling/taskrt_blockhead.py": "87040e0c74fe13c1d2ff8ea057d3d5cfa39e462ccd9285f3d8ad34c792a65483"
+}

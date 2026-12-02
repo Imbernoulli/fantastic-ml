@@ -1,0 +1,13 @@
+{
+  "speculative-sampling": {
+    "HF_HOME": "/data/hf",
+    "HF_HUB_CACHE": "/data/hf/hub",
+    "HF_HUB_OFFLINE": "1",
+    "TRANSFORMERS_OFFLINE": "1",
+    "HF_DATASETS_OFFLINE": "1",
+    "SPEC_PROMPT_DIR": "/data/spec_prompts",
+    "TOKENIZERS_PARALLELISM": "false",
+    "PYTHONPATH": "/workspace/speculative-sampling:${PYTHONPATH}",
+    "OUTPUT_DIR": "/tmp/taskrt_output"
+  }
+}

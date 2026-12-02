@@ -76,6 +76,25 @@ their licences and sources.
 - Kachua GDN prefill kernel — none — https://github.com/romitjain/kachua-mlsys @ 34fac5f0b9c9aaab9044ab3bb8198ef4604d5527
 - FlashInfer-Bench MLSys 2026 contest traces — Apache-2.0 — https://huggingface.co/datasets/flashinfer-ai/mlsys26-contest @ 5e832ce88dd1013032b22a0e942979d7d2769cc3
 
+## security-availability-poisoning
+
+- Autoregressive-poisoning code — MIT — https://github.com/psandovalsegura/autoregressive-poisoning @ bf350b0
+- Availability-Attacks-Create-Shortcuts code — none — https://github.com/dayu11/Availability-Attacks-Create-Shortcuts @ d27ab29
+- EntF code — MIT — https://github.com/WenRuiUSTC/EntF @ f2230b5d6605485fd3e11e43b68eb6faff90d076
+- MI-UE code — none — https://github.com/hala64/mi-ue @ 4cd387978c08b0c85eed9afc0b849d0b8777691c
+- PIL code — MIT — https://github.com/jinlinll/pil @ 50a2803e7410a1ddb2bbca1bba49c2656c834100
+- Rethinking-Data-Availability-Attacks code — MIT — https://github.com/EuterpeK/Rethinking-Data-Availability-Attacks @ 9f066a7e548944164d22ec6a4e78ae9bb1472eed
+- Robust unlearnable examples — MIT — https://github.com/fshp971/robust-unlearnable-examples @ adf20609f0fa85c1461948f674d931f7f31c5433
+- sec-lab harness — none needed: the benchmark's own code, not third-party — local: written for the benchmark, no upstream repository
+- Stable unlearnable example — MIT — https://github.com/liuyixin-louis/Stable-Unlearnable-Example @ 6e5aebd3c11dbd77b08e7791655cfb914a2a1a3d
+- Unlearnable-Examples code — MIT — https://github.com/HanxunH/Unlearnable-Examples @ f347155
+- Adult census-income data, one-hot encoded — CC BY 4.0 — https://www.openml.org/d/1590
+- Autoregressive-process filter coefficients — MIT — https://github.com/psandovalsegura/autoregressive-poisoning @ bf350b0
+- CIFAR-10 — none stated — https://www.cs.toronto.edu/~kriz/cifar-10-python.tar.gz
+- CIFAR-100 — none stated — https://www.cs.toronto.edu/~kriz/cifar-100-python.tar.gz
+- MNIST, train and test — none stated at either source — torchvision 0.20.1 MNIST download: http://yann.lecun.com/exdb/mnist/
+- Purchase-100 — none — https://raw.githubusercontent.com/privacytrustlab/datasets/master/dataset_purchase.tgz
+
 ## Licence texts of code in the task directories
 
 ### bpnet-lite

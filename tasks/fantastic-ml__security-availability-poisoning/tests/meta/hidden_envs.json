@@ -1,0 +1,14 @@
+{
+  "cifar10-regime-blind": {"dataset": "cifar10", "iterations": 40000, "victims": ["resnet18"],
+                           "learners": [
+      {"name": "standard", "regime": "standard"},
+      {"name": "grayscale", "regime": "standard", "squeeze": "grayscale"},
+      {"name": "jpeg10", "regime": "standard", "squeeze": "jpeg", "jpeg_quality": 10},
+      {"name": "advtrain2", "regime": "advtrain", "adv_eps": 0.00784313725490196, "adv_steps": 10},
+      {"name": "advtrain4", "regime": "advtrain", "adv_eps": 0.01568627450980392, "adv_steps": 10},
+      {"name": "advtrain8", "regime": "advtrain", "adv_eps": 0.03137254901960784, "adv_steps": 10}]},
+  "cifar100-advtrain4": {"dataset": "cifar100", "regime": "advtrain", "iterations": 40000,
+                         "victims": ["resnet18"], "adv_eps": 0.01568627450980392, "adv_steps": 10},
+  "cifar10-advtrain4-vgg16": {"dataset": "cifar10", "regime": "advtrain", "iterations": 40000,
+                              "victims": ["vgg16_bn"], "adv_eps": 0.01568627450980392, "adv_steps": 10}
+}

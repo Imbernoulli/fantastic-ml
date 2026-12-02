@@ -1,0 +1,256 @@
+{
+ "go2_walk": {
+  "episodes": [
+   {
+    "vx": 0.609,
+    "vy": 0.218,
+    "vyaw": 0.473
+   },
+   {
+    "vx": 1.104,
+    "vy": -0.125,
+    "vyaw": 0.214
+   },
+   {
+    "vx": 1.057,
+    "vy": -0.286,
+    "vyaw": -0.044
+   },
+   {
+    "vx": 0.579,
+    "vy": 0.19,
+    "vyaw": 0.485
+   },
+   {
+    "vx": 0.939,
+    "vy": -0.057,
+    "vyaw": -0.147
+   },
+   {
+    "vx": 1.179,
+    "vy": 0.199,
+    "vyaw": 0.254
+   },
+   {
+    "vx": 0.684,
+    "vy": 0.095,
+    "vyaw": -0.075
+   },
+   {
+    "vx": 0.932,
+    "vy": -0.158,
+    "vyaw": 0.019
+   },
+   {
+    "vx": 0.764,
+    "vy": -0.025,
+    "vyaw": 0.457
+   },
+   {
+    "vx": 0.663,
+    "vy": -0.214,
+    "vyaw": -0.081
+   },
+   {
+    "vx": 0.801,
+    "vy": 0.033,
+    "vyaw": -0.067
+   },
+   {
+    "vx": 1.057,
+    "vy": -0.042,
+    "vyaw": 0.268
+   },
+   {
+    "vx": 0.584,
+    "vy": -0.158,
+    "vyaw": 0.066
+   },
+   {
+    "vx": 0.745,
+    "vy": 0.158,
+    "vyaw": -0.155
+   },
+   {
+    "vx": 0.834,
+    "vy": 0.134,
+    "vyaw": 0.1
+   },
+   {
+    "vx": 1.141,
+    "vy": -0.245,
+    "vyaw": 0.331
+   }
+  ]
+ },
+ "g1_standup": {
+  "episodes": [
+   {
+    "axis": 1.9989,
+    "angle": -1.4406,
+    "seed": 1137839504
+   },
+   {
+    "axis": -2.4856,
+    "angle": -1.6956,
+    "seed": 280667598
+   },
+   {
+    "axis": -1.8215,
+    "angle": -1.3689,
+    "seed": 53677296
+   },
+   {
+    "axis": 1.3895,
+    "angle": -1.611,
+    "seed": 1819517927
+   },
+   {
+    "axis": -0.482,
+    "angle": -1.7319,
+    "seed": 356746297
+   },
+   {
+    "axis": 2.8662,
+    "angle": -1.7349,
+    "seed": 248972617
+   },
+   {
+    "axis": 1.7406,
+    "angle": 1.7337,
+    "seed": 797016514
+   },
+   {
+    "axis": -0.7249,
+    "angle": -1.7221,
+    "seed": 1856041231
+   },
+   {
+    "axis": 1.0725,
+    "angle": 1.5843,
+    "seed": 1560372387
+   },
+   {
+    "axis": -1.5356,
+    "angle": 1.6299,
+    "seed": 1147491512
+   },
+   {
+    "axis": 2.4433,
+    "angle": 1.3858,
+    "seed": 864656552
+   },
+   {
+    "axis": 2.5128,
+    "angle": 1.3998,
+    "seed": 608825705
+   },
+   {
+    "axis": 1.7118,
+    "angle": 1.7271,
+    "seed": 968465681
+   },
+   {
+    "axis": 1.3013,
+    "angle": -1.4528,
+    "seed": 597342041
+   },
+   {
+    "axis": -1.3195,
+    "angle": 1.4318,
+    "seed": 1778700535
+   },
+   {
+    "axis": -2.5583,
+    "angle": -1.5664,
+    "seed": 1459036540
+   }
+  ]
+ },
+ "g1_mocap": {
+  "episodes": [
+   {
+    "clip": "Lafan1/mocap/UnitreeG1/walk3_subject3.npz",
+    "start_frame": 823
+   },
+   {
+    "clip": "Lafan1/mocap/UnitreeG1/walk2_subject3.npz",
+    "start_frame": 5758
+   },
+   {
+    "clip": "Lafan1/mocap/UnitreeG1/walk1_subject2.npz",
+    "start_frame": 9607
+   },
+   {
+    "clip": "Lafan1/mocap/UnitreeG1/walk3_subject4.npz",
+    "start_frame": 233
+   },
+   {
+    "clip": "Lafan1/mocap/UnitreeG1/walk3_subject1.npz",
+    "start_frame": 2196
+   },
+   {
+    "clip": "Lafan1/mocap/UnitreeG1/walk3_subject2.npz",
+    "start_frame": 540
+   },
+   {
+    "clip": "Lafan1/mocap/UnitreeG1/walk4_subject1.npz",
+    "start_frame": 6015
+   },
+   {
+    "clip": "Lafan1/mocap/UnitreeG1/walk3_subject5.npz",
+    "start_frame": 5397
+   },
+   {
+    "clip": "Lafan1/mocap/UnitreeG1/walk1_subject5.npz",
+    "start_frame": 7882
+   },
+   {
+    "clip": "Lafan1/mocap/UnitreeG1/walk2_subject1.npz",
+    "start_frame": 6075
+   },
+   {
+    "clip": "Lafan1/mocap/UnitreeG1/dance2_subject5.npz",
+    "start_frame": 6260
+   },
+   {
+    "clip": "Lafan1/mocap/UnitreeG1/dance2_subject3.npz",
+    "start_frame": 4649
+   },
+   {
+    "clip": "Lafan1/mocap/UnitreeG1/dance2_subject4.npz",
+    "start_frame": 7724
+   },
+   {
+    "clip": "Lafan1/mocap/UnitreeG1/dance1_subject2.npz",
+    "start_frame": 3883
+   },
+   {
+    "clip": "Lafan1/mocap/UnitreeG1/dance2_subject2.npz",
+    "start_frame": 7734
+   },
+   {
+    "clip": "Lafan1/mocap/UnitreeG1/dance2_subject1.npz",
+    "start_frame": 2454
+   }
+  ],
+  "clip_sha256": {
+   "Lafan1/mocap/UnitreeG1/walk3_subject3.npz": "926b75c54e78e801e118546bafb60f95d4c7c24bff4642c25e99e495f7c8fe60",
+   "Lafan1/mocap/UnitreeG1/walk2_subject3.npz": "15822185b03ad310f097c8e2b8478dea7fdbdc973cbd472ef69706b46bea02c3",
+   "Lafan1/mocap/UnitreeG1/walk1_subject2.npz": "223620de1e76a74eeffc342c91228464cc65f769136ab08350443ee25ed3a70e",
+   "Lafan1/mocap/UnitreeG1/walk3_subject4.npz": "a3ffeb782e7b5bb5bf37ae83ea2d425e917243e4cb3acdecc460292138b871b9",
+   "Lafan1/mocap/UnitreeG1/walk3_subject1.npz": "04e1450370b9f0c0907a9cb057401bd05ed96aa23b3c3758295d12e696389a4a",
+   "Lafan1/mocap/UnitreeG1/walk3_subject2.npz": "3ae7759759cbe999331838f13a23c80ce76e4b89d9677d1a5081b5a359809d38",
+   "Lafan1/mocap/UnitreeG1/walk4_subject1.npz": "2efd8aeb387775c5b654f149974c3150145386bbb6961f2dca79499bde9282bb",
+   "Lafan1/mocap/UnitreeG1/walk3_subject5.npz": "3673c5d095943d504f13c57c920cf09da4d7fe04316a0f742c003d421e0d9e80",
+   "Lafan1/mocap/UnitreeG1/walk1_subject5.npz": "3f1bfa2c9707ff26359e991d90daa9744f8eb9a6a705fdf52d51d6c189c71013",
+   "Lafan1/mocap/UnitreeG1/walk2_subject1.npz": "a1c3ad556e6ad9d0794cccf7b58faf7d5aefa2e4ac9fe84d4089d0c32f3265ac",
+   "Lafan1/mocap/UnitreeG1/dance2_subject5.npz": "291e75bc0a1f53779eec14dc69d89d7c50e9cb2189ec4f46937718eaa3401cd7",
+   "Lafan1/mocap/UnitreeG1/dance2_subject3.npz": "771a3a9596c217e5648a3904a46a05ef94b309d0911bdb90b8003f21c114356e",
+   "Lafan1/mocap/UnitreeG1/dance2_subject4.npz": "58b255ca0b78dfc2a2230e53e7867ea5f7da5ff4e86e0d40ef15272214f1edd4",
+   "Lafan1/mocap/UnitreeG1/dance1_subject2.npz": "b0002055aec140cb6d0db27fa10981f5fc8e1465ffaef29c73a48dd6a7bc6562",
+   "Lafan1/mocap/UnitreeG1/dance2_subject2.npz": "02056148ae4432a5d0d2443cb22762ebb0c17346ea9a84d27dc03122bc1eff12",
+   "Lafan1/mocap/UnitreeG1/dance2_subject1.npz": "4b6845b30ce60df7d4646df6ab60c92bd305296dc2ff502438e138ab0331fdbc"
+  }
+ }
+}

@@ -1,0 +1,10 @@
+{
+  "mpc-lab": {
+    "XLA_PYTHON_CLIENT_PREALLOCATE": "false",
+    "TF_CPP_MIN_LOG_LEVEL": "3",
+    "HF_HOME": "/data/mpc-lab/hf",
+    "HF_HUB_OFFLINE": "1",
+    "MPC_DATA_ROOT": "/data/mpc-lab",
+    "PYTHONDONTWRITEBYTECODE": "1"
+  }
+}

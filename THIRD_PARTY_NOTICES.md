@@ -548,6 +548,13 @@ their licences and sources.
 - NVIDIA Isaac Gym Preview 4, the whole tarball — NVIDIA Isaac Gym licence agreement — https://developer.nvidia.com/isaac-gym-preview-4
 - humanoid-gym non-code files — none stated — github.com/roboterax/humanoid-gym @ ae46e201c85a2b17e7f2cea59a441dae7ea88a8f
 
+## robo-sampling-mpc-planner
+
+- base image python:3.12-slim-bookworm — Python Software Foundation License — docker.io/library/python:3.12-slim-bookworm
+- dial_mpc package — Apache-2.0 — github.com/LeCAR-Lab/dial-mpc @ 871c84f1cefbe9fa9d83a06b05ab4f0243c1a05c
+- hydrax package — MIT — github.com/vincekurtz/hydrax @ bd53d43d414e19557d38ee6c72613bf2e39fe834
+- LocoMuJoCo LAFAN1 mocap for Unitree G1 — CC BY-NC-ND 4.0 — huggingface.co/datasets/robfiras/loco-mujoco-datasets @ 75479db3e07a86a4477982ca8a706b8a45828974
+
 ## robot-codegen-replan-policy
 
 - base image vllm/vllm-openai:v0.14.0 and the vLLM 0.32.0 wheel — vLLM: Apache-2.0 — docker.io/vllm/vllm-openai:v0.14.0

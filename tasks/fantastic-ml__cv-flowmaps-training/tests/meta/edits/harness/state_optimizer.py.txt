@@ -1,0 +1,76 @@
+def setup_schedule(
+    cfg: config_dict.ConfigDict,
+) -> optax.Schedule:
+    """TaskKit: learning-rate schedule from the validated OPTIMIZER menu
+    (linear warmup from 0, then constant, inverse-sqrt, cosine, linear,
+    warmup-stable-decay or piecewise-linear multipliers of the peak lr)."""
+    lr = cfg.optimization.learning_rate
+    warmup = int(getattr(cfg.optimization, "warmup_steps", 0))
+    decay = cfg.optimization.decay_steps
+    kind = cfg.optimization.schedule_type
+    total = float(max(1, int(cfg.optimization.total_steps)))
+    final = float(getattr(cfg.optimization, "final_ratio", 0.0))
+    decay_frac = float(getattr(cfg.optimization, "decay_frac", 0.2))
+    knots = [list(k) for k in getattr(cfg.optimization, "knots", None) or []]
+
+    def schedule(step):
+        if kind == "sqrt":
+            base = lr / jnp.sqrt(jnp.maximum(step / decay, 1.0))
+        elif kind == "constant":
+            base = lr * jnp.ones_like(jnp.asarray(step, jnp.float32))
+        elif kind in ("cosine", "linear", "wsd", "piecewise"):
+            frac = jnp.clip(jnp.asarray(step, jnp.float32) / total, 0.0, 1.0)
+            if kind == "cosine":
+                mult = final + (1.0 - final) * 0.5 * (1.0 + jnp.cos(jnp.pi * frac))
+            elif kind == "linear":
+                mult = 1.0 - (1.0 - final) * frac
+            elif kind == "wsd":
+                start = 1.0 - decay_frac
+                mult = 1.0 - (1.0 - final) * jnp.clip((frac - start) / decay_frac, 0.0, 1.0)
+            else:
+                mult = jnp.interp(frac, jnp.asarray([k[0] for k in knots], jnp.float32),
+                                  jnp.asarray([k[1] for k in knots], jnp.float32))
+            base = lr * mult
+        else:
+            raise ValueError(f"Unknown schedule type: {kind}")
+        if warmup > 0:
+            base = base * jnp.minimum(1.0, (step + 1.0) / warmup)
+        return base
+
+    return schedule
+
+
+def setup_optimizer(cfg: config_dict.ConfigDict):
+    """TaskKit: optimizer from the validated OPTIMIZER menu (radam | adam | adamw)."""
+    schedule = setup_schedule(cfg)
+
+    # optimizer mask for positional embeddings (which do not have a constants key)
+    def mask_fn(variables):
+        masks = {
+            "params": jax.tree_util.tree_map(lambda _: True, variables["params"]),
+        }
+        if "constants" in variables:  # network has Fourier tables
+            masks["constants"] = jax.tree_util.tree_map(
+                lambda _: False, variables["constants"]
+            )
+        return masks
+
+    kind = getattr(cfg.optimization, "opt_type", "radam")
+    b1 = getattr(cfg.optimization, "b1", 0.9)
+    b2 = getattr(cfg.optimization, "b2", 0.999)
+    eps = getattr(cfg.optimization, "eps", 1e-8)
+    if kind == "radam":
+        core = optax.radam(learning_rate=schedule, b1=b1, b2=b2, eps=eps)
+    elif kind == "adam":
+        core = optax.adam(learning_rate=schedule, b1=b1, b2=b2, eps=eps)
+    elif kind == "adamw":
+        core = optax.adamw(learning_rate=schedule, b1=b1, b2=b2, eps=eps,
+                           weight_decay=cfg.optimization.weight_decay)
+    else:
+        raise ValueError(f"Unknown optimizer type: {kind}")
+    chain = [core]
+    if cfg.optimization.clip and cfg.optimization.clip > 0:
+        chain = [optax.clip_by_global_norm(cfg.optimization.clip)] + chain
+    tx = optax.masked(optax.chain(*chain), mask_fn)
+
+    return tx, schedule

@@ -1,0 +1,111 @@
+# Improved Mean Flows (Geng, Lu, Wu, Shechtman, Kolter, He; "Improved Mean Flows:
+# On the Challenges of Fastforward Generative Models", arXiv:2512.02012, 2025).
+# Port of the official code Lyy-iiis/imeanflow@bf60cd7c (imf.py
+# iMeanFlow.forward / sample_tr, configs/default.py) without classifier-free
+# guidance (unconditional: omega = 1, so the guided target is the conditional
+# velocity v = e - x): t, r ~ logit-normal(-0.4, 1.0) with the min/max pairing,
+# data_proportion 0.5 of the batch at r = t, norm_p 1.0, norm_eps 0.01,
+# unit-variance noise.
+#
+# The iMF objective is a loss on the instantaneous velocity: the network's
+# average velocity u reparameterises V = u + (t - r) * sg(du/dt), where the JVP
+# tangent is the network's OWN predicted instantaneous velocity (not e - x),
+# and V is regressed onto v; an auxiliary loss regresses the predicted
+# instantaneous velocity onto v. Both terms are adaptively weighted.
+#
+# Time convention: iMF's t = 1 is noise, u(z_t, t, h = t - r); here
+# u = -phi_{1-t, 1-r}(z_t) and the instantaneous velocity is u at h = 0.
+#
+# The auxiliary v-head of the official imfDiT (a shared trunk, then two branches
+# of aux_head_depth = 8 transformer blocks with their own final layers, u and v)
+# is declared with AUX_HEAD = {"dit_depth": 8}: on the DiT setting the network
+# branches exactly as imfDiT-B (4 shared + 8 + 8 blocks); on the U-Nets the
+# auxiliary head is an own copy of the decoder. The v-head is trained by
+# loss_v, gives the JVP tangent (at h = 0, as v_cond_fn does), and is not used
+# at sampling, as in the official evaluation (eval=True drops the v heads).
+#
+# Provenance: faithful port of the loss, the sampler and the u/v head layout.
+
+# Transformer: the official configuration (configs/default.py: Adam lr 1e-4, b2 0.95,
+# warmup_const with 0 warmup epochs, no gradient clipping; logit-normal(-0.4, 1.0),
+# data_proportion 0.5, norm_p 1.0, norm_eps 0.01).
+#
+# U-Nets: the paper has no U-Net configuration; its experiment settings follow those of the
+# original MeanFlow, with the same public code (Sec. 5). The constants it shares with MeanFlow are
+# therefore those of MeanFlow's CIFAR-10 U-Net configuration (py-meanflow
+# scripts/cifar10_v0.sh; MeanFlow paper, App. A): Adam lr 6e-4, betas (0.9, 0.999), 10k
+# warmup, logit-normal(-2, 2) times, r != t on 75% of the batch, norm_p 0.75, norm_eps
+# 1e-3. The v-loss, the auxiliary head and its loss are iMF's own on every backbone.
+
+NOISE_STD = 1.0
+PARAMETERIZATION = "euler"
+SAMPLER = {"rule": "compose", "t_eps": 0.0}
+AUX_HEAD = {"dit_depth": 8}
+_IMF_DIT_OPT = {"type": "adam", "lr": 1e-4, "b2": 0.95, "schedule": "constant", "clip": 0.0}
+_IMF_UNET_OPT = {"type": "adam", "lr": 6e-4, "b2": 0.999, "warmup_steps": 10000, "schedule": "constant", "clip": 0.0}
+OPTIMIZER = {"edm2": _IMF_UNET_OPT, "songunet": _IMF_UNET_OPT, "dit": _IMF_DIT_OPT}
+
+# transformer
+IMF_P_MEAN, IMF_P_STD = -0.4, 1.0
+IMF_DATA_PROPORTION = 0.5
+IMF_NORM_P = 1.0
+IMF_NORM_EPS = 0.01
+# U-Nets
+IMF_UNET_P_MEAN, IMF_UNET_P_STD = -2.0, 2.0
+IMF_UNET_DATA_PROPORTION = 0.25
+IMF_UNET_NORM_P = 0.75
+IMF_UNET_NORM_EPS = 1e-3
+
+
+def imf_sample_tr(key, bz, p_mean=IMF_P_MEAN, p_std=IMF_P_STD, data_proportion=IMF_DATA_PROPORTION):
+    k1, k2 = jax.random.split(key)
+    lgn = lambda k: jax.nn.sigmoid(jax.random.normal(k, (bz,)) * p_std + p_mean)
+    t, r = lgn(k1), lgn(k2)
+    t, r = jnp.maximum(t, r), jnp.minimum(t, r)
+    fm_mask = jnp.arange(bz) < int(bz * data_proportion)
+    r = jnp.where(fm_mask, t, r)
+    return t, r
+
+
+def imf_terms(params, x0, x1, label, t, r, rng, *, net):
+    """Per-sample (||V - v||^2, ||v_head - v||^2) in iMF units."""
+    z = (1.0 - t) * x1 + t * x0
+    v_t = x0 - x1
+
+    def u_fn(z_, t_, r_):
+        # iMF u_fn: returns (u, v) -- the u head and the auxiliary v head
+        phi, aux = net.apply(params, 1.0 - t_, 1.0 - r_, z_, label, train=True,
+                             method="calc_phi_aux", rngs=rng)
+        return -phi, -aux
+
+    # v_cond_fn: the v head at h = 0 gives the JVP tangent
+    v_c = jax.lax.stop_gradient(u_fn(z, t, t)[1])
+    u, du_dt, v = jax.jvp(u_fn, (z, t, r), (v_c, jnp.ones_like(t), jnp.zeros_like(r)), has_aux=True)
+    V = u + (t - r) * jax.lax.stop_gradient(du_dt)
+    return jnp.sum((V - v_t) ** 2), jnp.sum((v - v_t) ** 2)
+
+
+def setup_loss(
+    cfg: config_dict.ConfigDict, net: flow_map.FlowMap, interp: interpolant.Interpolant
+) -> Callable:
+    # rematerialised per sample (same values, lower memory: the JVP through the
+    # u/v network with its auxiliary head does not fit an 80 GB GPU on the DiT otherwise)
+    terms = jax.checkpoint(functools.partial(imf_terms, net=net))
+    dit = str(cfg.network.get("backbone", "edm2") if "network" in cfg else "edm2") == "dit"
+    p_mean, p_std, data_proportion, norm_p, norm_eps = (
+        (IMF_P_MEAN, IMF_P_STD, IMF_DATA_PROPORTION, IMF_NORM_P, IMF_NORM_EPS) if dit
+        else (IMF_UNET_P_MEAN, IMF_UNET_P_STD, IMF_UNET_DATA_PROPORTION, IMF_UNET_NORM_P, IMF_UNET_NORM_EPS))
+
+    def adp(l):
+        return l / jax.lax.stop_gradient((l + norm_eps) ** norm_p)
+
+    def loss(params, teacher_params, x0, x1, label, key, step):
+        del teacher_params, step
+        bs = x0.shape[0]
+        k_time, k_drop = jax.random.split(key)
+        t, r = imf_sample_tr(k_time, bs, p_mean, p_std, data_proportion)
+        rng = {"dropout": jax.random.split(k_drop, bs)}
+        lu, lv = jax.vmap(terms, in_axes=(None, 0, 0, 0, 0, 0, 0))(params, x0, x1, label, t, r, rng)
+        return jnp.mean(adp(lu) + adp(lv))
+
+    return loss

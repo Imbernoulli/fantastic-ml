@@ -1,0 +1,158 @@
+# Inductive Moment Matching (Zhou, Ermon, Song; ICML 2025, arXiv:2503.07565).
+# Port of the official code lumalabs/imm@e124a9d4 (training/loss.py IMMLoss,
+# training/preconds.py IMMPrecond) with its CIFAR-10 configuration
+# (configs/cifar10.yaml): noise_schedule fm, f_type simple_edm, sigma_data 0.5,
+# T = 0.994, eps = 0.006, sample_t_mode uniform, matrix_size M = 4, k = 15,
+# a = 1, b = 4, kernel sigma = 1, Laplace kernel, loss averaged over groups.
+#
+# Time convention. IMM's tau = 1 is noise: y_tau = (1 - tau) y + tau * sigma_d * eps.
+# Its f(y_t, t, s) maps time t to the earlier time s; here that is the flow map
+# from 1 - t to 1 - s. PARAMETERIZATION = "sedm" makes the fixed network use
+# IMM's simple-EDM c_skip/c_out (exact under the fm schedule; see the network
+# wrapper), and the base noise is sigma_d * N(0, I) = 0.5 N(0, I).
+# The 2-step sampler of the paper (pushforward with mid_nt = [1.4]) is the
+# "pushforward" rule of the fixed evaluator.
+#
+# Provenance: faithful port of the (t, s, r) sampler, the DDIM interpolation,
+# the shared-dropout no-grad target pass, the kernel weights and the MMD
+# estimator; the harness (network, optimizer, budget) is the same for every
+# arm.
+
+# Optimizer: the official one (configs/cifar10.yaml: RAdam lr 1e-4, betas (0.9,
+# 0.999), constant, no gradient clipping).
+
+NOISE_STD = 0.5
+# Two published configurations are ported: "cifar10" (configs/cifar10.yaml, above)
+# and "im256", the official transformer configuration (configs/im256.yaml: f_type
+# euler_fm, a 2, b 4, k 12, eps 0, T 0.994, min_tr_gap 1e-4, AdamW lr 1e-4 wd 0,
+# uniform pushforward sampling from T to 0). IMM_RECIPE picks one per backbone; the
+# baseline runs the CIFAR-10 configuration on every backbone.
+IMM_RECIPE = {"edm2": "cifar10", "songunet": "cifar10", "dit": "cifar10"}
+_IMM_PARAM = {"cifar10": "sedm", "im256": "efm"}
+_IMM_OPT = {"cifar10": {"type": "radam", "lr": 1e-4, "b2": 0.999, "schedule": "constant", "clip": 0.0},
+            "im256": {"type": "adam", "lr": 1e-4, "b2": 0.999, "schedule": "constant", "clip": 0.0}}
+PARAMETERIZATION = {b: _IMM_PARAM[r] for b, r in IMM_RECIPE.items()}
+SAMPLER = {"rule": "pushforward", "t_eps": 0.006, "mid_eta": 1.4}
+OPTIMIZER = {b: _IMM_OPT[r] for b, r in IMM_RECIPE.items()}
+
+
+def sampling_plan(n, backbone):
+    """cifar10: the pushforward rule of the CIFAR-10 config (the same flow-map times
+    as the SAMPLER entry, computed by the same expressions). im256: its uniform
+    discretization from T = 0.994 to eps = 0."""
+    if IMM_RECIPE.get(backbone, "cifar10") == "im256":
+        grid = [1.0 - (0.994 - 0.994 * k / n) for k in range(n + 1)]
+    elif n == 2:
+        e, mid_eta = 0.006, 1.4
+        mid_t = min(max(mid_eta / (1.0 + mid_eta), e), 1.0 - e)
+        grid = [e, 1.0 - mid_t, 1.0 - e]
+    else:
+        e = 0.006
+        grid = [e + (1.0 - 2.0 * e) * k / n for k in range(n + 1)]
+    return {"ops": [["map", 0, 0, grid[k], grid[k + 1]] for k in range(n)], "out": 0}
+
+
+IMM_SIGMA_D = 0.5
+IMM_M = 4
+IMM_B = 4.0
+IMM_CONF = {  # (T, eps, k, a, f_type, min_tr_gap)
+    "cifar10": (0.994, 0.006, 15, 1.0, "simple_edm", None),
+    "im256": (0.994, 0.0, 12, 2.0, "euler_fm", 1e-4),
+}
+IMM_T, IMM_EPS, IMM_K, IMM_A, _, _ = IMM_CONF["cifar10"]
+IMM_KERNEL_SIGMA = 1.0
+
+
+def _eta(t):
+    # exp(log_nt) with log_nt = -0.5 * logsnr, logsnr = 2 (log(1-t) - log t)
+    return t / (1.0 - t)
+
+
+def _eta_to_t(nt):
+    return jnp.nan_to_num(nt / (1.0 + nt), nan=1.0)
+
+
+def imm_sample_trs(key, n_groups, T=0.994, eps=0.006, k=15, min_tr_gap=None):
+    """IMMLoss.sample_trs with sample_t_mode='uniform' (IMM units)."""
+    nt_low, nt_high = eps / (1.0 - eps), T / (1.0 - T)
+    kt, ks = jax.random.split(key)
+    low_t, high_t = _eta_to_t(nt_low), _eta_to_t(nt_high)
+    t = jax.random.uniform(kt, (n_groups,), dtype=jnp.float32) * (high_t - low_t) + low_t
+    nt = _eta(t)
+    s = jax.random.uniform(ks, (n_groups,), dtype=jnp.float32) * (t - low_t) + low_t
+    ns = jnp.maximum(jnp.minimum(_eta(s), nt), nt_low)
+    u = (nt_high - nt_low) * (0.5 ** k)
+    nr = jnp.clip(nt - u, nt_low, nt_high)
+    t, r, s = _eta_to_t(nt), _eta_to_t(nr), _eta_to_t(ns)
+    if min_tr_gap is not None:
+        r = jnp.minimum(r, jnp.maximum(t - min_tr_gap, nt_low))
+    r = jnp.maximum(jnp.maximum(r, s), eps)
+    return t, r, s
+
+
+def imm_kernel_weights(t, s, a=1.0, f_type="simple_edm"):
+    """IMMPrecond.get_kernel_weight, fm schedule."""
+    alpha_t, sigma_t = 1.0 - t, t
+    alpha_s, sigma_s = 1.0 - s, s
+    if f_type == "simple_edm":
+        w = jnp.sqrt(alpha_t ** 2 + sigma_t ** 2) / jnp.abs(alpha_s * sigma_t - alpha_t * sigma_s) / IMM_SIGMA_D
+    else:  # euler_fm
+        w = 1.0 / jnp.abs(t - s) / IMM_SIGMA_D
+    logsnr_t = 2.0 * (jnp.log(1.0 - t) - jnp.log(t))
+    neg_dlogsnr_dt = 2.0 * (1.0 / (1.0 - t) / t)
+    wout = alpha_t ** a / (alpha_t ** 2 + sigma_t ** 2) * 0.5 * neg_dlogsnr_dt \
+        * jax.nn.sigmoid(IMM_B - logsnr_t)
+    return w, wout
+
+
+def _laplace_kernel(x, y, w):
+    """IMMLoss.kernel / kernel_fn for one group: x, y (M, D) -> (M, M)."""
+    d2 = jnp.sum((x[:, None, :] - y[None, :, :]) ** 2, axis=-1)
+    dist = jnp.sqrt(jnp.maximum(d2, 1e-8)) / x.shape[-1] / IMM_KERNEL_SIGMA
+    return jnp.exp(-dist * w)
+
+
+def imm_group_loss(f_st, f_sr, w, wout):
+    """IMMLoss.get_loss for one group (M particles each)."""
+    k_ss = _laplace_kernel(f_st, f_st, w).mean()
+    k_rr = _laplace_kernel(f_sr, f_sr, w).mean()
+    k_sr = _laplace_kernel(f_st, f_sr, w).mean()
+    return wout * (k_ss + k_rr - 2.0 * k_sr)
+
+
+def setup_loss(
+    cfg: config_dict.ConfigDict, net: flow_map.FlowMap, interp: interpolant.Interpolant
+) -> Callable:
+    backbone = str(cfg.network.get("backbone", "edm2")) if "network" in cfg else "edm2"
+    T_, eps_, k_, a_, f_type_, gap_ = IMM_CONF[IMM_RECIPE.get(backbone, "cifar10")]
+
+    def one(params, teacher_params, x0, y, label, t, r, s, rng):
+        # y_t = alpha_t y + sigma_t noise; y_r = DDIM(y_t -> r) with the same noise
+        yt = (1.0 - t) * y + t * x0
+        yr = (1.0 - r) * y + r * x0
+        f_st = net.apply(params, 1.0 - t, 1.0 - s, yt, label, train=True, rngs=rng)
+        f_sr = jax.lax.stop_gradient(
+            net.apply(teacher_params, 1.0 - r, 1.0 - s, yr, label, train=True, rngs=rng)
+        )
+        return f_st, f_sr
+
+    def loss(params, teacher_params, x0, x1, label, key, step):
+        del step
+        bs = x0.shape[0]
+        assert bs % IMM_M == 0
+        n_groups = bs // IMM_M
+        k_time, k_drop = jax.random.split(key)
+        t, r, s = imm_sample_trs(k_time, n_groups, T=T_, eps=eps_, k=k_, min_tr_gap=gap_)
+        rep = lambda a: jnp.repeat(a, IMM_M)
+        rng = {"dropout": jax.random.split(k_drop, bs)}
+        f_st, f_sr = jax.vmap(one, in_axes=(None, None, 0, 0, 0, 0, 0, 0, 0))(
+            params, teacher_params, x0, x1, label, rep(t), rep(r), rep(s), rng
+        )
+        f_st = f_st.reshape(n_groups, IMM_M, -1)
+        f_sr = f_sr.reshape(n_groups, IMM_M, -1)
+        w, wout = imm_kernel_weights(t, s, a=a_, f_type=f_type_)
+        per_group = jax.vmap(imm_group_loss)(f_st, f_sr, w, wout)
+        per_group = jnp.nan_to_num(per_group)
+        return jnp.mean(per_group)
+
+    return loss

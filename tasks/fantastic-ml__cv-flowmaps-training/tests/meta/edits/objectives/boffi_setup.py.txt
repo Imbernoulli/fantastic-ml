@@ -1,0 +1,71 @@
+
+
+# Batch split and (s, t, u, h) draws of the reference trainer
+# (nmboffi/flow-maps@2f115a07 common/loss_args.py, get_loss_fn_args_randomness
+# with tmin = 0, tmax = 1, diag_fraction = 0.75), and the reference
+# setup_loss (common/losses.py) with stopgrad_type = "convex".
+DIAG_FRACTION = 0.75
+STOPGRAD_TYPE = "convex"
+
+
+def setup_loss(
+    cfg: config_dict.ConfigDict, net: flow_map.FlowMap, interp: interpolant.Interpolant
+) -> Callable:
+    loss_type, psd_type = {
+        "lsd": ("lsd", None),
+        "psd_uniform": ("psd", "uniform"),
+        "psd_midpoint": ("psd", "midpoint"),
+    }[FAMILY]
+
+    @mean_reduce
+    @functools.partial(jax.vmap, in_axes=(None, 0, 0, 0, 0, 0))
+    def diagonal_only_loss(params, x0, x1, label, t, rng):
+        return diagonal_term(params, x0, x1, label, t, rng, interp=interp, X=net)
+
+    @mean_reduce
+    @functools.partial(jax.vmap, in_axes=(None, None, 0, 0, 0, 0, 0, 0, 0, 0))
+    def offdiagonal_only_loss(params, teacher_params, x0, x1, label, s, t, u, h, dropout_keys):
+        rng = {"dropout": dropout_keys}
+        if loss_type == "psd":
+            return psd_term(
+                params, teacher_params, x0, x1, label, s, t, u, h, rng,
+                interp=interp, X=net, psd_type=psd_type, stopgrad_type=STOPGRAD_TYPE,
+            )
+        return lsd_term(
+            params, teacher_params, x0, x1, label, s, t, rng,
+            interp=interp, X=net, stopgrad_type=STOPGRAD_TYPE,
+        )
+
+    def loss(params, teacher_params, x0, x1, label, key, step):
+        del step
+        bs = x0.shape[0]
+        diag_bs = max(1, int(bs * DIAG_FRACTION))
+        offdiag_bs = bs - diag_bs
+        tkey, skey, ukey, tkey2 = jax.random.split(key, 4)
+        s_diag = jax.random.uniform(skey, shape=(diag_bs,), minval=0.0, maxval=1.0)
+        temp1 = jax.random.uniform(tkey, shape=(offdiag_bs,), minval=0.0, maxval=1.0)
+        temp2 = jax.random.uniform(tkey2, shape=(offdiag_bs,), minval=0.0, maxval=1.0)
+        s = jnp.concatenate([s_diag, jnp.minimum(temp1, temp2)])
+        t = jnp.concatenate([s_diag, jnp.maximum(temp1, temp2)])
+        if psd_type == "midpoint":
+            u, h = 0.5 * (s + t), None
+        elif psd_type == "uniform":
+            h = jax.random.uniform(ukey, shape=(bs,), minval=0.0, maxval=1.0)
+            u = h * s + (1 - h) * t
+        else:
+            u, h = None, None
+        dropout_keys = jax.random.split(tkey, num=bs).reshape((bs, -1))
+
+        total = diagonal_only_loss(
+            params, x0[:diag_bs], x1[:diag_bs],
+            None if label is None else label[:diag_bs], t[:diag_bs], dropout_keys[:diag_bs],
+        ) * diag_bs
+        total += offdiagonal_only_loss(
+            params, teacher_params, x0[diag_bs:], x1[diag_bs:],
+            None if label is None else label[diag_bs:], s[diag_bs:], t[diag_bs:],
+            None if u is None else u[diag_bs:], None if h is None else h[diag_bs:],
+            dropout_keys[diag_bs:],
+        ) * offdiag_bs
+        return total / bs
+
+    return loss

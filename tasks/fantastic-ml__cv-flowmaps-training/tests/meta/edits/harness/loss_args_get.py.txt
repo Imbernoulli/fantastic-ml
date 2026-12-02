@@ -1,0 +1,37 @@
+@functools.partial(jax.jit, static_argnums=(2,))
+def _taskrt_augment_jit(x, draws, cfg_items):
+    from . import taskrt_augment
+
+    return taskrt_augment.apply(x, draws, dict(cfg_items))
+
+
+def get_loss_fn_args(
+    cfg: config_dict.ConfigDict,
+    statics: state_utils.StaticArgs,
+    train_state: state_utils.EMATrainState,
+    prng_key: jnp.ndarray,
+) -> Tuple:
+    """TaskKit: the objective owns every random draw except the data batch and
+    the base samples. Loss arguments (after the teacher parameters):
+    (x0 base samples, x1 data batch, labels, PRNG key, optimizer step)."""
+    if cfg.training.ndevices != 1:
+        raise RuntimeError("TaskKit: the benchmark trains on exactly one device")
+    bs = cfg.optimization.bs
+    prng_key, x0key, loss_key = jax.random.split(prng_key, 3)
+    x0batch = statics.sample_rho0(bs, x0key)
+    x1batch, label_batch, prng_key = get_batch(cfg, statics, prng_key)
+    if isinstance(x1batch, dict):
+        # targets get_batch does not list as image datasets (imagenet32)
+        x1batch = x1batch["image"]
+    if hasattr(cfg.training, "augment"):
+        # EDM AugmentPipe on the data batch; the augmentation labels condition
+        # the network and reach the objective through `label`.
+        from . import taskrt_augment
+
+        aug_cfg = cfg.training.augment.to_dict()
+        prng_key, aug_key = jax.random.split(prng_key)
+        draws = taskrt_augment.sample_draws(aug_key, aug_cfg, bs)
+        x1batch, label_batch = _taskrt_augment_jit(jnp.asarray(x1batch), draws, tuple(sorted(aug_cfg.items())))
+    teacher_params = train_state.params
+    loss_fn_args = (x0batch, x1batch, label_batch, loss_key, train_state.step)
+    return (teacher_params, *loss_fn_args), prng_key

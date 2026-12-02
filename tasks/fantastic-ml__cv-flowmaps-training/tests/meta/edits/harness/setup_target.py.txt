@@ -1,0 +1,28 @@
+    elif cfg.problem.target == "imagenet32":
+        # TaskKit: ImageNet 32x32 from the baked uint8 array (common/taskrt_data.py)
+        from . import taskrt_data
+
+        ds = taskrt_data.imagenet32_batches(cfg.optimization.bs, cfg.training.seed)
+        print("Loaded image dataset (imagenet32).")
+
+    elif (
+        cfg.problem.target == "cifar10"
+        or cfg.problem.target == "celeb_a"
+        or "afhq" in cfg.problem.target
+    ):
+        ds = get_image_dataset(cfg)
+        print("Loaded image dataset.")
+
+    else:
+        raise ValueError("Specified target density is not implemented.")
+
+    # compute standard deviation of the dataset
+    if cfg.problem.gaussian_scale == "adaptive":
+        # hard code
+        if (
+            cfg.problem.target == "cifar10"
+            or cfg.problem.target == "celeb_a"
+            or cfg.problem.target == "imagenet32"
+            or "afhq" in cfg.problem.target
+        ):
+            rescale_value = 0.5

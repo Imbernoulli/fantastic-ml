@@ -105,6 +105,20 @@ their licences and sources.
 - ICCAD 2015 contest designs — none stated — BBOPlace-Bench's ICCAD2015 package
 - ISPD 2005 placement benchmark netlists — none stated — BBOPlace-Bench's ispd2005.zip
 
+## cv-flowmaps-training
+
+- base image pytorch/pytorch:2.5.1-cuda12.1-cudnn9-devel — PyTorch: BSD-3-Clause — docker.io/pytorch/pytorch:2.5.1-cuda12.1-cudnn9-devel
+- flow-maps — MIT — github.com/nmboffi/flow-maps @ 2f115a07fa9073553193e4b265dfc303827af2b0
+- CIFAR-10 — none stated — tensorflow_datasets 4.9.4 cifar10 builder -> https://www.cs.toronto.edu/~kriz/cifar-10-binary.tar.gz
+- ImageNet 32x32 training set — ImageNet Terms of Access — huggingface.co/datasets/ChocolateDave/imagenet-32 @ 1a8cd588a5c3b20c2b6acd7f3a9756fd5f16cf16
+- Inception-v3 FID weights inception_v3_weights_fid.pickle — Apache-2.0 — https://www.dropbox.com/s/xt6zvlvt22dcwck/inception_v3_weights_fid.pickle?dl=1
+- pytorch-fid Inception weights pt_inception-2015-12-05-6726825d.pth — Apache-2.0 — https://github.com/mseitzer/pytorch-fid/releases/download/fid_weights/pt_inception-2015-12-05-6726825d.pth
+- timm weights convnextv2_base.fcmae_ft_in22k_in1k — CC BY-NC 4.0 — huggingface.co/timm/convnextv2_base.fcmae_ft_in22k_in1k
+- timm weights vit_large_patch14_clip_224.openai — Apache-2.0 — huggingface.co/timm/vit_large_patch14_clip_224.openai
+- timm weights vit_large_patch14_dinov2.lvd142m — Apache-2.0 — huggingface.co/timm/vit_large_patch14_dinov2.lvd142m
+- timm weights vit_large_patch16_224.mae — CC BY-NC 4.0 — huggingface.co/timm/vit_large_patch16_224.mae
+- timm weights vit_so400m_patch16_siglip_256.v2_webli — Apache-2.0 — huggingface.co/timm/vit_so400m_patch16_siglip_256.v2_webli
+
 ## cv-video-ar-distill-init
 
 - base image pytorch/pytorch:2.5.1-cuda12.4-cudnn9-devel — PyTorch: BSD-3-Clause — docker.io/pytorch/pytorch:2.5.1-cuda12.4-cudnn9-devel
@@ -678,6 +692,32 @@ SOFTWARE.
 MIT License
 
 Copyright (c) 2023 lamda-bbo
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+```
+
+### flow-maps
+
+```text
+MIT License
+
+Copyright (c) 2024 Nicholas Boffi
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal

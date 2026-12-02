@@ -1,0 +1,10 @@
+    if "mlp" in network_config.network_type:
+        return FlowMapMLP(config=network_config)
+    elif network_config.network_type in ("edm2", "taskrt_dit", "taskrt_songunet"):
+        # TaskKit: two-time flow map with the parameterization menu
+        # (common/taskrt_nets.py); "edm2" keeps the codebase's U-Net backbone.
+        from . import taskrt_nets
+
+        return taskrt_nets.TwoTimeFlowMap(config=network_config)
+    else:
+        raise ValueError(f"Network type {network_config.network_type} not recognized.")

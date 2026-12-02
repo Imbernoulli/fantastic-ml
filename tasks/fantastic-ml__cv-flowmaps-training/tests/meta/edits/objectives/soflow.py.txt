@@ -1,0 +1,124 @@
+# SoFlow (Luo, Yuan, Liu; "SoFlow: Solution Flow Models for One-Step Generative
+# Modeling", ICLR 2026, arXiv:2512.15657). Port of the official code
+# zlab-princeton/SoFlow@cc47661a (models.py Soflow.get_consistency_loss /
+# get_middle_time, train.py time sampling) with its CIFAR-10 configuration
+# (cifar.yaml): noising Linear, coefficient Euler, velocity_loss_ratio 0.0,
+# p = 0.75, eps = 1e-3, time_mean [-0.9, -4.0, -0.9], time_std 1.6,
+# l_schedule Exponent with r_init = 1.0, r_end = 3.125e-4, unit-variance noise.
+#
+# Time convention. SoFlow's t = 1 is noise, x_t = (1 - t) x + t n and the
+# Euler solution operator is f(x_t, t, s) = x_t + (s - t) NN(x_t, t, s). Here
+# that is the flow map from 1 - t to 1 - s with phi = -NN, so
+# sgn(b(t, s)) * NN = phi (b = s - t < 0). The official surrogate
+#     L = mean_b sgn(b) mean_d( NN_t * sg(dq * w) ),
+#     dq = (f_t - f_l) / (t - l),  w = 1 / (mean_d dq^2 + eps)^p,
+# with f_l from x_l = x_t + v (l - t) under no_grad and the same dropout mask,
+# is kept exactly (its gradient, not an MSE).
+#
+# Provenance: faithful port of the consistency loss, the l-schedule and the
+# (t, s) sampler; the harness (network, optimizer, budget) is the same for every
+# arm.
+
+# Optimizer: the official one (cifar.yaml / train.py: RAdam lr 1e-4, betas (0.9,
+# 0.999), weight decay 0, constant, no gradient clipping).
+
+NOISE_STD = 1.0
+PARAMETERIZATION = "euler"
+SAMPLER = {"rule": "renoise", "t_eps": 0.0}
+# Two published configurations are ported: "cifar" (cifar.yaml, above) and
+# "imagenet", the official transformer config (imagenet.yaml: AdamW lr 1e-4, betas
+# (0.9, 0.99), weight decay 0; velocity_loss_ratio 0.75, p 1.0, eps 0.01, time_mean
+# [-0.2, -1.0, 0.2], time_std [1.0, 0.8, 0.8], l-schedule 0.1 -> 0.002; its CFG terms
+# inactive, unconditional). SF_RECIPE picks one per backbone; the baseline runs the
+# CIFAR-10 configuration on every backbone.
+SF_RECIPE = {"edm2": "cifar", "songunet": "cifar", "dit": "cifar"}
+_SF_OPT = {"cifar": {"type": "radam", "lr": 1e-4, "b2": 0.999, "schedule": "constant", "clip": 0.0},
+           "imagenet": {"type": "adam", "lr": 1e-4, "b2": 0.99, "schedule": "constant", "clip": 0.0}}
+OPTIMIZER = {b: _SF_OPT[r] for b, r in SF_RECIPE.items()}
+
+SF_CONF = {  # (velocity_loss_ratio, p, eps, time_mean, time_std, l_init, l_end)
+    "cifar": (0.0, 0.75, 1e-3, (-0.9, -4.0, -0.9), (1.6, 1.6, 1.6), 1.0, 0.0003125),
+    "imagenet": (0.75, 1.0, 0.01, (-0.2, -1.0, 0.2), (1.0, 0.8, 0.8), 0.1, 0.002),
+}
+SF_VEL, SF_P, SF_EPS, SF_TIME_MEAN, SF_TIME_STD, SF_L_INIT, SF_L_END = SF_CONF["cifar"]
+
+
+def soflow_middle_time(t, s, now_steps, total_steps, l_init=SF_L_INIT, l_end=SF_L_END):
+    """Soflow.get_middle_time, method 'Exponent'."""
+    ratio = l_init * (l_end / l_init) ** (now_steps / total_steps)
+    return t + (s - t) * ratio
+
+
+def soflow_sample(key, n, now_steps, total_steps, conf=None):
+    _, _, _, mean, std, l_init, l_end = conf or SF_CONF["cifar"]
+    k1, k2 = jax.random.split(key)
+    time1 = jax.nn.sigmoid(jax.random.normal(k1, (n,)) * std[1] + mean[1])
+    time2 = jax.nn.sigmoid(jax.random.normal(k2, (n,)) * std[2] + mean[2])
+    t = jnp.maximum(time2, 1e-4)
+    s = jnp.minimum(time1, t - 1e-4)
+    l = soflow_middle_time(t, s, now_steps, total_steps, l_init, l_end)
+    l = jnp.minimum(l, t - 1e-4)
+    return t, l, s
+
+
+def soflow_one(params, x0, x1, label, t, l, s, rng, *, net, interp, p=SF_P, eps=SF_EPS):
+    # x_t = alpha(t) x + beta(t) n; v_t = n - x (SoFlow units)
+    x_t = (1.0 - t) * x1 + t * x0
+    v_t = x0 - x1
+    X_t, phi_t = net.apply(
+        params, 1.0 - t, 1.0 - s, x_t, label, train=True, rngs=rng, return_X_and_phi=True
+    )
+    x_l = x_t + v_t * (l - t)
+    f_l = net.apply(params, 1.0 - l, 1.0 - s, x_l, label, train=True, rngs=rng)
+    f_l = jax.lax.stop_gradient(f_l)
+    dq = jax.lax.stop_gradient((X_t - f_l) / (t - l))
+    w = 1.0 / (jnp.mean(dq ** 2) + eps) ** p
+    return jnp.mean(phi_t * (dq * w))
+
+
+def soflow_velocity_one(params, x0, x1, label, t, rng, *, net, p, eps):
+    """Soflow.get_velocity_loss (no CFG): v_pred = NN(x_t, t, t) (Euler), weighted MSE."""
+    x_t = (1.0 - t) * x1 + t * x0
+    v_t = x0 - x1
+    v_pred = -net.apply(params, 1.0 - t, x_t, label, train=True, method="calc_b", rngs=rng)
+    d2 = jnp.mean((v_pred - v_t) ** 2)
+    w = 1.0 / (jax.lax.stop_gradient(d2) + eps) ** p  # |pbps| = 1 for Euler
+    return w * d2
+
+
+def setup_loss(
+    cfg: config_dict.ConfigDict, net: flow_map.FlowMap, interp: interpolant.Interpolant
+) -> Callable:
+    total_steps = float(cfg.optimization.total_steps)
+    backbone = str(cfg.network.get("backbone", "edm2")) if "network" in cfg else "edm2"
+    conf = SF_CONF[SF_RECIPE.get(backbone, "cifar")]
+    vel_ratio, p, eps, mean, std = conf[0], conf[1], conf[2], conf[3], conf[4]
+    one = functools.partial(soflow_one, net=net, interp=interp, p=p, eps=eps)
+    vel_one = functools.partial(soflow_velocity_one, net=net, p=p, eps=eps)
+
+    def loss(params, teacher_params, x0, x1, label, key, step):
+        del teacher_params
+        bs = x0.shape[0]
+        vn = int(vel_ratio * bs)
+        cn = bs - vn
+        if vn > 0:
+            k_time, k_drop, k_vel = jax.random.split(key, 3)
+        else:  # the U-Net configuration draws exactly as before
+            k_time, k_drop = jax.random.split(key)
+        rng = {"dropout": jax.random.split(k_drop, bs)}
+        lab = lambda a, b: None if label is None else label[a:b]
+        total = 0.0
+        if vn > 0:
+            tv = jax.nn.sigmoid(jax.random.normal(k_vel, (vn,)) * std[0] + mean[0])
+            lv = jax.vmap(vel_one, in_axes=(None, 0, 0, 0, 0, 0))(
+                params, x0[:vn], x1[:vn], lab(0, vn), tv, {"dropout": rng["dropout"][:vn]})
+            total = total + jnp.mean(lv) * (vn / bs)
+        if cn > 0:
+            t, l, s = soflow_sample(k_time, cn, step.astype(jnp.float32), total_steps, conf)
+            per = jax.vmap(one, in_axes=(None, 0, 0, 0, 0, 0, 0, 0))(
+                params, x0[vn:], x1[vn:], lab(vn, bs), t, l, s, {"dropout": rng["dropout"][vn:]}
+            )
+            total = total + jnp.mean(per) * (cn / bs)
+        return total
+
+    return loss

@@ -1,0 +1,12 @@
+
+    def calc_phi_aux(
+        self,
+        s: float,
+        t: float,
+        x: jnp.ndarray,
+        label: float = None,
+        train: bool = True,
+    ):
+        """TaskKit: (phi, aux) -- main output and the objective's declared
+        auxiliary head (AUX_HEAD); the evaluator never uses aux."""
+        return self.flow_map.calc_phi_aux(s, t, x, label=label, train=train)

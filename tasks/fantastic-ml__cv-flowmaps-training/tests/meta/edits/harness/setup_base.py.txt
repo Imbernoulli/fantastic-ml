@@ -1,0 +1,6 @@
+        @functools.partial(jax.jit, static_argnums=(0,))
+        def sample_rho0(bs: int, key: jnp.ndarray):
+            # TaskKit: base std is the objective's validated NOISE_STD.
+            return cfg.problem.noise_std * jax.random.normal(
+                key, shape=(bs, *ex_input.shape)
+            )

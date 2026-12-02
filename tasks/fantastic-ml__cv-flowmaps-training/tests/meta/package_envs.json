@@ -1,0 +1,12 @@
+{
+  "flow-maps": {
+    "PYTHONPATH": "/workspace/flow-maps/py:${PYTHONPATH}",
+    "TF_CPP_MIN_LOG_LEVEL": "3",
+    "XLA_PYTHON_CLIENT_PREALLOCATE": "true",
+    "FID_INCEPTION_WEIGHTS": "/opt/taskkit/inception_v3_weights_fid.pickle",
+    "FID_STATS_BATCH": "256",
+    "XLA_FLAGS": "--xla_gpu_strict_conv_algorithm_picker=false",
+    "HF_HOME": "/opt/taskkit/hf",
+    "XLA_PYTHON_CLIENT_MEM_FRACTION": "0.95"
+  }
+}

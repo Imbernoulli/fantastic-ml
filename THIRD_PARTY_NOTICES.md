@@ -530,6 +530,14 @@ their licences and sources.
 - BONES-SEED G1 retargets — BONES-SEED Dataset License Agreement — huggingface.co/datasets/bones-studio/seed @ 2f59b2077b9da34dd4e43618e705c7cb962c9a66
 - Unitree LAFAN1 Retargeting Dataset — no licence field on the card — huggingface.co/datasets/lvhaidong/LAFAN1_Retargeting_Dataset @ ce1572906efe6157840e8474d5a0d7aa87481e74
 
+## robo-humanoid-sim2real-algo
+
+- base image nvcr.io/nvidia/pytorch:22.04-py3 — NVIDIA Deep Learning Container License — nvcr.io/nvidia/pytorch:22.04-py3
+- humanoid-gym — BSD-3-Clause per-file headers — github.com/roboterax/humanoid-gym @ ae46e201c85a2b17e7f2cea59a441dae7ea88a8f
+- NVIDIA cuda-compat 12.8 libraries — NVIDIA CUDA Toolkit EULA — https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2004/x86_64/cuda-compat-12-8_570.211.01-0ubuntu1_amd64.deb
+- NVIDIA Isaac Gym Preview 4, the whole tarball — NVIDIA Isaac Gym licence agreement — https://developer.nvidia.com/isaac-gym-preview-4
+- humanoid-gym non-code files — none stated — github.com/roboterax/humanoid-gym @ ae46e201c85a2b17e7f2cea59a441dae7ea88a8f
+
 ## robot-codegen-replan-policy
 
 - base image vllm/vllm-openai:v0.14.0 and the vLLM 0.32.0 wheel — vLLM: Apache-2.0 — docker.io/vllm/vllm-openai:v0.14.0

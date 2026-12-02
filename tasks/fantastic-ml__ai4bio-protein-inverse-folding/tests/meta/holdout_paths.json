@@ -1,0 +1,14 @@
+[
+ "_cache/withheld/CATH4.2.test_structures.jsonl.gz",
+ "_cache/withheld/CATH4.3.test_structures.jsonl.gz",
+ "_cache/withheld/TS50.test_structures.jsonl.gz",
+ "_cache/withheld/cath4.2.aux.json.gz",
+ "_cache/withheld/cath4.2.withheld.jsonl.gz",
+ "_cache/withheld/cath4.3.aux.json.gz",
+ "_cache/withheld/cath4.3.withheld.jsonl.gz",
+ "_cache/withheld/manifest.json",
+ "dgp.py",
+ "gen_holdout.py",
+ "gen_withheld.py",
+ "test_labels.json"
+]

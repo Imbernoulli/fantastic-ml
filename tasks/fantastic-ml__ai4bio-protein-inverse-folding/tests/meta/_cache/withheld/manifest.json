@@ -1,0 +1,29 @@
+{
+ "chain_set_sha256": {
+  "cath4.2": "027a0f161ad248cd03bf046da4bccdf9a5dee7f7336463f43c57c98339b174af",
+  "cath4.3": "8942c237876ddb9ea81bd3f766cc9dfaa63e5b41e0c2585ec03795f54b4c916e"
+ },
+ "stripped_chain_set_sha256": {
+  "cath4.2": "eb05bede32e9e8d053f91b8e996c0ae207504c69b9bb3072461812127c0b875a",
+  "cath4.3": "58abfc562d149c89af36295f7eecf0b9f2496080c5af91442e90a7c401c920e6"
+ },
+ "staged_chain_set_sha256": {
+  "TS50": "e0ddf53f3095ae2b806281ae95aaf37d9a12c73cdb58078263973b68dbf582fc"
+ },
+ "aux_sha256": {
+  "cath4.2/chain_set_splits.json": "8e9a587a50c7f6c026e4ed00f6c1c30b106100f36f7a01de47542bdfc060adc2",
+  "cath4.2/test_split_L100.json": "5f0e6da208e4bd451afc11d53643902dcfd0de6a39ba423f5c31325ad0676e55",
+  "cath4.2/test_split_sc.json": "5d49877ed7fee96e632da9521b2f57d37a8afc247bf5fe1d3cb707d1fd262b8b",
+  "cath4.2/remove.json": "213832c18f52d4ffa28ced42235077b82fc545fb4ad9ad262001151757ec1b36",
+  "cath4.3/chain_set_splits.json": "444c6a88599f331705b09c947f8e48bd7147b77437ee2e2e375ce26c2c7b2501"
+ },
+ "test_structures_sha256": {
+  "CATH4.2": "3b4ec434c8b54141eefaf9b79934bb5fecd61edec28ac952cc46faaef379101e",
+  "CATH4.3": "e616957d12d978c9cab7a591112acc71bc72b76fbdd54638e2f1dbaa29120e92",
+  "TS50": "cd70ddc1e1f36d3bcb38263eed83cb6e23d69923be929c5409423c853b3812e5"
+ },
+ "withheld_count": {
+  "cath4.2": 1594,
+  "cath4.3": 913
+ }
+}

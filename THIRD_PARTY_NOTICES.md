@@ -72,6 +72,27 @@ their licences and sources.
 - Human reference genome GRCh38 no-alt analysis set — ENCODE Data Use Policy — encodeproject.org file GRCh38_no_alt_analysis_set_GCA_000001405.15
 - Mouse reference genome mm10 no-alt analysis set — ENCODE Data Use Policy — encodeproject.org file mm10_no_alt_analysis_set_ENCODE
 
+## ai4bio-protein-inverse-folding
+
+- ESM-IF model code inside ProteinInvBench — MIT — facebookresearch/esm
+- OpenFold / AlphaFold affine utilities inside ProteinInvBench — Apache-2.0 — aqlaboratory/openfold
+- ProteinInvBench — Apache-2.0 — https://github.com/A4Bio/ProteinInvBench @ d676962822c3f8009d5100a231443634ae9ade42
+- Reference baseline code — MIT — https://github.com/A4Bio/PiFold
+- Reference baseline code — BSD 2-Clause for non-commercial academic use — https://github.com/aim-uofa/VFN @ 9f5b1e12bf2d6bc4b7fdc1f188a837a17daa77dd
+- Reference baseline code — MIT — https://github.com/dauparas/ProteinMPNN
+- Reference baseline code — MIT — https://github.com/drorlab/gvp
+- Reference baseline code — MIT — https://github.com/drorlab/gvp-pytorch @ 7fd337acdd388e332c506202d2eda1338d6ab16c
+- Reference baseline code — MIT — https://github.com/drorlab/gvp @ 00323029899f11e1270f863d2847a9629a75936c
+- Reference baseline code — MIT — https://github.com/flagshippioneering/pi-rldif @ c01099f488e4ef17dbc25969d3e3111aeff81507
+- Reference baseline code — none — https://github.com/jczhongcs/ScFold @ 2812fc3430286ce115f272e49860fa86bb99cffe
+- Reference baseline code — none — https://github.com/jiudizhengf/SurfFold @ 28f38097ce04193d447ea36932beb568ef08f461
+- Reference baseline code — MIT — https://github.com/peizhenbai/MapDiff @ 6c1299584b71d3c53ad42e1d591459a59f299ed3
+- CATH 4.2 / CATH 4.3 chain sets — CC BY 4.0 — https://github.com/A4Bio/ProteinInvBench/releases/download/dataset_release/data.tar.gz
+- CATH withheld test chains and test structures — CC BY 4.0 — derived from the CATH 4.2 / 4.3 chain sets of data.tar.gz
+- PDB example structures shipped in the package — CC0 1.0 — RCSB PDB entries 8RKF, 8RON, 8RP3, 8RKQ, 8RMW, 8ROM, 8RP4, 8RK2, 8RKH
+- TS50 / TS500 test sets — none stated for this release asset — https://github.com/A4Bio/ProteinInvBench/releases/download/dataset_release/TSDataset.zip
+- ESM-2 650M tokenizer and config files — MIT — https://huggingface.co/facebook/esm2_t33_650M_UR50D
+
 ## ai4sci-climate-emulation
 
 - ClimSim code — Apache-2.0 — https://github.com/leap-stc/ClimSim @ 32ece32db0a85deeafdab188fb27297c819cd70c

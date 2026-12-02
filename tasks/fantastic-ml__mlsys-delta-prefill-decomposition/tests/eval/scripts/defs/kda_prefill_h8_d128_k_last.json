@@ -1,0 +1,42 @@
+{
+ "name": "kda_prefill_h8_d128_k_last",
+ "description": "Kimi Delta Attention prefill (channel-wise gated delta rule) in the bounded 'safe gate' form, with q/k L2 normalisation and the gate and beta activations applied inside the operator. Head layout of a Kimi Linear KDA layer at TP=4 (32/4 = 8 heads of 128). The state is in k-last layout [N, H, V, K].",
+ "op_type": "kda",
+ "tags": [
+  "stage:prefill",
+  "layout:k-last",
+  "gate:safe"
+ ],
+ "axes": {
+  "total_seq_len": {"type": "var"},
+  "num_seqs": {"type": "var"},
+  "num_heads": {"type": "const", "value": 8, "description": "q, k and v heads (no grouped values)."},
+  "head_size": {"type": "const", "value": 128},
+  "len_cu_seqlens": {"type": "var", "description": "num_seqs + 1."}
+ },
+ "constraints": [
+  "len_cu_seqlens == num_seqs + 1",
+  "total_seq_len == cu_seqlens[-1].item()"
+ ],
+ "constants": {
+  "lower_bound": -5.0,
+  "l2norm_eps": 1e-06
+ },
+ "inputs": {
+  "q": {"shape": ["total_seq_len", "num_heads", "head_size"], "dtype": "bfloat16", "description": "Query (before L2 normalisation)."},
+  "k": {"shape": ["total_seq_len", "num_heads", "head_size"], "dtype": "bfloat16", "description": "Key (before L2 normalisation)."},
+  "v": {"shape": ["total_seq_len", "num_heads", "head_size"], "dtype": "bfloat16", "description": "Value."},
+  "state": {"shape": ["num_seqs", "num_heads", "head_size", "head_size"], "dtype": "float32", "description": "Initial recurrent state per sequence, k-last layout [N, H, V, K]."},
+  "A_log": {"shape": ["num_heads"], "dtype": "float32", "description": "Per-head log gate scale."},
+  "g": {"shape": ["total_seq_len", "num_heads", "head_size"], "dtype": "bfloat16", "description": "Channel-wise gate input before activation."},
+  "dt_bias": {"shape": ["num_heads", "head_size"], "dtype": "float32", "description": "Channel-wise gate bias."},
+  "b": {"shape": ["total_seq_len", "num_heads"], "dtype": "bfloat16", "description": "Update gate logits; beta = sigmoid(b)."},
+  "cu_seqlens": {"shape": ["len_cu_seqlens"], "dtype": "int64", "description": "Cumulative sequence lengths."},
+  "scale": {"shape": null, "dtype": "float32", "description": "Output scale (1/sqrt(head_size))."}
+ },
+ "outputs": {
+  "output": {"shape": ["total_seq_len", "num_heads", "head_size"], "dtype": "bfloat16"},
+  "new_state": {"shape": ["num_seqs", "num_heads", "head_size", "head_size"], "dtype": "float32", "description": "Final state per sequence, k-last layout [N, H, V, K]."}
+ },
+ "reference": "import math\nimport torch\n\n\n@torch.no_grad()\ndef run(q, k, v, state, A_log, g, dt_bias, b, cu_seqlens, scale):\n    \"\"\"\n    Kimi Delta Attention prefill reference (k-last state layout, safe gate).\n\n    q, k <- q, k * rsqrt(sum(x^2) + 1e-6)            (per head, float32)\n    log_alpha = lower_bound * sigmoid(exp(A_log) * (g + dt_bias))   in [lower_bound, 0), per channel\n    beta = sigmoid(b)\n\n    Per token, with S in [H, K, V]:\n      S <- diag(exp(log_alpha)) S\n      S <- S + k^T (beta * (v - k S))\n      o  = scale * q S\n    \"\"\"\n    lower_bound = -5.0\n    total_seq_len, num_heads, head_size = q.shape\n    num_seqs = cu_seqlens.size(0) - 1\n    device = q.device\n\n    assert num_heads == 8\n    assert head_size == 128\n\n    if scale is None or scale == 0.0:\n        scale = 1.0 / math.sqrt(head_size)\n\n    qf = q.float()\n    kf = k.float()\n    qf = qf * torch.rsqrt((qf * qf).sum(-1, keepdim=True) + 1e-6)\n    kf = kf * torch.rsqrt((kf * kf).sum(-1, keepdim=True) + 1e-6)\n    log_alpha = lower_bound * torch.sigmoid(\n        torch.exp(A_log.float())[None, :, None] * (g.float() + dt_bias.float()[None]))\n    alpha = torch.exp(log_alpha)                     # [T, H, K]\n    beta = torch.sigmoid(b.float())                  # [T, H]\n\n    output = torch.zeros((total_seq_len, num_heads, head_size), dtype=torch.bfloat16, device=device)\n    new_state = torch.zeros((num_seqs, num_heads, head_size, head_size), dtype=torch.float32, device=device)\n\n    for seq_idx in range(num_seqs):\n        seq_start = int(cu_seqlens[seq_idx].item())\n        seq_end = int(cu_seqlens[seq_idx + 1].item())\n        if seq_end - seq_start <= 0:\n            continue\n        S = state[seq_idx].clone().float().transpose(-1, -2)   # [H,V,K] -> [H,K,V]\n        for t in range(seq_start, seq_end):\n            S = S * alpha[t].unsqueeze(-1)\n            k_t = kf[t]                                   # [H, K]\n            kS = torch.einsum('hk,hkv->hv', k_t, S)\n            u = beta[t].unsqueeze(-1) * (v[t].float() - kS)\n            S = S + torch.einsum('hk,hv->hkv', k_t, u)\n            o_t = scale * torch.einsum('hk,hkv->hv', qf[t], S)\n            output[t] = o_t.to(torch.bfloat16)\n        new_state[seq_idx] = S.transpose(-1, -2)          # [H,K,V] -> [H,V,K]\n\n    return output, new_state\n"
+}

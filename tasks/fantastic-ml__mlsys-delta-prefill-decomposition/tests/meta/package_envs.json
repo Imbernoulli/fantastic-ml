@@ -1,0 +1,13 @@
+{
+  "fla-prefill": {
+    "PYTHONPATH": "/workspace/fla-prefill:${PYTHONPATH}",
+    "TRITON_CACHE_DIR": "/tmp/triton_cache",
+    "TORCH_CUDA_ARCH_LIST": "9.0a",
+    "PREFILL_GDN_TRACE": "/data/delta_prefill/mlsys26-contest",
+    "PREFILL_DATA_ROOT": "/data/delta_prefill",
+    "PREFILL_CUTLASS_ROOT": "/opt/cutlass",
+    "FLA_FLASH_QLA": "0",
+    "FLA_FLASH_KDA": "0",
+    "PYTHONUNBUFFERED": "1"
+  }
+}

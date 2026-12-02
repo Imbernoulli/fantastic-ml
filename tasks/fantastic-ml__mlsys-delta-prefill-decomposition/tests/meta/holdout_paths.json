@@ -1,0 +1,6 @@
+[
+ "data/heldout_shapes.json",
+ "data/published_geometry_shapes.json",
+ "dgp.py",
+ "make_shapes.py"
+]

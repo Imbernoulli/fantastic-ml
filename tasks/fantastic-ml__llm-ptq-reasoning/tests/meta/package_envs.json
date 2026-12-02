@@ -1,0 +1,15 @@
+{
+  "llm-compressor": {
+    "HF_HUB_OFFLINE": "1",
+    "TRANSFORMERS_OFFLINE": "1",
+    "TOKENIZERS_PARALLELISM": "false",
+    "PTQ_MODELS_ROOT": "/data/models",
+    "PTQ_CALIB_ROOT": "/data/calib",
+    "TRITON_CACHE_DIR": "/tmp/triton_cache",
+    "CUDA_HOME": "/usr/local/cuda",
+    "OMP_NUM_THREADS": "8",
+    "MKL_NUM_THREADS": "8",
+    "DO_NOT_TRACK": "1",
+    "VLLM_NO_USAGE_STATS": "1"
+  }
+}

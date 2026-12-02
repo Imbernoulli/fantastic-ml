@@ -341,6 +341,36 @@ their licences and sources.
 - Proof-Pile-2 sample, as Llama 3.1 token ids — none stated for the collection — https://huggingface.co/datasets/EleutherAI/proof-pile-2 @901a9273
 - StarCoder training data sample, as Llama 3.1 token ids — per-file original licences — https://huggingface.co/datasets/bigcode/starcoderdata @9fc30b57
 
+## llm-ptq-reasoning
+
+- base image nvidia/cuda:12.9.1-cudnn-devel-ubuntu24.04 — NVIDIA Deep Learning Container License — docker.io/nvidia/cuda:12.9.1-cudnn-devel-ubuntu24.04
+- GSQ — Apache-2.0 — https://github.com/IST-DASLab/GSQ @03fc16484c369e3127225615d5e03e8d3a6043e3
+- IFBench evaluation package — Apache-2.0 — https://github.com/allenai/IFBench @708c06de79eccb1cf5419d8c50551a1c981546e2
+- llm-compressor — Apache-2.0 — https://github.com/vllm-project/llm-compressor @d161ec9fc9ccc54a5c99241a8c628943f0b410be
+- uv installer binary — Apache-2.0 OR MIT — https://astral.sh/uv/install.sh
+- vLLM 0.32.0 prebuilt wheel — Apache-2.0 — https://github.com/vllm-project/vllm/releases/download/v0.32.0/vllm-0.32.0+cu129-cp38-abi3-manylinux_2_28_x86_64.whl
+- AIME 2024 — none stated — https://huggingface.co/datasets/HuggingFaceH4/aime_2024
+- GPQA Diamond, shipped gzip-compressed because its authors ask that examples not be published in plain text online — CC BY 4.0 — huggingface.co/datasets/Idavidrein/gpqa
+- IF_multi_constraints_upto5 sample — ODC-By 1.0 — https://huggingface.co/datasets/allenai/IF_multi_constraints_upto5
+- IFBench test prompts — ODC-By 1.0 — https://huggingface.co/datasets/allenai/IFBench_test
+- IFEval prompts — Apache-2.0 — https://huggingface.co/datasets/google/IFEval
+- LLM_compression_calibration — none stated — https://huggingface.co/datasets/neuralmagic/LLM_compression_calibration
+- MATH-500 level 5 — none stated on the card — https://huggingface.co/datasets/HuggingFaceH4/MATH-500
+- MathArena AIME 2025 — CC BY-NC-SA 4.0 — https://huggingface.co/datasets/MathArena/aime_2025 @main, unpinned
+- MathArena HMMT February 2025 — CC BY-NC-SA 4.0 — https://huggingface.co/datasets/MathArena/hmmt_feb_2025 @main, unpinned
+- MathArena HMMT February 2026 — CC BY-NC-SA 4.0 — https://huggingface.co/datasets/MathArena/hmmt_feb_2026 @main, unpinned
+- MMLU-Pro physics, chemistry, biology sample — MIT — https://huggingface.co/datasets/TIGER-Lab/MMLU-Pro
+- NLTK data packages — none stated for punkt / punkt_tab / stopwords — https://github.com/nltk/nltk_data
+- NuminaMath-1.5, 20,000 problems — Apache-2.0 — https://huggingface.co/datasets/AI-MO/NuminaMath-1.5
+- open-perfectblend, first 512 conversations — Apache-2.0 — https://huggingface.co/datasets/mlabonne/open-perfectblend
+- OpenThoughts-114k, 10,000 rows — Apache-2.0 — https://huggingface.co/datasets/open-thoughts/OpenThoughts-114k
+- pile-10k — BigScience BLOOM RAIL 1.0 — https://huggingface.co/datasets/NeelNanda/pile-10k
+- The Pile validation backup, first 20,000 documents — none stated — https://huggingface.co/datasets/mit-han-lab/pile-val-backup
+- ultrachat_200k, first 8,192 conversations — MIT — https://huggingface.co/datasets/HuggingFaceH4/ultrachat_200k
+- WikiText-2 train — CC BY-SA 3.0 and GFDL — https://huggingface.co/datasets/Salesforce/wikitext
+- deepseek-ai/DeepSeek-R1-Distill-Llama-8B weights and tokenizer — MIT per the card, on a Llama 3.1 8B base that the card says is under the Llama 3.1 licence — https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Llama-8B @6a6f4aa4197940add57724a7707d069478df56b1
+- Qwen/Qwen3.5-9B weights and tokenizer — Apache-2.0 — https://huggingface.co/Qwen/Qwen3.5-9B @c202236235762e1c871ad0ccb60c8ee5ba337b9a
+
 ## llm-rl-mismatch-correction
 
 - score-centering — MIT — https://github.com/martin-marek/score-centering @7c56e9ee2972aa57f446cf564de1a1658d14b321
@@ -1039,7 +1069,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-### causal-forcing, jacobian-lens, CORL, supermimic
+### causal-forcing, jacobian-lens, llm-compressor, CORL, supermimic
 
 ```text
                                  Apache License

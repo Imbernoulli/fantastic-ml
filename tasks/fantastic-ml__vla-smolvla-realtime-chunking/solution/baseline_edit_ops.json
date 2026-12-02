@@ -1,0 +1,9 @@
+[
+  {
+    "op": "replace",
+    "file": "lerobot/src/lerobot/policies/smolvla/taskrt_custom.py",
+    "start_line": 60,
+    "end_line": 70,
+    "content": "BID_SAMPLES = 16   # Kinetix eval_flow.py:37 BIDMethodConfig.n_samples\n\n\ndef prefix_weights_exp(start: int, end: int, total: int) -> Tensor:\n    \"\"\"Kinetix model.py:40-63 get_prefix_weights(start, end, total, \"exp\").\"\"\"\n    start = min(start, end)\n    i = torch.arange(total, dtype=torch.float32)\n    w = torch.clamp((start - 1 - i) / (end - start + 1) + 1, 0, 1)\n    w = w * torch.expm1(w) / (math.e - 1)\n    return torch.where(i >= end, torch.zeros_like(w), w)\n\n\nclass ChunkTransitionRule:\n    \"\"\"BID, backward-coherence rejection sampling (the RTC reference's BID arm): n chunks from the\n    unmodified policy, keep the one closest to the previous plan under the EXP prefix weights.\"\"\"\n\n    def reset(self, batch_size: int, task: str) -> None:\n        pass\n\n    def plan(self, ctx) -> Tensor:\n        s = ctx.sampler\n        if ctx.first:\n            return s.euler(s.noise())\n        n = BID_SAMPLES if s.max_cost is None else max(1, min(BID_SAMPLES, s.max_cost // s.num_steps))\n        B, H = s.batch_size, s.chunk_size\n        noise = torch.cat([s.noise() for _ in range(n)], dim=0)        # (n*B, H, A), candidate-major\n        cand = s.euler(noise).view(n, B, H, -1)                         # one batched pass: n per env\n        a = ctx.action_dim or cand.shape[-1]\n        w = prefix_weights_exp(int(ctx.delay), int(ctx.n_valid), H).to(cand)   # end = H - s\n        prev = ctx.prev_chunk.to(cand)\n        err = torch.linalg.norm(cand[..., :a] - prev[None, ..., :a], dim=-1)   # (n, B, H)\n        loss = (err * w[None, None, :]).sum(-1)                                 # (n, B)\n        best = loss.argmin(dim=0)                                               # (B,)\n        return cand[best, torch.arange(B, device=cand.device)]\n"
+  }
+]

@@ -1,0 +1,16 @@
+{
+  "lerobot": {
+    "HF_HOME": "/data/lerobot/hf_home",
+    "HF_LEROBOT_HOME": "/data/lerobot/hf_home/lerobot",
+    "HF_HUB_OFFLINE": "1",
+    "HF_DATASETS_OFFLINE": "1",
+    "TRANSFORMERS_OFFLINE": "1",
+    "LIBERO_CONFIG_PATH": "/opt/taskrt/libero_config",
+    "MUJOCO_GL": "osmesa",
+    "PYOPENGL_PLATFORM": "osmesa",
+    "PYTHONPATH": "/workspace/lerobot/src:${PYTHONPATH}",
+    "TOKENIZERS_PARALLELISM": "false",
+    "WANDB_MODE": "disabled",
+    "PYTHONUNBUFFERED": "1"
+  }
+}

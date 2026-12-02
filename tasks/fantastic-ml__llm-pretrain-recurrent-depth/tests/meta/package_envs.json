@@ -1,0 +1,9 @@
+{
+  "moe-lm": {
+    "PYTHONPATH": "/workspace/moe-lm:${PYTHONPATH}",
+    "TRITON_CACHE_DIR": "/tmp/triton_cache",
+    "TORCHINDUCTOR_CACHE_DIR": "/tmp/inductor_cache",
+    "PYTORCH_CUDA_ALLOC_CONF": "expandable_segments:True",
+    "MOE_LM_DATA_DIR": "/data/lm-train"
+  }
+}

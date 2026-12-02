@@ -1,0 +1,15 @@
+{
+  "moe-lm/moe_lm/__init__.py": "da46d8ad6901713c04cc2d789737bcfb24a341d023babb32b32bac7a52b93a9d",
+  "moe-lm/moe_lm/config.py": "5227ccf8e7913ad7546074ff56fd64557ee0d695b4259f79fba66439dd666246",
+  "moe-lm/moe_lm/data.py": "bc344dd384e0af28eb6404be2a01c4aaac1366bbb285a8732a8a328b5863c46e",
+  "moe-lm/moe_lm/flopcount.py": "e259d2de2abcb3c3e9f20f54393f8fda114d07cf47fd95e994e4e4867ad628b0",
+  "moe-lm/moe_lm/flops.py": "a914797c05f1295e131042f397d1d3fb7c5ec4f78a57386dd29e575fe1c65d34",
+  "moe-lm/moe_lm/guard.py": "567e08e7686df67dd6b966e36726e5bdfee4fb26907ee36922ffba8cd4867e03",
+  "moe-lm/moe_lm/hooked.py": "bf2ac421a2e6564a49e7bfc7ce5ac8def0f8366e05df5bb17cbd3a92ab4c796b",
+  "moe-lm/moe_lm/model.py": "047eb22c7e5b9939940e3ac736ef5391d2a64f9163f56ba7ec4b209dc15b7f58",
+  "moe-lm/moe_lm/optim.py": "356cc6a01ecfab1323a24c3919603203fec77561a557a642faef989838f5ca53",
+  "moe-lm/moe_lm/qb.py": "343cf36866b76f35b5e7d4b803a5f5cdd3d689e8f058cfe51eab5f0a97d2fd61",
+  "moe-lm/moe_lm/routing.py": "06db0f046953502038a3722138d99c1b1d2b5b774af8b2f8cebaf763e3bedf79",
+  "moe-lm/moe_lm/train.py": "3984ce1a7177421a67c1e622be765a0f73228627ba79428b031282dfce968499",
+  "moe-lm/moe_plugin.py": "46c8d00a93c74f89d52616eed29f2ad487ff64c70a0f94affc3410e9bc4f77af"
+}

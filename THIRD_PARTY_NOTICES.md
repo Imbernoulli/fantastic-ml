@@ -128,6 +128,18 @@ their licences and sources.
 - WikiText-2 and WikiText-103 test in GPT-2 tokens — CC BY-SA 3.0 and GFDL — https://huggingface.co/datasets/Salesforce/wikitext @b08601e04326c79dfdd32d625aee71d232d685c3
 - WinoGrande — CC BY, version not stated — https://huggingface.co/datasets/allenai/winogrande
 
+## llm-moe-optimizer-design
+
+- base image pytorch/pytorch:2.8.0-cuda12.8-cudnn9-devel — BSD-3-Clause — docker.io/pytorch/pytorch:2.8.0-cuda12.8-cudnn9-devel
+- facebookresearch/optimizers — BSD-3-Clause — https://github.com/facebookresearch/optimizers @d24a1491797e
+- flash-attn 2.8.3 prebuilt wheel — BSD-3-Clause — https://github.com/Dao-AILab/flash-attention/releases/download/v2.8.3/
+- moe-lm — Apache-2.0 — https://github.com/marin-community/marin @52d8a9eb8d9434cf1dcaaee060edeadc60dfff9d
+- Muon optimizer reference code — MIT — https://github.com/KellerJordan/Muon
+- Nemotron-CC sample, seven quality buckets, as Llama 3.1 token ids — none stated on the dataset page — https://data.commoncrawl.org/contrib/Nemotron/Nemotron-CC/
+- Paloma validation windows, as Llama 3.1 token ids — AI2 ImpACT License - Low Risk Artifacts, with subsets under other terms — https://huggingface.co/datasets/allenai/paloma @65cd6fc5
+- Proof-Pile-2 sample, as Llama 3.1 token ids — none stated for the collection — https://huggingface.co/datasets/EleutherAI/proof-pile-2 @901a9273
+- StarCoder training data sample, as Llama 3.1 token ids — per-file original licences — https://huggingface.co/datasets/bigcode/starcoderdata @9fc30b57
+
 ## llm-rl-mismatch-correction
 
 - score-centering — MIT — https://github.com/martin-marek/score-centering @7c56e9ee2972aa57f446cf564de1a1658d14b321

@@ -1,0 +1,22 @@
+{
+  "mergekit": {
+    "HF_HOME": "/tmp/hf_home",
+    "HF_HUB_OFFLINE": "1",
+    "TRANSFORMERS_OFFLINE": "1",
+    "HF_DATASETS_OFFLINE": "1",
+    "TOKENIZERS_PARALLELISM": "false",
+    "TRITON_CACHE_DIR": "/tmp/triton_cache",
+    "CUDA_HOME": "/usr/local/cuda",
+    "OMP_NUM_THREADS": "4",
+    "MKL_NUM_THREADS": "4",
+    "OPENBLAS_NUM_THREADS": "1",
+    "PYTORCH_CUDA_ALLOC_CONF": "expandable_segments:True",
+    "DO_NOT_TRACK": "1",
+    "VLLM_NO_USAGE_STATS": "1",
+    "PYTHONUNBUFFERED": "1",
+    "PATH": "/opt/venv/bin:${PATH}",
+    "OPENAI_API_KEY": "unused",
+    "HF_ALLOW_CODE_EVAL": "1",
+    "HF_DATASETS_TRUST_REMOTE_CODE": "1"
+  }
+}

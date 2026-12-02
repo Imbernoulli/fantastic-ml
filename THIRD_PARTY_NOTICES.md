@@ -76,6 +76,15 @@ their licences and sources.
 - LAMBADA test set, OpenAI copy — Modified MIT License — https://openaipublic.blob.core.windows.net/gpt-2/data/lambada_test.jsonl
 - WikiText-2 test in GPT-2 tokens — CC BY-SA 3.0 and GFDL — https://huggingface.co/datasets/Salesforce/wikitext @b08601e04326c79dfdd32d625aee71d232d685c3
 
+## llm-hp-transfer-beyond-mup
+
+- base image pytorch/pytorch:2.5.1-cuda12.1-cudnn9-devel — BSD-3-Clause — docker.io/pytorch/pytorch:2.5.1-cuda12.1-cudnn9-devel
+- nanoGPT — MIT — https://github.com/karpathy/nanoGPT @3adf61e154c3fe3fca428ad6bc3818b27a3b8291
+- unit-scaling — Apache-2.0 — https://github.com/graphcore-research/unit-scaling @a7b5b3cf
+- FineWeb sample-10BT in GPT-2 tokens — MIT on the tokenised copy's card — https://huggingface.co/datasets/kjj0/fineweb10B-gpt2 @889765ea1f903759787add96995d81171b632d0c
+- GPT-2 BPE encoder files — Modified MIT License — https://openaipublic.blob.core.windows.net/gpt-2/encodings/main/{vocab.bpe,encoder.json}
+- nvidia/Nemotron-ClimbMix — CC BY-NC 4.0 — https://huggingface.co/datasets/nvidia/Nemotron-ClimbMix
+
 ## llm-rl-mismatch-correction
 
 - score-centering — MIT — https://github.com/martin-marek/score-centering @7c56e9ee2972aa57f446cf564de1a1658d14b321

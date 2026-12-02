@@ -1,0 +1,12 @@
+{
+  "wan-sparse": {
+    "PYTHONPATH": "/workspace/wan-sparse:${PYTHONPATH}",
+    "WANSPARSE_DATA": "/data/wansparse",
+    "VBENCH_CACHE_DIR": "/data/wansparse/vbench_cache",
+    "TORCH_HOME": "/opt/torch_home",
+    "HF_HUB_OFFLINE": "1",
+    "TRANSFORMERS_OFFLINE": "1",
+    "TOKENIZERS_PARALLELISM": "false",
+    "OMP_NUM_THREADS": "8"
+  }
+}

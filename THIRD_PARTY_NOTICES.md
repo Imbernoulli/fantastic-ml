@@ -239,6 +239,33 @@ their licences and sources.
 - ViCLIP weights ViClip-InternVid-10M-FLT.pth — Apache-2.0 — huggingface.co/OpenGVLab/VBench_Used_Models
 - Wan2.1-T2V-1.3B weights — Apache-2.0 — huggingface.co/Wan-AI/Wan2.1-T2V-1.3B @ 37ec512624d61f7aa208f7ea8140a131f93afc9a
 
+## cv-video-sparse-attention
+
+- base image pytorch/pytorch:2.9.1-cuda12.8-cudnn9-devel — PyTorch: BSD-3-Clause — docker.io/pytorch/pytorch:2.9.1-cuda12.8-cudnn9-devel
+- Block-Sparse-Attention — BSD-3-Clause — github.com/mit-han-lab/Block-Sparse-Attention @ 49d6c39e4dc0303442cda3bb758b3925d4399c49
+- DAC-SPADE — BSD-3-Clause — github.com/6somehow/DAC-SPADE @ 8c8fa971895c6215b568d020ba0f6dd4e2511c0f
+- flash-attention — BSD-3-Clause — github.com/Dao-AILab/flash-attention @ 49774b31c8d1172a5b28f72e9aed0f322bf4ccba
+- flashinfer — Apache-2.0 — github.com/flashinfer-ai/flashinfer @ 2f62643a8b73b5dd81dc8ca40f92e6e82dbf7c6a
+- NVIDIA CUTLASS — BSD-3-Clause — github.com/NVIDIA/cutlass @ b1d6e2c9b334dfa811e4183dfbd02419249e4b52
+- NVlabs Sana sol_attn backend — Apache-2.0 — github.com/NVlabs/Sana @ 46d06010be2b422d070b4cd804e5c69bb583c899
+- piecewise-sparse-attention — MIT — github.com/xie-lab-ml/piecewise-sparse-attention @ 655648df86cafd75042dc32d6b6be78c4ea0eca8
+- SageAttention — Apache-2.0 — github.com/thu-ml/SageAttention @ d1a57a546c3d395b1ffcbeecc66d81db76f3b4b5
+- SpargeAttn — Apache-2.0 — github.com/thu-ml/SpargeAttn @ ae5b629ebb41e41f86b3ea2ab5a3283f13ac151a
+- Sparse-VideoGen patch assets/patches/modifications.patch — Apache-2.0 — github.com/svg-project/Sparse-VideoGen @ f89aedaf169ac2ae5b186bda674e53c3dc08c476
+- ThunderKittens — MIT — github.com/HazyResearch/ThunderKittens @ 50ee1f0aac02768c859b4b5f0a1cf84b311a922d
+- VBench — Apache-2.0 — github.com/Vchitect/VBench @ fd18b3d055cb0fc6f066ca90fe2c3c8cbb698490
+- wan-sparse — Apache-2.0 — github.com/Wan-Video/Wan2.1 @ 9737cba9c1c3c4d04b33fcad41c111989865d315
+- AMT-S frame-interpolation weights amt-s.pth — CC BY-NC-SA 4.0 — huggingface.co/lalala125/AMT
+- DINO ViT-B/16 weights dino_vitbase16_pretrain.pth + facebookresearch/dino hub code — Apache-2.0 — https://dl.fbaipublicfiles.com/dino/dino_vitbase16_pretrain/dino_vitbase16_pretrain.pth
+- LAION aesthetic predictor head sa_0_4_vit_l_14_linear.pth — MIT — raw.githubusercontent.com/LAION-AI/aesthetic-predictor/6d122adad522ab246644d9dc1c6d7a3810ee255f/sa_0_4_vit_l_14_linear.pth
+- MUSIQ — PolyForm Noncommercial License 1.0.0 — https://github.com/chaofengc/IQA-PyTorch/releases/download/v0.1-weights/musiq_spaq_ckpt-358bb6af.pth
+- OpenAI CLIP weights ViT-B-32.pt, ViT-L-14.pt + bpe_simple_vocab_16e6.txt.gz — MIT — https://openaipublic.azureedge.net/clip/models/.../ViT-B-32.pt, .../ViT-L-14.pt
+- RAFT optical-flow weights raft-things.pth — BSD-3-Clause — https://dl.dropboxusercontent.com/s/4j4z58wuv8o0mfz/models.zip
+- torchvision AlexNet weights alexnet-owt-7be5be79.pth — BSD-3-Clause — https://download.pytorch.org/models/alexnet-owt-7be5be79.pth
+- ViCLIP weights ViClip-InternVid-10M-FLT.pth — Apache-2.0 — huggingface.co/OpenGVLab/VBench_Used_Models
+- Wan2.1-T2V-1.3B weights — Apache-2.0 — huggingface.co/Wan-AI/Wan2.1-T2V-1.3B @ 37ec512624d61f7aa208f7ea8140a131f93afc9a
+- Wan2.1-T2V-14B DiT weights — Apache-2.0 — huggingface.co/Wan-AI/Wan2.1-T2V-14B @ a064a6c71f5be440641209c07bf2a5ce7a2ff5e4
+
 ## dl-dynamics-grokking-transition
 
 - Egalitarian Gradient Descent code — none — https://github.com/asahebpa/Egalitarian-Gradient-Descent @ 046e066
@@ -1262,7 +1289,7 @@ SOFTWARE.
    limitations under the License.
 ```
 
-### diff-sampler, causal-forcing, jacobian-lens, llm-compressor, CORL, supermimic
+### diff-sampler, causal-forcing, wan-sparse, jacobian-lens, llm-compressor, CORL, supermimic
 
 ```text
                                  Apache License

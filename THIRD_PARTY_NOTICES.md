@@ -81,6 +81,24 @@ their licences and sources.
 - Kachua GDN prefill kernel — none — https://github.com/romitjain/kachua-mlsys @ 34fac5f0b9c9aaab9044ab3bb8198ef4604d5527
 - FlashInfer-Bench MLSys 2026 contest traces — Apache-2.0 — https://huggingface.co/datasets/flashinfer-ai/mlsys26-contest @ 5e832ce88dd1013032b22a0e942979d7d2769cc3
 
+## rl-prior-data-exploration
+
+- CPython 3.10 runtime — PSF-2.0 — https://github.com/astral-sh/python-build-standalone release asset chosen by uv 0.8.12 for Python 3.10
+- DSRL code — none — https://github.com/ajwagen/dsrl @ 8d21b9cf
+- ExPLORe code carried inside SUPE without its header — CC BY-NC 4.0 — https://github.com/facebookresearch/ExPLORe @ fff95eb0
+- FQL code — MIT — https://github.com/seohongpark/fql @ e8cd16eb
+- HILP code, the fork SUPE uses — none at the pinned revision — https://github.com/wilcoxsonm21/HILP @ aa86d90f292f6c29be2d1475a26e0b7308683ab4
+- HILP official code, ported into the workspace library — MIT — https://github.com/seohongpark/HILP @ be2431b
+- ICVF code carried inside SUPE through ExPLORe — MIT — https://github.com/dibyaghosh/icvf_release
+- IDQL diffusion-policy code adapted inside SUPE — MIT — https://github.com/philippe-eecs/IDQL
+- jaxrl_m — MIT — https://github.com/dibyaghosh/jaxrl_m
+- offline-empowerment code — MIT — https://github.com/ishirgarg/offline-empowerment @ 7c2b32e23205b1fbaa68418c81657e7459379075
+- RLPD code carried inside SUPE through ExPLORe — MIT — https://github.com/ikostrikov/rlpd
+- Stable-Baselines3 fork of DSRL — MIT — https://github.com/ajwagen/stable-baselines3-dsrl @ 10e5d311
+- SUPE code — MIT — https://github.com/rail-berkeley/supe @ b4d1dfbc1e40638ee4ab2d3cc06782f26950c5b5
+- uv 0.8.12 binary — MIT OR Apache-2.0 — https://astral.sh/uv/0.8.12/install.sh -> https://github.com/astral-sh/uv/releases/download/0.8.12/
+- OGBench datasets humanoidmaze-medium-navigate-v0, antsoccer-arena-navigate-v0, scene-play-v0, reduced to observations, actions and terminals — MIT — https://rail.eecs.berkeley.edu/datasets/ogbench/{humanoidmaze-medium-navigate-v0,antsoccer-arena-navigate-v0,scene-play-v0}.npz
+
 ## security-availability-poisoning
 
 - Autoregressive-poisoning code — MIT — https://github.com/psandovalsegura/autoregressive-poisoning @ bf350b0
@@ -418,6 +436,32 @@ SOFTWARE.
 MIT License
 
 Copyright (c) 2023-2026 Songlin Yang, Yu Zhang, Zhiyuan Li
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+```
+
+### supe
+
+```text
+MIT License
+
+Copyright (c) 2024 Max Wilcoxson and Qiyang Li
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal

@@ -1,0 +1,11 @@
+{
+  "supe": {
+    "MUJOCO_GL": "osmesa",
+    "PYOPENGL_PLATFORM": "osmesa",
+    "WANDB_MODE": "disabled",
+    "XLA_PYTHON_CLIENT_PREALLOCATE": "false",
+    "TASKRT_PRIOR_DIR": "/data/r2prior",
+    "TASKRT_R2_PYTHON": "/opt/venv/bin/python",
+    "TASKRT_R2_LIBS": "/workspace/supe:/opt/r2src/HILP:/opt/r2src/offline-empowerment"
+  }
+}

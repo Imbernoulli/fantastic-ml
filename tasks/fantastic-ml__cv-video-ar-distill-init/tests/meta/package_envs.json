@@ -1,0 +1,13 @@
+{
+  "causal-forcing": {
+    "PYTHONPATH": "/workspace/causal-forcing:${PYTHONPATH}",
+    "VIDINIT_DATA": "/data/vidinit",
+    "VBENCH_CACHE_DIR": "/data/vidinit/vbench_cache",
+    "HF_HUB_OFFLINE": "1",
+    "TRANSFORMERS_OFFLINE": "1",
+    "WANDB_MODE": "disabled",
+    "TOKENIZERS_PARALLELISM": "false",
+    "PYTORCH_CUDA_ALLOC_CONF": "expandable_segments:True",
+    "OMP_NUM_THREADS": "8"
+  }
+}

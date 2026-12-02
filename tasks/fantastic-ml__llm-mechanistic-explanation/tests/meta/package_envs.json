@@ -1,0 +1,18 @@
+{
+  "mib-explanation": {
+    "PYTHONPATH": "/workspace/mib-explanation/MIB-circuit-track:/workspace/mib-explanation/MIB-circuit-track/EAP-IG/src:${PYTHONPATH}",
+    "HF_HOME": "/opt/mib/hf",
+    "HF_HUB_OFFLINE": "1",
+    "TRANSFORMERS_OFFLINE": "1",
+    "HF_DATASETS_OFFLINE": "1",
+    "MIB_DATA_ROOT": "/opt/mib/data",
+    "TOKENIZERS_PARALLELISM": "false",
+    "WANDB_MODE": "disabled",
+    "OMP_NUM_THREADS": "8",
+    "MKL_NUM_THREADS": "8",
+    "PYTHONDONTWRITEBYTECODE": "1",
+    "MIB_CAUSAL_DATA_ROOT": "/opt/mib/causal_data",
+    "MIB_CAUSAL_HF_HOME": "/opt/mib/causal_hf",
+    "MIB_SAE_ROOT": "/opt/mib/gemma_scope"
+  }
+}

@@ -221,6 +221,20 @@ their licences and sources.
 - LAMBADA test set, OpenAI copy — Modified MIT License — https://openaipublic.blob.core.windows.net/gpt-2/data/lambada_test.jsonl
 - WikiText-2 test in GPT-2 tokens — CC BY-SA 3.0 and GFDL — https://huggingface.co/datasets/Salesforce/wikitext @b08601e04326c79dfdd32d625aee71d232d685c3
 
+## llm-early-exit-criterion
+
+- DEL dynamic-exit-layer baselines — Apache-2.0 by the README badge — https://github.com/hoenza/DEL @6369bf7cc0304e1aa474af65e7a0675f2663c31c
+- Draft & Verify self-speculative decoding baseline — Apache-2.0 — https://github.com/dilab-zju/self-speculative-decoding
+- LayerSkip — CC BY-NC 4.0 — https://github.com/facebookresearch/LayerSkip @494752e5fbb0a82989f6cb384841684b1c2ef5c3
+- SWIFT layer-skipping baseline — Apache-2.0 — https://github.com/hemingkx/SWIFT @88caed753c601a718c8ac39bb48c52fd6ef62025
+- CNN/DailyMail 3.0.0 articles and highlights — Apache-2.0 — https://huggingface.co/datasets/abisee/cnn_dailymail @96df5e686bee6baa90b8bee7c28b81fa3fa6223d
+- WikiText-103 train, validation and test in SmolLM tokens — CC BY-SA 3.0 and GFDL — https://huggingface.co/datasets/Salesforce/wikitext @b08601e04326c79dfdd32d625aee71d232d685c3
+- XSum documents and summaries — none stated for the data — https://huggingface.co/datasets/EdinburghNLP/xsum @7d4d486c2f8ef850b1a11aead99b894ff3dd7da9
+- facebook/layerskip-llama3-8B weights and tokenizer — FAIR Noncommercial Research License — https://huggingface.co/facebook/layerskip-llama3-8B @3b9e03eaf3cc90812a7bd2b69106b626d63bac1f
+- facebook/layerskip-llama3.2-1B weights and tokenizer — FAIR Noncommercial Research License — https://huggingface.co/facebook/layerskip-llama3.2-1B @81deb0f88734409cca506bcefcfb5c6bd2667565
+- HuggingFaceTB/SmolLM-135M weights and tokenizer — Apache-2.0 — https://huggingface.co/HuggingFaceTB/SmolLM-135M @1d461723eec654e65efdc40cf49301c89c0c92f4
+- meta-llama/Meta-Llama-3-8B original checkpoint — Meta Llama 3 Community License Agreement — https://huggingface.co/meta-llama/Meta-Llama-3-8B @8cde5ca8380496c9a6cc7ef3a8b46a0372a1d920
+
 ## llm-hp-transfer-beyond-mup
 
 - base image pytorch/pytorch:2.5.1-cuda12.1-cudnn9-devel — BSD-3-Clause — docker.io/pytorch/pytorch:2.5.1-cuda12.1-cudnn9-devel
@@ -1724,7 +1738,7 @@ public licenses.
 Creative Commons may be contacted at creativecommons.org.
 ```
 
-### jepa-wms
+### jepa-wms, layerskip-ee-lab
 
 ```text
 Attribution-NonCommercial 4.0 International

@@ -1,0 +1,5 @@
+[
+ "data/cnndm_scored.json.gz",
+ "data/xsum_scored.json.gz",
+ "dgp.py"
+]

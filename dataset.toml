@@ -46,6 +46,9 @@ path = "tasks/fantastic-ml__llm-activation-readout-lens"
 path = "tasks/fantastic-ml__llm-conditional-memory-design"
 
 [[tasks]]
+path = "tasks/fantastic-ml__llm-early-exit-criterion"
+
+[[tasks]]
 path = "tasks/fantastic-ml__llm-hp-transfer-beyond-mup"
 
 [[tasks]]

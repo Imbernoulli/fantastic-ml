@@ -1,0 +1,14 @@
+{
+  "OGPO_public": {
+    "TASKRT_AGENT_PYTHON": "/opt/venv/bin/python",
+    "TASKRT_GYM_PYTHON": "/opt/gymv2/bin/python",
+    "TASKRT_BASE_DIR": "/data/robo_flow_policy/base",
+    "TASKRT_ASSETS": "/data/robo_flow_policy/assets",
+    "TASKRT_OGPO_ROOT": "/workspace/OGPO_public",
+    "MUJOCO_PY_MUJOCO_PATH": "/opt/mujoco210",
+    "LD_LIBRARY_PATH": "/opt/mujoco210/bin:${LD_LIBRARY_PATH}",
+    "D4RL_SUPPRESS_IMPORT_ERROR": "1",
+    "MUJOCO_GL": "egl",
+    "WANDB_MODE": "disabled"
+  }
+}

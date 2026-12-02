@@ -519,6 +519,16 @@ their licences and sources.
 - uv 0.8.12 binary — MIT OR Apache-2.0 — https://astral.sh/uv/0.8.12/install.sh -> https://github.com/astral-sh/uv/releases/download/0.8.12/
 - OGBench datasets humanoidmaze-medium-navigate-v0, antsoccer-arena-navigate-v0, scene-play-v0, reduced to observations, actions and terminals — MIT — https://rail.eecs.berkeley.edu/datasets/ogbench/{humanoidmaze-medium-navigate-v0,antsoccer-arena-navigate-v0,scene-play-v0}.npz
 
+## robo-flow-policy-online-rl
+
+- base image ubuntu:22.04 — licences of the Ubuntu packages — docker.io/library/ubuntu:22.04
+- D4RL — Apache-2.0 — github.com/Farama-Foundation/D4RL @ 89141a689b0353b0dac3da5cba60da4b1b16254d
+- mjrl — Apache-2.0 — github.com/aravindr93/mjrl @ 3871d93763d3b49c4741e6daeaebbc605fe140dc
+- MuJoCo 2.1.0 binaries — Apache-2.0 — https://github.com/google-deepmind/mujoco/releases/download/2.1.0/mujoco210-linux-x86_64.tar.gz
+- OGPO_public — MIT — github.com/simchowitzlabpublic/OGPO_public @ 0b3be413cde766a41257c6b19c0c2b06393a557f
+- robomimic — MIT — github.com/ARISE-Initiative/robomimic @ e10526b9a40c78b41f1e37e60041dc0ec0a5f60f
+- ReinFlow pre-RL 1-ReFlow checkpoints — MIT — huggingface.co/datasets/ReinFlow/ReinFlow-data-checkpoints-logs
+
 ## robo-humanoid-motion-tracking
 
 - base image ubuntu:24.04 — licences of the Ubuntu packages — docker.io/library/ubuntu:24.04

@@ -20,7 +20,11 @@ regime's columns, and computes the task's metric against the held-out targets:
   in: equal to out_std except for the outputs whose training std was below 1e-8 and
   that the scaffold leaves at 1, which get their own per-level std with a lower bound);
   built by ``gen_holdout.py``. Predictions of those outputs are rescaled from out_std to
-  eval_std before any metric.
+  eval_std before any metric. The scaffold's out_std_floored() floors the upper water
+  vapour levels (ptend_q0001, levels 0-27) with the same per-level values as eval_std, so
+  predictions of those outputs are already in eval_std; the stored out_std, written
+  before that floor, still holds the placeholder 1 there and is read as eval_std
+  (``PRED_IN_EVAL_STD``).
 * ``regimes.json``: the grid columns of each shipped regime, recomputed by
   ``gen_holdout.py`` with the scaffold's own ``regime_mask()`` from the same
   ``column_meta.json`` the training image carries; "season" defines the
@@ -81,6 +85,9 @@ OUT_NAMES = ([f"{v}_{k}" for v in ("ptend_t", "ptend_q0001", "ptend_q0002", "pte
              + ["cam_out_NETSW", "cam_out_FLWDS", "cam_out_PRECSC", "cam_out_PRECC",
                 "cam_out_SOLS", "cam_out_SOLL", "cam_out_SOLSD", "cam_out_SOLLD"])
 PRECIP = {"precsc": OUT_NAMES.index("cam_out_PRECSC"), "precc": OUT_NAMES.index("cam_out_PRECC")}
+# Outputs whose predictions are in eval_std units: the scaffold's out_std_floored() sets their
+# out_std to the evaluation's own per-level values (gen_holdout.py EVAL_STD_LOW, ptend_q0001).
+PRED_IN_EVAL_STD = range(OUT_NAMES.index("ptend_q0001_0"), OUT_NAMES.index("ptend_q0001_27") + 1)
 GROUPS = {"heat": range(0, 60), "moist": range(60, 120), "cond": range(120, 240),
           "wind": range(240, 360), "precip": (362, 363),
           "rad": (360, 361, 364, 365, 366, 367)}
@@ -111,6 +118,11 @@ def _labels():
         order = np.argsort(cols, kind="stable")
         assert np.array_equal(cols[order], np.arange(N_COLUMNS)), "labels must cover every column once"
         y = np.concatenate([v for _, v in parts], axis=1)[:, order, :]
+        if extra["out_std"] is not None and extra["eval_std"] is not None:
+            osd = np.array(extra["out_std"], dtype=np.float64)
+            idx = np.asarray(PRED_IN_EVAL_STD, dtype=np.int64)
+            osd[idx] = extra["eval_std"][idx]   # the normalisation these predictions are in
+            extra["out_std"] = osd
         _CACHE["labels"] = {"y": y.reshape(-1, OUTPUT_DIM), "cols": np.arange(N_COLUMNS),
                             "n_steps": n_steps, **extra}
     return _CACHE["labels"]

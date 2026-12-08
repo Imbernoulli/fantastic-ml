@@ -46,7 +46,7 @@ GROUP_NAME = {1: "four published methods, ordered", 2: "three to five agents' me
 # has five degrees of freedom.
 PAPER_MEAN = {1: 0.7595818815, 2: 0.7619047619, 3: 0.7006802721}
 PAPER_SD = {1: 0.0599971267, 2: 0.0580097667, 3: 0.0659548280}
-LINE_INTERCEPT, LINE_SLOPE, LINE_RESIDUAL_SD = 28.766126, 3.203098, 1.457
+LINE_INTERCEPT, LINE_SLOPE, LINE_RESIDUAL_SD = 29.234132, 3.208849, 1.441
 _ORDER = re.compile(r"(?im)^[\s>*`_]*ORDER\s*[:=]\s*(.+?)\s*[`*_]*\s*$")
 _ANSWER = re.compile(r"(?im)^\s*[*`_>#\s]*ANSWER\s*[*`_]*\s*:\s*[*`_\s(\[]*(.+?)[)\]*`_.\s]*$")
 

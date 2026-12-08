@@ -36,7 +36,7 @@ timeout_sec = 94935
 environment_mode = "separate"
 
 [environment]
-docker_image = "docker.io/bohanlyu2022/fantastic-ml-cv-video-ar-distill-init@sha256:1955c8c2ab661afe435deaca0167bbb2e9fd02e0bc3f7b79a77ef31c3d1a11a5"
+docker_image = "docker.io/bohanlyu2022/fantastic-ml-cv-video-ar-distill-init@sha256:391b901daa005053d3e898de7e992a4f59fc892d4d38d64a749ecb498c781a81"
 # The agent image is pinned by digest (docker_image above); environment/Dockerfile
 # is the recipe it was built from.
 os = "linux"

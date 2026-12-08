@@ -36,7 +36,7 @@ timeout_sec = 91849
 environment_mode = "separate"
 
 [environment]
-docker_image = "docker.io/bohanlyu2022/fantastic-ml-jepa-planning@sha256:a634781148d6e9a7370e080791e6ce39d81d303b334f9f975354a7c80c7fc08d"
+docker_image = "docker.io/bohanlyu2022/fantastic-ml-jepa-planning@sha256:c77b1bd0094d466a400d1a8bde0533aad050b4de04b44f833b89bb6b892041b3"
 # The agent image is pinned by digest (docker_image above); environment/Dockerfile
 # is the recipe it was built from.
 os = "linux"

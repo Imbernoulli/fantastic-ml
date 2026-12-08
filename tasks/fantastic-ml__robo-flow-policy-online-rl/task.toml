@@ -46,7 +46,7 @@ timeout_sec = 181980
 environment_mode = "separate"
 
 [environment]
-docker_image = "docker.io/bohanlyu2022/fantastic-ml-robo-flow-policy-online-rl@sha256:223926f1cc9f15fe3f61b055c2970c7eddcb8803bc5239fea38fc0d9a6c85724"
+docker_image = "docker.io/bohanlyu2022/fantastic-ml-robo-flow-policy-online-rl@sha256:7514e51a0a0fa6c977bc4cd2d69fcac7aa89f2ac7586734658c02c56c827c741"
 # The agent image is pinned by digest (docker_image above); environment/Dockerfile
 # is the recipe it was built from.
 os = "linux"

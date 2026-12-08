@@ -99,7 +99,6 @@ the `fx` columns, the outputs and the optional hooks), the editable helper layer
   the geometry, and every node is wall. Forces: F = sum over nodes of (-Cp n + cf) S / S_ref with
   the nodal area S and S_ref = 383.69; lift and drag are F rotated by the angle of attack in the
   x-y plane. `geo` is a radius graph (r = 0.05, at most 64 neighbours) in both geometries.
-- `set_training_set` receives read-only arrays; copy before modifying them.
 - `training_batches(self, epoch)` (with `training_step(self, batch)` -> scalar loss and the
   attribute `train_steps_per_epoch`): the model draws its own training batches for each epoch from
   the training set it received; the driver still runs the fixed number of epochs and does the

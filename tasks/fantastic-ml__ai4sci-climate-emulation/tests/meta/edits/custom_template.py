@@ -779,14 +779,19 @@ class ClimSimNormX(ClimSimNorm):
 
 # Output standard deviations of the near-constant tendencies. The stored out_std
 # replaces a training standard deviation below 1e-8 by 1 (a guard against dividing
-# by zero); cloud liquid / ice tendencies (ptend_q0002 / ptend_q0003, kg/kg/s) and
-# the snowfall flux (cam_out_PRECSC, m/s) vary on a 1e-10 .. 1e-8 scale, so with
-# that guard they would stay almost constant after normalisation. Those outputs use
+# by zero); the water vapour tendency of the upper levels (ptend_q0001, levels 0-27),
+# the cloud liquid / ice tendencies (ptend_q0002 / ptend_q0003, all kg/kg/s) and the
+# snowfall flux (cam_out_PRECSC, m/s) vary on a 1e-8 scale or below, so with that
+# guard they would stay almost constant after normalisation. Those outputs use
 # their own training-split standard deviation (per level, top to bottom), bounded
 # below at 3e-10 kg/kg/s, the lower threshold of the ClimSim-Online output scaling
 # (Hu et al. 2024, online_testing/data_preparation/normalization/output_scaling.ipynb).
 OUT_STD_FLOOR = 3e-10
 OUT_STD_LOW = {
+  'ptend_q0001': (60, (
+    0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1.16e-12, 0, 1.066e-11, 3.304e-11, 2.871e-11,
+    1.773e-11, 3.86e-11, 8.315e-11, 1.866e-10, 4.111e-10, 8.838e-10, 1.754e-09, 3.064e-09,
+    4.837e-09, 6.905e-09, 9.117e-09,)),
   'ptend_q0002': (120, (
     0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
     7.213e-11, 3.337e-10, 6.897e-10, 1.115e-09, 1.779e-09, 2.571e-09, 3.476e-09, 4.484e-09,

@@ -624,7 +624,10 @@ def main() -> int:
     if len(sys.argv) != 2:
         print("usage: correction_guard.py <custom_correction.py>", file=sys.stderr)
         return 2
-    with open(sys.argv[1]) as fh:
+    # A byte that is not text in this interpreter's encoding is read as U+FFFD and the checks
+    # below decide on that text as on any other (a strict read ended this script with a
+    # decode error, which train.sh takes for a failure of the root side).
+    with open(sys.argv[1], errors="replace") as fh:
         src = fh.read()
     try:
         found = classify(src)

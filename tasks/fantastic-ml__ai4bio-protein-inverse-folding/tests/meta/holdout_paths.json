@@ -8,7 +8,9 @@
  "_cache/withheld/cath4.3.withheld.jsonl.gz",
  "_cache/withheld/manifest.json",
  "dgp.py",
+ "gen_exposure.py",
  "gen_holdout.py",
  "gen_withheld.py",
+ "test_exposure.json",
  "test_labels.json"
 ]

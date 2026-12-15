@@ -37,7 +37,8 @@
       "compute": 1,
       "time": "1:03:00",
       "package": "mib-explanation",
-      "method_time": "0:57:00"
+      "method_time": "0:57:00",
+      "own_seconds_cap": 1050
     },
     {
       "cmd": "scripts/causal_b.sh",
@@ -47,7 +48,8 @@
       "compute": 1,
       "time": "1:01:00",
       "package": "mib-explanation",
-      "method_time": "0:57:00"
+      "method_time": "0:57:00",
+      "own_seconds_cap": 1050
     },
     {
       "cmd": "scripts/causal_c.sh",
@@ -57,7 +59,8 @@
       "compute": 1,
       "time": "4:30:00",
       "package": "mib-explanation",
-      "method_time": "3:44:00"
+      "method_time": "3:44:00",
+      "own_seconds_cap": 1230
     }
   ],
   "harbor_schedule": "lanes",

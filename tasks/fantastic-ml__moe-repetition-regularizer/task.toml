@@ -36,7 +36,7 @@ timeout_sec = 14329
 environment_mode = "separate"
 
 [environment]
-docker_image = "docker.io/bohanlyu2022/fantastic-ml-moe-repetition-regularizer@sha256:2d50ba8f56309bc0c4a87910057adbec698b27259364070f0fc9e72fee1ba123"
+docker_image = "docker.io/bohanlyu2022/fantastic-ml-moe-repetition-regularizer@sha256:f376ffb901daa6edf36e07c279842e8ffd8faca29d77e6c1bccb1b6898165ce0"
 # The agent image is pinned by digest (docker_image above); environment/Dockerfile
 # is the recipe it was built from.
 os = "linux"

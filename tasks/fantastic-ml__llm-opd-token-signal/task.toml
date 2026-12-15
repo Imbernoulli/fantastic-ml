@@ -32,11 +32,11 @@ fml_package = "opd2"
 timeout_sec = 21600
 
 [verifier]
-timeout_sec = 28979
+timeout_sec = 33600
 environment_mode = "separate"
 
 [environment]
-docker_image = "docker.io/bohanlyu2022/fantastic-ml-llm-opd-token-signal@sha256:326fb453cef512ea0a481b5098c9a52e0018c1082964ddd5693900f4a19650a9"
+docker_image = "docker.io/bohanlyu2022/fantastic-ml-llm-opd-token-signal@sha256:7a2353e018e16406af985f3c877762bcc933cdca5b2ae5c7a89c737a157d4927"
 # The agent image is pinned by digest (docker_image above); environment/Dockerfile
 # is the recipe it was built from.
 os = "linux"

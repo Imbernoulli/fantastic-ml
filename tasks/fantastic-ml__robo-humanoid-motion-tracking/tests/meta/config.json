@@ -13,6 +13,7 @@
       "compute": 1.0,
       "time": "3:41:00",
       "method_time": "3:00:00",
+      "own_seconds_cap": 1030,
       "package": "supermimic"
     },
     {
@@ -23,6 +24,7 @@
       "compute": 1.0,
       "time": "3:30:00",
       "method_time": "3:00:00",
+      "own_seconds_cap": 1030,
       "package": "supermimic"
     }
   ],

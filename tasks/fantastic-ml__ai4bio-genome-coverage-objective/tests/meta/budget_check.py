@@ -133,7 +133,13 @@ def _find_workspace_file() -> Path:
 
 def main() -> None:
     path = _find_workspace_file()
-    src = path.read_text()
+    try:
+        src = path.read_text()
+    except UnicodeDecodeError as exc:
+        # bytes that are not text in the source encoding: a file that does not parse (as below)
+        print(f"[BUDGET CHECK] BUILD FAILED: {path} does not parse: {exc}; this setting receives "
+              f"its worst value", file=sys.stderr)
+        sys.exit(EXIT_SUBMISSION_FAIL)
     lines = src.splitlines()
 
     begin = end = None

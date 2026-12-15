@@ -26,6 +26,7 @@
       "compute": 1.0,
       "time": "0:57:00",
       "method_time": "0:54:00",
+      "own_seconds_cap": 340,
       "package": "nanoGPT"
     }
   ],
@@ -99,6 +100,7 @@
   "harbor_resources": {
     "gpu_type": "H100"
   },
+  "harbor_trusted_result": true,
   "harbor_selfcheck_guards": [
     {
       "name": "memory region guard",

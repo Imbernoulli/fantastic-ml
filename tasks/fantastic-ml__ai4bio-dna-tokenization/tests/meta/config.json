@@ -166,6 +166,7 @@
     "(?:^|\\r)DNATOK_PRED task=bend/enhancer_annotation |(?:^|\\r)DNATOK_PRETRAIN .*\\bstop=nonfinite\\b",
     "(?:^|\\r)DNATOK_PRED task=ve/disease |(?:^|\\r)DNATOK_PRETRAIN .*\\bstop=nonfinite\\b"
   ],
+  "harbor_trusted_result": true,
   "harbor_resources": {
     "gpu_type": "H200",
     "build_timeout_sec": 10800,

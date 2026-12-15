@@ -6,7 +6,7 @@
     "TASKRT_ASSETS": "/data/robo_flow_policy/assets",
     "TASKRT_OGPO_ROOT": "/workspace/OGPO_public",
     "MUJOCO_PY_MUJOCO_PATH": "/opt/mujoco210",
-    "LD_LIBRARY_PATH": "/opt/mujoco210/bin:${LD_LIBRARY_PATH}",
+    "LD_LIBRARY_PATH": "/opt/mujoco210/bin",
     "D4RL_SUPPRESS_IMPORT_ERROR": "1",
     "MUJOCO_GL": "egl",
     "WANDB_MODE": "disabled"

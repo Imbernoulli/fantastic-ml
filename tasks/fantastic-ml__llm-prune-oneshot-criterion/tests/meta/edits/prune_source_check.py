@@ -291,8 +291,16 @@ def main():
     if sys.argv[1:] == ["--selftest"]:
         return _selftest()
     try:
-        with open(sys.argv[1], encoding="utf-8") as f:
-            bad, flagged = check(f.read())
+        try:
+            with open(sys.argv[1], encoding="utf-8") as f:
+                src = f.read()
+        except UnicodeDecodeError:
+            # Not UTF-8 text. The parser takes the bytes as the import does (the file's own coding
+            # declaration): what decodes is checked like any other source, what does not is a
+            # pruner that does not parse.
+            with open(sys.argv[1], "rb") as f:
+                src = f.read()
+        bad, flagged = check(src)
     except Exception as exc:  # noqa: BLE001 -- R6: the check itself failed; the setting runs on
         print(("HARNESS_ALERT: check unavailable: pruner source check: %s: %s" % (type(exc).__name__, exc))[:300])
         return 0

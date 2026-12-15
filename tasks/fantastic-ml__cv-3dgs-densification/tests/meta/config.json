@@ -182,6 +182,7 @@
       "chmod": "700"
     }
   ],
+  "harbor_trusted_result": true,
   "harbor_scored": [
     "/opt/taskrt_3dgs_sealed"
   ]

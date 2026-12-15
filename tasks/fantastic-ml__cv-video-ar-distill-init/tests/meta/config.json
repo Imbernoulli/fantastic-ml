@@ -202,7 +202,13 @@
     "build_timeout_sec": 14400
   },
   "harbor_eval_unprivileged": false,
-  "harbor_trusted_result": false,
+  "harbor_trusted_result": true,
+  "harbor_trusted_only_labels": [
+    "fw4_eval",
+    "fw4x81_eval",
+    "fw2x81_eval",
+    "fw1x81_eval"
+  ],
   "harbor_scored": [
     "/data/vidinit/train/train_clips.pt",
     "/data/vidinit/vbench_cache/clip_model/ViT-B-32.pt",

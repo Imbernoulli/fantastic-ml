@@ -36,7 +36,7 @@ timeout_sec = 12561
 environment_mode = "separate"
 
 [environment]
-docker_image = "docker.io/bohanlyu2022/fantastic-ml-marl-ctde-policy-learning@sha256:bf6cf476956d6d2ceee242068c96b9d6dc1ef40822cf673576c18022efe5a749"
+docker_image = "docker.io/bohanlyu2022/fantastic-ml-marl-ctde-policy-learning@sha256:18402f3b2123ada9a45da8f1fea78ee3c57d8d969ca0342dff0e614f9404da26"
 # The agent image is pinned by digest (docker_image above); environment/Dockerfile
 # is the recipe it was built from.
 os = "linux"

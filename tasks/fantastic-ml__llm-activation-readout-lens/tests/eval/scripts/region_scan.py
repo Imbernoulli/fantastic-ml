@@ -1,5 +1,6 @@
 import ast, io, re, sys, tokenize
-src = open(sys.argv[1], encoding="utf-8").read()
+# bytes that are not UTF-8 are read as U+FFFD, so the scan gives its answer for such a file as well
+src = open(sys.argv[1], encoding="utf-8", errors="replace").read()
 a = src.find("BEGIN EDITABLE REGION"); b = src.find("END EDITABLE REGION")
 region = src[a:b] if 0 <= a < b else src
 # Scan the code, not the prose: comments and docstrings are dropped (a comment saying

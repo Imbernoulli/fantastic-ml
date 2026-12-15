@@ -96,7 +96,14 @@ class Undecided(Exception):
 
 
 def _say(msg):
-    print(msg, flush=True)
+    """One line of this check. A line can carry text that comes from algorithm.py (the message
+    of an exception it raised, a parameter name of its export): a character the output cannot
+    encode is written as a backslash escape and never ends this check. A line the output can
+    encode is printed as it is."""
+    try:
+        print(msg, flush=True)
+    except UnicodeEncodeError:
+        print(msg.encode("ascii", "backslashreplace").decode("ascii"), flush=True)
 
 
 def _review(label, what):

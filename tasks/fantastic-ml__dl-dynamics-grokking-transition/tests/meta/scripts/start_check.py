@@ -225,7 +225,7 @@ def main() -> int:
     blob = (run / "manifest.json").read_bytes()
     if hashlib.sha256(blob).hexdigest() != args.manifest_sha256:
         raise CheckError("the manifest does not match the committed digest")
-    manifest = json.loads(blob.decode())
+    manifest = json.loads(blob.decode(errors="replace"))
     if any(k not in manifest for k in ("start_sha256", "start_charged", "start_params_calls",
                                         "start_loss_fn_calls", "start_scored_calls",
                                         "start_params_aggregate", "aux_custom_optimizer_calls")):

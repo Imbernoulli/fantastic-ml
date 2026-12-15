@@ -42,6 +42,22 @@ import sys
 import tempfile
 import time
 
+
+def _load_libpath_hook():
+    """The start-up hook of scripts/libpath_hook.py (a shared-library open that fails on the path
+    /proc/self/maps lists is retried with the file's path inside the container).  This interpreter
+    runs with -I, so the hook is read by its path beside this file; it is loaded at import, so an
+    engine process started from this script has it too."""
+    path = os.path.join(os.path.dirname(os.path.abspath(__file__)), "libpath_hook.py")
+    try:
+        with open(path, encoding="utf-8") as fh:
+            exec(compile(fh.read(), path, "exec"), {"__name__": "_libpath_hook", "__file__": path})
+    except Exception as exc:
+        print(f"[eval] library path hook not loaded ({type(exc).__name__}: {exc})", flush=True)
+
+
+_load_libpath_hook()
+
 import torch
 
 SYSTEM_PROMPT = ("You are a helpful assistant. Solve the problem carefully and "

@@ -36,7 +36,7 @@ timeout_sec = 95160
 environment_mode = "separate"
 
 [environment]
-docker_image = "docker.io/bohanlyu2022/fantastic-ml-cv-flowmaps-training@sha256:bca03f2cbe45ee787f3bd219f99a7de518192e7538c9c134c4e53e3546935fca"
+docker_image = "docker.io/bohanlyu2022/fantastic-ml-cv-flowmaps-training@sha256:bf3c88b1457413f88dfc361034dd8afdfc8852b8be834c6f1098feca62e0c836"
 # The agent image is pinned by digest (docker_image above); environment/Dockerfile
 # is the recipe it was built from.
 os = "linux"

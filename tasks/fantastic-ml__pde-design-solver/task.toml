@@ -39,7 +39,7 @@ timeout_sec = 332388
 environment_mode = "separate"
 
 [environment]
-docker_image = "docker.io/bohanlyu2022/fantastic-ml-pde-design-solver@sha256:04822ca518cc1339b72bbc28ed450a15166f4e095150424a19fb205d19beae56"
+docker_image = "docker.io/bohanlyu2022/fantastic-ml-pde-design-solver@sha256:bcff78828420eed536901a15da3952230e3a899acc75af0e74e0cba715d9af56"
 # The agent image is pinned by digest (docker_image above); environment/Dockerfile
 # is the recipe it was built from.
 os = "linux"

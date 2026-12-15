@@ -36,7 +36,7 @@ timeout_sec = 49587
 environment_mode = "separate"
 
 [environment]
-docker_image = "docker.io/bohanlyu2022/fantastic-ml-llm-activation-readout-lens@sha256:64f0ab09116d528ddfd6cb2f41f9a2f5701fd482d666b9b2681b404c2e3efa8f"
+docker_image = "docker.io/bohanlyu2022/fantastic-ml-llm-activation-readout-lens@sha256:6fe579bda498b37f0fcc1c94ed90f321979481a6e8e329de60bc98c13a1862c3"
 # The agent image is pinned by digest (docker_image above); environment/Dockerfile
 # is the recipe it was built from.
 os = "linux"

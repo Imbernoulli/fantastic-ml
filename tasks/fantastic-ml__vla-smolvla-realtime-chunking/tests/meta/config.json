@@ -139,6 +139,7 @@
   "data_deps_include": [
     "lerobot-smolvla-libero"
   ],
+  "harbor_trusted_result": true,
   "harbor_resources": {
     "gpu_type": "H100",
     "storage_mb": 61440,

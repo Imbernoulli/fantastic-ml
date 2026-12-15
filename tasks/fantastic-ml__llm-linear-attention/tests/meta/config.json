@@ -29,6 +29,7 @@
       "compute": 4.0,
       "time": "8:53:00",
       "method_time": "8:00:00",
+      "own_seconds_cap": 5610,
       "package": "nanoGPT"
     },
     {
@@ -39,6 +40,7 @@
       "compute": 1.0,
       "time": "0:04:00",
       "method_time": "0:03:00",
+      "own_seconds_cap": 125,
       "package": "nanoGPT"
     },
     {
@@ -49,6 +51,7 @@
       "compute": 4.0,
       "time": "3:11:00",
       "method_time": "3:09:00",
+      "own_seconds_cap": 5845,
       "package": "nanoGPT"
     }
   ],

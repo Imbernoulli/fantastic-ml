@@ -137,6 +137,7 @@
   },
   "ephemeral_inputs": true,
   "ephemeral_inputs_transport": "stdin",
+  "harbor_trusted_result": true,
   "harbor_scored": [
     "/data/llm-model-merge-lineage/calib",
     "/data/llm-merge-eval-sealed",

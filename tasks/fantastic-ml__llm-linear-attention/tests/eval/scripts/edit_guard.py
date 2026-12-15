@@ -625,7 +625,8 @@ def main(argv):
     if len(argv) != 2:
         print("usage: edit_guard.py <custom_pretrain.py>")
         return 2
-    with open(argv[1]) as fh:
+    # a byte that is not text is read as U+FFFD, so the parse below decides, never a crash here
+    with open(argv[1], errors="replace") as fh:
         text = fh.read()
     bad, review, alerts = check_all(text)
     for a in alerts:

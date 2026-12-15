@@ -78,8 +78,16 @@ def main():
             sys.exit(f"stage_airfrans: {s}: sealed file has {ct.size} bytes, expected {nbytes}")
         pt = np.bitwise_xor(ct, np.frombuffer(keystream(key, s, nbytes), dtype=np.uint8))
         if hashlib.sha256(pt.tobytes()).hexdigest() != pinned[s]:
-            sys.exit(f"HARNESS_ALERT: stage_airfrans: {s}: decrypted fields differ from the pinned "
-                     f"reference (stale pin? re-pin, then re-verify)")
+            line = (f"HARNESS_ALERT: stage_airfrans: {s}: decrypted fields differ from the pinned "
+                    f"reference (stale pin? re-pin, then re-verify)")
+            flag = os.environ.get("TASKKIT_FLAG_FILE")   # the verifier's root-only review-line file
+            if flag:
+                try:
+                    with open(flag, "a") as fh:
+                        fh.write(line + "\n")
+                except OSError:
+                    pass
+            sys.exit(line)
         out.write(memoryview(pt))
     out.close()
 

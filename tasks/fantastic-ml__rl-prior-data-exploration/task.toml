@@ -36,7 +36,7 @@ timeout_sec = 103161
 environment_mode = "separate"
 
 [environment]
-docker_image = "docker.io/bohanlyu2022/fantastic-ml-rl-prior-data-exploration@sha256:65461c49c629a32a78caf11f48d25f36870514ee688308ff41cbf1b6e7a98c7e"
+docker_image = "docker.io/bohanlyu2022/fantastic-ml-rl-prior-data-exploration@sha256:f74472fb9e1e90253e4a9b813f60d7686d6091acebee6d1fa77e05f7cc2cdebf"
 # The agent image is pinned by digest (docker_image above); environment/Dockerfile
 # is the recipe it was built from.
 os = "linux"

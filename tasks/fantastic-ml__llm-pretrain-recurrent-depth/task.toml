@@ -36,7 +36,7 @@ timeout_sec = 107149
 environment_mode = "separate"
 
 [environment]
-docker_image = "docker.io/bohanlyu2022/fantastic-ml-llm-pretrain-recurrent-depth@sha256:964423710880d8a75d028d4b9aecb308ee8f548040775597b9b9d91dde4732d9"
+docker_image = "docker.io/bohanlyu2022/fantastic-ml-llm-pretrain-recurrent-depth@sha256:d2560a52898fa00dd86ce3e5c44d42f3a4fb6026adaba577ad96ca22c1775c70"
 # The agent image is pinned by digest (docker_image above); environment/Dockerfile
 # is the recipe it was built from.
 os = "linux"

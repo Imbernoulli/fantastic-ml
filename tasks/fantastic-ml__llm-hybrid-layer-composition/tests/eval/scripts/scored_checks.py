@@ -234,6 +234,11 @@ class HybridChecker:
 
 
 def make_checker(model, mod, hybrid, seed=20260926):
+    host = getattr(model, "host_checker", None)
+    if host is not None:
+        # model_host.RemoteGPT: the stack is answered by a model worker; the same checks run
+        # in the scorer process on its answers (model_host.HostChecker)
+        return host(seed)
     if hybrid and hasattr(mod, "custom_parts") and mod.custom_parts(model):
         return HybridChecker(model, mod, seed=seed)
     return None

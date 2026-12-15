@@ -97,6 +97,7 @@
       ]
     }
   ],
+  "harbor_trusted_result": true,
   "harbor_resources": {
     "gpu_type": "H100",
     "build_timeout_sec": 10800,

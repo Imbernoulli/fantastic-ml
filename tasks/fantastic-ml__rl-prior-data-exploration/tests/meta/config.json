@@ -15,6 +15,7 @@
     "r2prior"
   ],
   "harbor_eval_unprivileged": false,
+  "harbor_trusted_result": true,
   "test_cmds": [
     {
       "cmd": "scripts/env_a.sh",

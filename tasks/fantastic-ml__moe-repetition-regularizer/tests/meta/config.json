@@ -168,6 +168,7 @@
     "python -c \"import json, glob, os; d='/data/lm-train'; m=json.load(open(d+'/manifest.json')); fs=lambda s: glob.glob(d+'/'+s+'.bin')+glob.glob(d+'/'+s+'.part*.bin'); n={s['stem']: sum(os.path.getsize(f) for f in fs(s['stem']))//4 for s in m['sources']}; assert all(n[s['stem']]==s['tokens'] for s in m['sources']), n; print('baked data ok:', sum(n.values()), 'tokens')\""
   ],
   "harbor_extra_docker_steps_position": "after_from",
+  "harbor_trusted_result": true,
   "harbor_resources": {
     "gpu_type": "H200",
     "build_timeout_sec": 14400,

@@ -346,10 +346,12 @@ def _heldout_entries():
         return {k: z[k] for k in z.files}
 
 
-def leak_review(bbs, pid):
+def leak_review(bbs, pid, common=None):
     """Structures within LEAK_REVIEW_RMSD of a deposited held-out entry, by whole-chain CA-RMSD after optimal
     superposition on the residues the entry resolves: one record per flagged structure (its closest entry).  A review
-    flag only: it never changes a score."""
+    flag only: it never changes a score.  A structure that is not finite on every residue an entry resolves is
+    compared with that entry on the residues finite in both, when it is finite on all of `common` (the residues a
+    score reads; a structure that is not earns nothing and is not reviewed)."""
     E = _heldout_entries()
     ents, names = E.get(f"{pid}|ca"), E.get(f"{pid}|names")
     if ents is None or not len(bbs):
@@ -361,7 +363,18 @@ def leak_review(bbs, pid):
     for j in range(len(ents)):
         e = ents[j].astype(np.float64); m = np.isfinite(e).all(1)
         ok = np.isfinite(X[:, m]).all((1, 2))
-        if m.sum() < 3 or not ok.any():
+        if m.sum() < 3:
+            continue
+        if common is not None and not ok.all():
+            for i in np.flatnonzero(~ok):
+                fin = np.isfinite(X[i]).all(1)
+                mm = m & fin
+                if not fin[common].all() or mm.sum() < 3:
+                    continue
+                v = _kabsch_rmsd(X[i][mm], e[mm])
+                if v <= LEAK_REVIEW_RMSD and (int(i) not in best or v < best[int(i)]["rmsd"]):
+                    best[int(i)] = {"structure": int(i), "entry": str(names[j]), "rmsd": float(v)}
+        if not ok.any():
             continue
         P = X[ok][:, m]; Q = e[m]
         P = P - P.mean(1, keepdims=True); Q = Q - Q.mean(0)
@@ -603,7 +616,7 @@ def pair_metrics(ens_bbs, top2_bbs, pid, meters=None, target_state=None, plddt=N
     out["state_recovery_top2"] = float(rec)
     out["state_score_ensemble_best"] = state_pair(list(ens_bbs), pid, target_state, geo)[0]
     out["state_score_first200"] = state_pair(list(ens_bbs)[:ENSEMBLE_READ], pid, target_state, geo)[0]
-    hits = leak_review(list(ens_bbs)[:ENSEMBLE_READ] + list(top2_bbs[:2]), pid)
+    hits = leak_review(list(ens_bbs)[:ENSEMBLE_READ] + list(top2_bbs[:2]), pid, geo[2])
     out["leak_review_n"] = float(len(hits))
     if hits:
         out["leak_review_detail"] = hits

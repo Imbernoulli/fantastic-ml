@@ -185,5 +185,6 @@
     "train_in32": 55346,
     "train_medium": 58653,
     "train_dit": 61783
-  }
+  },
+  "harbor_trusted_result": true
 }

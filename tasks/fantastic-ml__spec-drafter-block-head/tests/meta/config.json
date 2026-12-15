@@ -40,7 +40,7 @@
       "package": "speculative-sampling",
       "label": "priced",
       "time_kind": "decode_cpu",
-      "group": 2,
+      "group": 3,
       "compute": 1.0,
       "time": "0:45:00",
       "method_time": "0:44:00"
@@ -50,7 +50,7 @@
       "package": "speculative-sampling",
       "label": "speed",
       "time_kind": "decode_cpu",
-      "group": 3,
+      "group": 4,
       "compute": 1.0,
       "time": "0:26:00",
       "method_time": "0:14:00"

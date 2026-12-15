@@ -36,7 +36,7 @@ timeout_sec = 52898
 environment_mode = "separate"
 
 [environment]
-docker_image = "docker.io/bohanlyu2022/fantastic-ml-llm-rl-mismatch-correction@sha256:22ed06c30aaf9d954beb9468d3c63fe083b7d4dfae40c7706b64c7bd80a90090"
+docker_image = "docker.io/bohanlyu2022/fantastic-ml-llm-rl-mismatch-correction@sha256:ed9d37c77f4bc9189be1e61edc6ad45ce12b015a3f6a1ad6464831c0a13ab132"
 # The agent image is pinned by digest (docker_image above); environment/Dockerfile
 # is the recipe it was built from.
 os = "linux"

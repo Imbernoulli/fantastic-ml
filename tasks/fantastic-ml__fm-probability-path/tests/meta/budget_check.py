@@ -28,7 +28,7 @@ except Exception as exc:  # noqa: BLE001
           f"({type(exc).__name__}: {exc})")
     sys.exit(EXIT_HARNESS_FAIL)
 
-text = TARGET.read_text()
+text = TARGET.read_text(errors="replace")
 split = getattr(C, "check_region_split", None)
 problems, review = split(C.region_source(text)) if split else (C.check_region(C.region_source(text)), [])
 print(f"PARAM_COUNT: {C.PARAM_COUNT}")

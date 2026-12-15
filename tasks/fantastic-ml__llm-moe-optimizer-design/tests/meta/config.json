@@ -154,6 +154,7 @@
   "harbor_extra_docker_steps_position": "after_from",
   "harbor_schedule": "lanes",
   "harbor_budget_rule": "expected",
+  "harbor_trusted_result": true,
   "harbor_resources": {
     "gpu_type": "H200",
     "gpus": 4,

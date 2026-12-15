@@ -10,6 +10,7 @@
       "compute": 1.0,
       "time": "3:45:00",
       "method_time": "3:35:00",
+      "own_seconds_cap": 1410,
       "package": "ClimSim"
     },
     {
@@ -20,6 +21,7 @@
       "compute": 1.0,
       "time": "3:57:00",
       "method_time": "3:48:00",
+      "own_seconds_cap": 1410,
       "package": "ClimSim"
     },
     {
@@ -30,6 +32,7 @@
       "compute": 1.0,
       "time": "2:48:00",
       "method_time": "2:40:00",
+      "own_seconds_cap": 1410,
       "package": "ClimSim"
     }
   ],

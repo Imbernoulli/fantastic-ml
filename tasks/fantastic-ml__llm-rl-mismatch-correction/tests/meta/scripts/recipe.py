@@ -193,7 +193,11 @@ def main() -> int:
         recipe = read_recipe(src)
         lines, overrides, tp, tg = resolve(recipe, protocol_prompts, protocol_group)
     except Rejected as exc:
-        print(f"RECIPE_REJECTED {exc}")
+        # The reason can repeat a key of the module's RECIPE.  A character the output cannot
+        # encode (a lone surrogate) is written as its escape, so the refusal is always printed
+        # (the encode error ended this script, which train.sh takes for a failure of the root
+        # side); every other text is printed as it was.
+        print(f"RECIPE_REJECTED {exc}".encode("utf-8", "backslashreplace").decode("utf-8"))
         return 1
     except (OSError, SyntaxError, ValueError) as exc:
         print(f"RECIPE_REJECTED unreadable module ({type(exc).__name__})")

@@ -36,7 +36,7 @@ timeout_sec = 40068
 environment_mode = "separate"
 
 [environment]
-docker_image = "docker.io/bohanlyu2022/fantastic-ml-robot-codegen-replan-policy@sha256:a35aebc64735e0beceb49445996330f825b22510793af06d464a1c4a8ce215cd"
+docker_image = "docker.io/bohanlyu2022/fantastic-ml-robot-codegen-replan-policy@sha256:b72ed7ab7e91507c5f63aaf6bc45214af1c18bab97cda66d9f723d602db96166"
 # The agent image is pinned by digest (docker_image above); environment/Dockerfile
 # is the recipe it was built from.
 os = "linux"

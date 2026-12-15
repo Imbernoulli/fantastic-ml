@@ -80,7 +80,7 @@ def _backbone_name():
 def _menu():
     path = os.environ.get("TASKRT_MENU_JSON")
     if path:
-        with open(path) as f:
+        with open(path, errors="replace") as f:
             meta = json.load(f)
         menu = taskrt_menu.validate(meta["noise_std"], meta["param_type"], meta["sampler"])
         menu["optimizer"] = taskrt_menu.validate_optimizer(meta.get("optimizer"))

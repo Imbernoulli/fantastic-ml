@@ -26,6 +26,7 @@
       "group": 1,
       "compute": 1.0,
       "time": "00:03:00",
+      "own_seconds_cap": 450,
       "method_time": null,
       "package": "fla-prefill"
     },
@@ -36,6 +37,7 @@
       "group": 2,
       "compute": 1.0,
       "time": "00:07:00",
+      "own_seconds_cap": 450,
       "method_time": null,
       "package": "fla-prefill"
     },
@@ -46,6 +48,7 @@
       "group": 3,
       "compute": 1.0,
       "time": "00:05:00",
+      "own_seconds_cap": 450,
       "method_time": null,
       "package": "fla-prefill"
     },
@@ -56,6 +59,7 @@
       "group": 4,
       "compute": 1.0,
       "time": "00:07:00",
+      "own_seconds_cap": 450,
       "method_time": null,
       "package": "fla-prefill"
     },
@@ -66,6 +70,7 @@
       "group": 5,
       "compute": 1.0,
       "time": "00:07:00",
+      "own_seconds_cap": 450,
       "method_time": null,
       "package": "fla-prefill"
     },
@@ -76,6 +81,7 @@
       "group": 6,
       "compute": 1.0,
       "time": "00:08:00",
+      "own_seconds_cap": 450,
       "method_time": null,
       "package": "fla-prefill"
     }

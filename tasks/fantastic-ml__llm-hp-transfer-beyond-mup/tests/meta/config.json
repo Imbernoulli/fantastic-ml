@@ -129,6 +129,7 @@
   ],
   "ephemeral_inputs": true,
   "ephemeral_inputs_transport": "stdin",
+  "harbor_trusted_result": true,
   "harbor_resources": {
     "gpu_type": "H100",
     "memory_mb": 131072,

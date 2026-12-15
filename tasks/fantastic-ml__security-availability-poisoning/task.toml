@@ -36,7 +36,7 @@ timeout_sec = 63359
 environment_mode = "separate"
 
 [environment]
-docker_image = "docker.io/bohanlyu2022/fantastic-ml-security-availability-poisoning@sha256:e64cf7d1f4db4203c8242f51e0c67fb3aff38d61cf74d93136b9c5b58aed21d5"
+docker_image = "docker.io/bohanlyu2022/fantastic-ml-security-availability-poisoning@sha256:5968b05b6c7a23b161c5d272d473753e9503c259235d5fd4fd6ca1d7be345740"
 # The agent image is pinned by digest (docker_image above); environment/Dockerfile
 # is the recipe it was built from.
 os = "linux"

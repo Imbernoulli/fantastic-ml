@@ -153,6 +153,7 @@
     }
   ],
   "harbor_schedule": "lanes",
+  "harbor_schedule_isolation": true,
   "harbor_budget_rule": "expected",
   "harbor_resources": {
     "gpus": 4,
@@ -236,5 +237,6 @@
     "imagenet64-nfe3": 3325,
     "txt2img-nfe5": 27495,
     "txt2img-nfe8": 34215
-  }
+  },
+  "harbor_trusted_result": true
 }

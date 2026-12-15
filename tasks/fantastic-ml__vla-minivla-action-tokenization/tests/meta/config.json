@@ -1,6 +1,7 @@
 {
   "harbor_budget_rule": "expected",
   "harbor_schedule": "lanes",
+  "harbor_trusted_result": true,
   "allow_create": false,
   "rigorous_codebase": true,
   "test_cmds": [

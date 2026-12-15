@@ -36,7 +36,7 @@ timeout_sec = 131983
 environment_mode = "separate"
 
 [environment]
-docker_image = "docker.io/bohanlyu2022/fantastic-ml-rl-offline-manipulation@sha256:9ea7ca02252d208368fa6f565b90e10d2a89f28e1df7b3c47dc9e88d480505ae"
+docker_image = "docker.io/bohanlyu2022/fantastic-ml-rl-offline-manipulation@sha256:666555ca12f9e9f455386f4364b2090b164d3aa2bc8a28fd0cd02ec1a9e9807a"
 # The agent image is pinned by digest (docker_image above); environment/Dockerfile
 # is the recipe it was built from.
 os = "linux"

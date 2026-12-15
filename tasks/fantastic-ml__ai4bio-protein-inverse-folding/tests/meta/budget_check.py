@@ -147,7 +147,10 @@ def build_model(module_path, code_text=None):
     """Import module, instantiate InverseFoldingModel honoring CONFIG_OVERRIDES."""
     mod = load_module(module_path, f"_check_{id(module_path)}")
     if code_text is None:
-        with open(module_path) as fh:
+        # Python's own source reader, which ran the module above, accepts bytes in a comment
+        # that are not UTF-8. This read is for the override literal alone: such bytes become
+        # U+FFFD and the parse below decides, as it does for any other text.
+        with open(module_path, errors="replace") as fh:
             code_text = fh.read()
     overrides = parse_config_overrides(code_text)
     kwargs = dict(hidden_dim=128, num_encoder_layers=3, k_neighbors=30, dropout=0.1)

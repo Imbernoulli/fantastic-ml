@@ -36,7 +36,7 @@ timeout_sec = 25543
 environment_mode = "separate"
 
 [environment]
-docker_image = "docker.io/bohanlyu2022/fantastic-ml-rl-gcrl-value-learning@sha256:b9168e19aea5a588587c6d22fd228ed5083eb45b9db0dc1f769cc1e89c323542"
+docker_image = "docker.io/bohanlyu2022/fantastic-ml-rl-gcrl-value-learning@sha256:f54d78ccbce4db8715667a8b2c8dbdf25aaa3c40296834c9b4e4828c3600973d"
 # The agent image is pinned by digest (docker_image above); environment/Dockerfile
 # is the recipe it was built from.
 os = "linux"

@@ -9,6 +9,7 @@
       "compute": 1.0,
       "time": "3:53:00",
       "method_time": "3:50:00",
+      "own_seconds_cap": 1260,
       "package": "humanoid-gym"
     },
     {
@@ -227,6 +228,7 @@
     "build_timeout_sec": 7200,
     "gpus": 4
   },
+  "harbor_trusted_result": true,
   "harbor_scored": [],
   "harbor_selfcheck_guards": [
     {

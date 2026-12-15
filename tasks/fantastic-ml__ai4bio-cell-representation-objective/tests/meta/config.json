@@ -1,6 +1,7 @@
 {
   "allow_create": false,
   "rigorous_codebase": true,
+  "harbor_trusted_result": true,
   "harbor_unique_markers": [
     "(?<![^\\r\\n])CELL_EMB\\s"
   ],

@@ -4,6 +4,10 @@ Copies all regular output files except explicit HF/dataset caches and pretrained
 weight filenames. Explanation tensors, native filter/intervention journals,
 protocols, JSON, logs and TensorBoard files are retained. Never follows links.
 A failed/incomplete export must leave the source tree unreclaimed.
+
+--verifier-copy RELATIVE=PATH (any number): the file exported under RELATIVE is read from PATH,
+the verifier's own copy of it (artifact_copy.py), and the source's file of that name is not
+opened. A RELATIVE whose PATH is absent is listed as excluded and not exported.
 """
 from __future__ import annotations
 import argparse
@@ -23,8 +27,8 @@ def _atomic_json(path, value):
     temporary.replace(path)
 
 
-def export_tree(source, destination, *, max_bytes=2<<30, deadline_seconds=120):
-    source,destination=Path(source),Path(destination)
+def export_tree(source, destination, *, max_bytes=2<<30, deadline_seconds=120, copies=None):
+    source,destination=Path(source),Path(destination);copies=dict(copies or {})
     if source.is_symlink() or not source.is_dir():raise ValueError('source must be a real directory')
     if destination.resolve().is_relative_to(source.resolve()):raise ValueError('export must be outside reclaimed source')
     destination.mkdir(parents=True,mode=0o700,exist_ok=True)
@@ -33,6 +37,7 @@ def export_tree(source, destination, *, max_bytes=2<<30, deadline_seconds=120):
         raise ValueError('unsafe export directory')
     started=time.monotonic();receipt=dict(version=1,source=str(source),destination=str(destination),
         complete=False,max_bytes=max_bytes,deadline_seconds=deadline_seconds,files=[],excluded=[],bytes=0)
+    if copies:receipt['verifier_copy']=[]
     manifest=destination/'EXPORT_MANIFEST.json';_atomic_json(manifest,receipt)
     def budget():
         if time.monotonic()-started>deadline_seconds:raise TimeoutError('export deadline exceeded')
@@ -46,7 +51,14 @@ def export_tree(source, destination, *, max_bytes=2<<30, deadline_seconds=120):
                 if reason:children.remove(name);receipt['excluded'].append(dict(path=relative,reason=reason))
             paths.extend(base/name for name in files)
         for path in sorted(paths):
-            budget();relative=path.relative_to(source).as_posix();before=path.lstat()
+            budget();relative=path.relative_to(source).as_posix()
+            if relative in copies:
+                # the verifier's own copy of this name: the source's file is not opened
+                path=Path(copies[relative])
+                try:before=path.lstat()
+                except FileNotFoundError:
+                    receipt['excluded'].append(dict(path=relative,reason="not in the verifier's own copy"));continue
+            else:before=path.lstat()
             if not stat.S_ISREG(before.st_mode):
                 receipt['excluded'].append(dict(path=relative,reason='symlink or nonregular file'));continue
             if re.fullmatch(r'(?:pytorch_model(?:-\d+-of-\d+)?\.bin|model(?:-\d+-of-\d+)?\.safetensors)',path.name):
@@ -68,6 +80,7 @@ def export_tree(source, destination, *, max_bytes=2<<30, deadline_seconds=120):
             if target_sha!=digest.hexdigest():raise ValueError('export roundtrip hash mismatch')
             temporary.replace(target)
             receipt['files'].append(dict(path=relative,bytes=before.st_size,sha256=target_sha));receipt['bytes']+=before.st_size
+            if relative in copies:receipt['verifier_copy'].append(relative)
         receipt.update(complete=True,file_count=len(receipt['files']),elapsed_sec=time.monotonic()-started)
     except BaseException as exc:
         receipt.update(error_class=type(exc).__name__,elapsed_sec=time.monotonic()-started)
@@ -81,9 +94,11 @@ def main():
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--source',type=Path,required=True);parser.add_argument('--destination',type=Path,required=True)
     parser.add_argument('--max-bytes',type=int,default=2<<30);parser.add_argument('--deadline-seconds',type=float,default=120)
+    parser.add_argument('--verifier-copy',action='append',default=[],metavar='RELATIVE=PATH')
     args=parser.parse_args()
     if not args.source.exists():return
-    export_tree(args.source,args.destination,max_bytes=args.max_bytes,deadline_seconds=args.deadline_seconds)
+    export_tree(args.source,args.destination,max_bytes=args.max_bytes,deadline_seconds=args.deadline_seconds,
+        copies=dict(item.split('=',1) for item in args.verifier_copy))
 
 
 if __name__=='__main__':main()

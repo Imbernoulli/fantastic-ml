@@ -28,6 +28,7 @@
       "compute": 2.0,
       "time": "4:00:00",
       "method_time": "3:52:00",
+      "own_seconds_cap": 3300,
       "package": "nanoGPT"
     },
     {
@@ -38,6 +39,7 @@
       "compute": 1.0,
       "time": "0:02:00",
       "method_time": "0:01:45",
+      "own_seconds_cap": 1500,
       "package": "nanoGPT"
     },
     {
@@ -48,6 +50,7 @@
       "compute": 2.0,
       "time": "0:40:00",
       "method_time": "0:39:00",
+      "own_seconds_cap": 2100,
       "package": "nanoGPT"
     },
     {
@@ -58,6 +61,7 @@
       "compute": 1.0,
       "time": "0:04:00",
       "method_time": "0:02:50",
+      "own_seconds_cap": 1500,
       "package": "nanoGPT"
     }
   ],
@@ -145,6 +149,11 @@
     "pip install --no-cache-dir wonderwords==2.2.0 nltk==3.9.4 && python -m nltk.downloader -d /usr/share/nltk_data punkt_tab && chmod -R a+rX /usr/share/nltk_data && python -c \"import nltk; nltk.data.find('tokenizers/punkt_tab'); from lm_eval.tasks.ruler import prepare_niah, niah_utils; print('RULER generator OK')\""
   ],
   "harbor_trusted_result": true,
+  "harbor_trusted_only_labels": [
+    "longctx-16k",
+    "recall-124m",
+    "efficiency"
+  ],
   "harbor_scored": [
     "/data/fineweb10b",
     "/data/eval",

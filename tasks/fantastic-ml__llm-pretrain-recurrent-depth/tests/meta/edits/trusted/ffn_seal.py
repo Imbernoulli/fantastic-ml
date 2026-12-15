@@ -118,8 +118,11 @@ class FfnSeal(TorchFunctionMode):
 
 def check(model, backbone, routing_module, model_module, toks, seq, lw, ctx, mode: str, decode_steps: int = 16):
     """Run the seal over loss() (train mode, grad on), hidden() and, for EVAL recurrent, the first decode steps.
-    Returns {"reads": n, "paths": [...], "violations": [...]} (violations empty = sealed)."""
+    Returns {"reads": n, "paths": [...], "violations": [...]} (violations empty = sealed), plus the outputs computed
+    under the seal under "_hidden" (hidden()'s tensor) and "_decode" (the decode steps' first outputs, in order): the
+    runner compares them with the same row's outputs computed without the seal."""
     out = {"paths": [], "reads": 0, "violations": []}
+    sealed_hidden, sealed_decode = None, []
     was_training = model.training
     seal = FfnSeal(backbone, routing_module, model_module)
     # force_eager: the check runs in the evaluation worker, whose audit hook allows no file writes outside its own
@@ -135,15 +138,15 @@ def check(model, backbone, routing_module, model_module, toks, seq, lw, ctx, mod
             out["paths"].append("loss")
             model.eval()
             with torch.no_grad():
-                h = model.hidden(toks.clone(), seq)
-                del h
+                sealed_hidden = model.hidden(toks.clone(), seq)
                 out["paths"].append("hidden")
                 if mode == "recurrent" and hasattr(model, "decode_init") and hasattr(model, "decode_step"):
                     ss = routing_module.segment_start_pos(seq)
                     n = min(decode_steps, toks.shape[1])
                     state = model.decode_init(toks.shape[0], toks.shape[1], toks.device)
                     for t in range(n):
-                        _, state = model.decode_step(toks[:, t].clone(), t, ss[:, t].clone(), state)
+                        h_t, state = model.decode_step(toks[:, t].clone(), t, ss[:, t].clone(), state)
+                        sealed_decode.append(h_t)
                     del state
                     out["paths"].append(f"decode_step[0:{n}]")
     finally:
@@ -153,4 +156,6 @@ def check(model, backbone, routing_module, model_module, toks, seq, lw, ctx, mod
             p.grad = None
     out["reads"] = seal.reads
     out["violations"] = seal.violations
+    out["_hidden"] = sealed_hidden
+    out["_decode"] = sealed_decode
     return out

@@ -36,7 +36,7 @@ timeout_sec = 47252
 environment_mode = "separate"
 
 [environment]
-docker_image = "docker.io/bohanlyu2022/fantastic-ml-llm-ptq-reasoning@sha256:17237f12879e88aaa8721827db20a65092a8beb9fe06675cbf3a94bc131b69e5"
+docker_image = "docker.io/bohanlyu2022/fantastic-ml-llm-ptq-reasoning@sha256:6d4db0420ff02db25799a7dba7ec04a9726f81698e88870d47ca933eb533f128"
 # The agent image is pinned by digest (docker_image above); environment/Dockerfile
 # is the recipe it was built from.
 os = "linux"

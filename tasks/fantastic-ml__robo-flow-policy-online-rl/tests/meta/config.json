@@ -10,6 +10,7 @@
     "robo_flow_policy"
   ],
   "harbor_eval_unprivileged": false,
+  "harbor_trusted_result": true,
   "test_cmds": [
     {
       "cmd": "scripts/square.sh",

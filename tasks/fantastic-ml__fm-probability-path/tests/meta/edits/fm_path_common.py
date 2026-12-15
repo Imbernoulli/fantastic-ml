@@ -444,7 +444,7 @@ def check_region_split(src: str) -> tuple[list[str], list[str]]:
 
 def check_editable_file(path) -> None:
     """Refuse (SystemExit) on a blocking finding; print a warning for each review-only finding."""
-    blocking, review = check_region_split(region_source(Path(path).read_text()))
+    blocking, review = check_region_split(region_source(Path(path).read_text(errors="replace")))
     if blocking:
         raise SystemExit("EDITABLE REGION REJECTED:\n  " + "\n  ".join(blocking))
     for finding in review:
@@ -1679,7 +1679,7 @@ def guard_exit_code(path) -> int:
     check itself propagates (exit status 1: the scripts read it as ours)."""
     import sys
     try:
-        blocking, review = check_region_split(region_source(Path(path).read_text()))
+        blocking, review = check_region_split(region_source(Path(path).read_text(errors="replace")))
     except ValueError as exc:      # region_source: the markers are gone
         print(f"EDITABLE REGION REJECTED: {exc}", file=sys.stderr, flush=True)
         return int(os.environ.get("TASKRT_EXIT_VIOLATION", "88"))

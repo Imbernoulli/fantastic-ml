@@ -38,6 +38,7 @@
     }
   ],
   "harbor_schedule": "lanes",
+  "harbor_trusted_result": true,
   "harbor_budget_rule": "expected",
   "baselines": {
     "attnres": {

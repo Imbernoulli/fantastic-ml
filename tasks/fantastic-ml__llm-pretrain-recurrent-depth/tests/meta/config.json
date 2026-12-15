@@ -114,6 +114,7 @@
   "harbor_extra_docker_steps_position": "after_from",
   "harbor_schedule": "lanes",
   "harbor_budget_rule": "expected",
+  "harbor_schedule_isolation": true,
   "harbor_resources": {
     "gpu_type": "H200",
     "gpus": 3,
@@ -122,6 +123,7 @@
     "memory_mb": 393216,
     "storage_mb": 204800
   },
+  "harbor_trusted_result": true,
   "harbor_copy_from": [
     {
       "image": "docker.io/bohanlyu2022/fantastic-ml-data-moe-lm-train@sha256:9764169f034e45e30cdf426072ca59deff6b76483dbf0f6b636c3571bb45fea1",

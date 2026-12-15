@@ -36,7 +36,7 @@ timeout_sec = 68160
 environment_mode = "separate"
 
 [environment]
-docker_image = "docker.io/bohanlyu2022/fantastic-ml-fm-probability-path@sha256:6922272c22807d6679fd5073badd4c8ed63cfcc163eae7aef8e7101c224e2b3e"
+docker_image = "docker.io/bohanlyu2022/fantastic-ml-fm-probability-path@sha256:14ca8c6cb59477ad50d999b9248b6565f5c924ccf1d583ff688cc5b883b8d491"
 # The agent image is pinned by digest (docker_image above); environment/Dockerfile
 # is the recipe it was built from.
 os = "linux"

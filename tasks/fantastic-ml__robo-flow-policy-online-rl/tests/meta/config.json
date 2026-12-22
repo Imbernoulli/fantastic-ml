@@ -237,7 +237,7 @@
   "harbor_resources": {
     "gpu_type": "H100",
     "gpus": 3,
-    "cpus": 96,
+    "cpus": 48,
     "memory_mb": 262144,
     "storage_mb": 61440,
     "build_timeout_sec": 5400
